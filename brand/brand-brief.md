@@ -1,0 +1,132 @@
+# Brand Brief: Dream About Magic Vacations
+
+> Pre-filled on 2026-11-27 from dreamaboutmagicvacations.com, the Wix account
+> and the Canva brand kit. Items marked `(inferred — confirm)` are my reading,
+> not your words. `TODO` = still needed from Emilio. Every agent reads this first.
+
+## 1. The agency
+- **Name:** Dream About Magic Vacations
+- **Planner / owner:** Emilio Fuller (one-person brand, written in first person: "I plan…")
+- **Website:** https://www.dreamaboutmagicvacations.com (custom-coded site hosted on Wix, Premium plan; Wix Blog, Wix Forms, Invoices, Payments installed)
+- **Based in / sells to:** US-based home business, no public address (site set to America/New_York). Sells to US travellers nationwide. TODO: home state (for Seller of Travel rules)
+- **Languages we market in:** English. Target market is **American customers**. Emilio speaks Spanish (offer it as a service, e.g. "Hablo español" on the site, but don't target Spanish-language campaigns for now).
+- **Type:** Disney & Universal specialist travel advisor, booking through host agency **Easy Mouse Trips**
+- **Tagline:** "You dream it. I plan every sparkle."
+- **What makes us different (USPs):**
+  1. **Free planning with vacation packages.** You pay the same as booking direct with Disney/Universal.
+  2. **Real-time help while you're in the parks**: ride & dining reservations made for you during the trip, daily check-ins (every review mentions this).
+  3. **Planner who travels it himself**: has done a Disney VIP tour, Disneyland Paris, Disney Cruise Line.
+- **Proof points:** EarMarked by Disney (Gold) / Authorized Disney Vacation Planner; Universal Orlando Resort & Universal Studios Hollywood Authorized Retailer; 5 named client reviews on the site. TODO: years planning, number of families planned for, Google review count/rating.
+
+## 2. What we sell
+| Offer / product | Destination | Duration | From price (pp) | Best season | Margin priority (H/M/L) |
+|---|---|---|---|---|---|
+| Walt Disney World vacation package | Orlando, FL | TODO | TODO | TODO | TODO |
+| Disneyland Resort package | Anaheim, CA | TODO | TODO | | |
+| Disney Cruise Line | Various | TODO | TODO | | |
+| Disneyland Paris | Paris, FR | TODO | TODO | | |
+| Universal Orlando (incl. Epic Universe) | Orlando, FL | TODO | TODO | | |
+| Universal Studios Hollywood | Los Angeles, CA | TODO | TODO | | |
+| Halloween Horror Nights | Orlando / Hollywood | Seasonal (Sep–Oct) | TODO | Book Jul–Sep | |
+| VIP Collection: Disney VIP tours, Universal VIP, Deluxe/Club Level, Concierge cruising, celebrations | All | — | TODO | — | H (inferred — confirm) |
+
+- **Fees:** Planning is free with a vacation package. **Tickets-only bookings have a $150 planning fee.**
+- **Already booked direct?** Disney bookings can be moved to Emilio within 30 days of booking.
+- **Payments:** through a secure booking portal; payment goes directly to Disney or Universal.
+- **Booking path:** Instagram bio links to a **TravelJoy web form** (traveljoy.com/webforms/…); the website uses a Wix "Free Vacation Quote" form. TODO: which one is the main one? Form on the site (name, email, phone, destinations, occasion, dates, who's traveling, budget, notes) → reply within one business day → custom quote → book. Backup: Instagram DM @dreamaboutmagic05.
+- **Price disclaimer (mandatory text):** "Prices are per person, subject to availability, and not final until your booking is confirmed." (confirmed in spirit by Emilio 2026-11-27; earlier proposal: "Prices are per person, based on [X] guests, include taxes where noted, and are subject to availability at time of booking." (confirm wording with Easy Mouse Trips)
+- **What we advertise:** ALL Disney and Universal vacations: Walt Disney World, Disneyland Resort, Disney Cruise Line, Disneyland Paris, Universal Orlando (incl. Epic Universe), Universal Studios Hollywood, Halloween Horror Nights, plus the VIP Collection. Researcher picks the most timely one each week from current official Disney/Universal offers.
+- **Current promotions & deadlines:** Use current official Disney/Universal public offers (verify on disneyworld.disney.go.com/special-offers, disneycruise.disney.go.com/special-offers, universalorlando.com deals) and cite them. TODO: any specific offer Emilio wants pushed.
+
+## 3. Who we sell to (personas)
+Taken from the site's "Every kind of dreamer" section (inferred — confirm details).
+
+### Persona A: "First-Timer Family"
+- Who: Parents 30–45 planning a first (or first-in-years) Walt Disney World trip with kids; budget-conscious.
+- Wants: Not to waste money or park time; someone to explain Lightning Lane, resorts, dining in plain words.
+- Worries: "It's overwhelming", "it costs more with an agent", picking the wrong resort/dates.
+- Where they hang out: Instagram, TikTok, Facebook mom groups, Pinterest, Google ("best time to go to Disney World").
+- Trigger to book: school break dates, Disney package offers, a friend's recommendation.
+
+### Persona B: "Celebrating Couple"
+- Who: Couples 25–40: honeymoon, anniversary, proposal, or partner's first Disney trip (see Campbell B.'s review).
+- Wants: Romantic resorts, special dinners, fireworks views, surprises.
+- Worries: Disney being "just for kids", crowds, big spend not feeling special.
+- Where: Instagram reels, TikTok, wedding/honeymoon content, Pinterest.
+- Trigger: engagement, wedding date, anniversary, birthdays.
+
+### Persona C: "VIP / Luxury Planner"
+- Who: Higher-income families or multigenerational groups; budget $10k–$20k+.
+- Wants: Private VIP tours, Club Level, Concierge cruising, zero stress.
+- Worries: Lots of money spent without getting the full experience; no time to plan.
+- Where: Instagram, Google searches ("Disney VIP tour cost"), referrals.
+- Trigger: milestone celebrations, holidays.
+
+### Persona D: "Thrill Seeker / HHN Fan" (secondary)
+- Who: Adults 20–40, Universal & Epic Universe, Halloween Horror Nights.
+- Where: TikTok, Instagram, Reddit.
+
+## 4. Voice
+- **We sound like:** warm, personal, playful-magical (first person, Emilio speaking). Plain-language expert. "You dream it. I plan every sparkle."
+- **We never sound like:** pushy, salesy, corporate, cheesy-overloaded with "magic" in every line. TODO: confirm
+- **Words we use:** dream, magic/magical (in moderation), sparkle, plan, "I handle the details", free quote, dreamers.
+- **Words we ban:** TODO (suggest: "cheap", "bucket list", "hidden gem", "once-in-a-lifetime" overused, anything implying we *are* Disney)
+- **Emoji:** light (✨ used on site). TODO: confirm
+- **Example of copy we love:** "Skip the stress, not the magic." / "Emilio was not just an agent but a friend who helped me along the way." (client review)
+
+## 5. Channels
+| Channel | Handle / URL | Active? | Goal | Posting frequency |
+|---|---|---|---|---|
+| Website | dreamaboutmagicvacations.com | Yes (live since Nov 2026) | Leads via quote form | — |
+| Blog ("The Magic Journal", Wix Blog) | /journal.html | **0 posts** | SEO + trust | TODO (suggest 1/week) |
+| Instagram | @dreamaboutmagic05 (name: "Dream About Magic Vacations", category Travel Company) | Yes, **main channel**: 152 posts, 696 followers, ~1.4K views/30 days (2026-11-27) | Awareness, DMs, quotes | TODO (current ~?) |
+| Threads | @dreamaboutmagic05 | Linked | Repurpose IG | — |
+| TikTok | @emiliofuller0520 | TODO | Awareness | TODO |
+| Facebook | facebook.com/share/18uj6P4GY8 | TODO | Community, groups | TODO |
+| Email list | TODO (Wix contacts are created from quote form) | No list yet (inferred) | Nurture | TODO |
+| WhatsApp / text | TODO | | | |
+| Google Business Profile | None (no public address) | No | Possible as a service-area business with hidden address; optional | |
+| Reviews | **Facebook reviews** (main source) | Yes | Social proof | Ask every returning client |
+
+## 6. Visual identity
+- Canva Brand Kit: **"Dream About Magic"** (id kAHGTMkhKY0)
+- Fonts (from site): **Fraunces** (headings), **Poppins** (body), **Sacramento** (script accents)
+- Colours (from site styles.css): teal #00969F, blue #1C638D (buttons/text), pink #F495AD, mint #D5EAE1, cream #F9F5F4, butter yellow #FFE9A8 (sparkles), white
+- Photo style: Emilio's own photos from the parks and ships ("Straight from the parks"), real and personal. Prefer these over stock.
+
+## 7. Competitors to watch
+- Instagram @paolagromerotrips
+- Instagram @happilyeverabbyy
+- Instagram @magictravelingtimes
+- @easymousetrips (our own host agency; watch their content and promos)
+
+## 8. Goals & numbers
+- **Main goal:** More quote requests → **5 bookings/month** (stretch: more). Every piece of content should drive to the free quote form.
+- **Average booking value:** TODO
+- **Enquiry → booking rate today:** TODO
+- **Monthly ad budget:** TODO
+- **Current baseline:** 2 quote-form submissions since launch (both still unread in Wix as of 2026-11-27).
+
+## 9. Rules & compliance
+- Footer statement (keep on everything long-form): "Booking through Easy Mouse Trips. Disney and Universal names are trademarks of their respective owners."
+- Never imply we are Disney or Universal, or use their logos beyond the authorized badges.
+- Seller of Travel registration numbers (CA/FL/WA/HI if selling to residents): TODO (ask Easy Mouse Trips which numbers to display)
+- Things we can't promise: ride/dining availability, prices before quoting; ride reservations only "when the service is purchased".
+- Who approves content: Emilio Fuller
+- Response time promise for leads: "within one business day" (live on website since 2026-11-28)
+
+## 10. Owner confirmations (2026-11-27)
+- **Contact (public):** text/call (346) 310-9628 · dreamaboutmagic05@gmail.com
+- **Spanish:** Emilio is bilingual. Mention it in English only ("I speak Spanish too"); no Spanish-language copy.
+- **Tickets in packages:** Disney/Universal tickets CAN be included in a vacation package (then planning is free).
+- **$150 planning fee** applies **per booking**, only to tickets-only bookings.
+- **Prices:** never final until the client confirms their choices. Always say "from" / "starting at" + disclaimer, and cite the official offer page for any discount.
+- **30-day transfer:** Disney bookings only. Clients can move a Disney booking they made themselves to Emilio within 30 days of booking. **Universal bookings cannot be transferred.**
+- **Payment plans:** available for both Disney and Universal; terms depend on what/where they book. Say "payment plans available, ask me for details"; never state specific terms.
+- **Reviews:** the 5 reviews on the website are real Facebook reviews; OK to quote them (first name + last initial, as on the site).
+- **Quote inbox:** either form works. **TravelJoy** is Emilio's CRM (customer records, bookkeeping, emails to clients). Marketing CTAs point to the website form (trackable); Emilio keeps clients in TravelJoy.
+- **(2026-11-28) Moving a Disney booking to Emilio:** client fills out a **transfer form Emilio provides** with their booking information. Conditions (owner OK'd): within 30 days of booking, booked directly with Disney, not yet paid in full, subject to Disney's approval. **Tickets-only bookings cannot be transferred**; those clients can still get Emilio's full planning help for the $150 per-booking fee (same help package clients get).
+- **Commission wording approved:** "Disney or Universal pays a commission to my host agency, and I'm paid from that."
+- **Reply-time promise:** "within one business day" (website + all content).
+- **Reviews:** Chris P.'s review was 5 stars; OK to show 5 stars on review graphics.
+- **Blog header photo:** Emilio's Disneyland Paris castle selfie. Keep "Epic Universe" mentions.

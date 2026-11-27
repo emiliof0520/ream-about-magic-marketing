@@ -1,0 +1,15 @@
+.footer-brand{display:flex;flex-direction:column;align-items:flex-start}
+.socials{display:flex;gap:12px;list-style:none;margin:14px 0 0;padding:0}
+.socials a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--mint);color:var(--blue);transition:background .15s,color .15s,transform .15s}
+.socials a:hover{background:var(--pink);color:#fff;transform:translateY(-2px)}
+.socials svg{width:20px;height:20px}
+.follow-line{font-weight:600;margin:20px 0 0}
+.socials-about{margin-top:10px}
+@media (prefers-reduced-motion:reduce){.socials a,.socials a:hover{transition:none;transform:none}}
+.contact-line{margin:0 0 6px;font-weight:500}
+.contact-line a{color:inherit}
+.more-reviews{margin-top:12px}
+.more-reviews a{font-weight:600}
+.policy{max-width:760px}
+.policy h2{margin-top:1.6em;font-size:1.35rem}
+.policy li{margin:.3em 0}

@@ -1,0 +1,506 @@
+<title>Magic Week Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Layout: a single reading column; each post is a dated row (day rail + content) so the week reads like a planner. */
+:root{
+  --bg:#F9F5F4; --surface:#FFFFFF; --fg:#173A52; --muted:#5B7385;
+  --teal:#00969F; --blue:#1C638D; --pink:#E9879F; --mint:#D5EAE1; --line:#E4DCD9;
+  --display:"Fraunces", Georgia, serif; --body:"Poppins", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0F1B24; --surface:#16252F; --fg:#E7EEF2; --muted:#9DB0BD;
+  --teal:#3CC3CB; --blue:#7FB6D8; --pink:#F2A3B6; --mint:#1D3A38; --line:#26394A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1B24; --surface:#16252F; --fg:#E7EEF2; --muted:#9DB0BD;
+  --teal:#3CC3CB; --blue:#7FB6D8; --pink:#F2A3B6; --mint:#1D3A38; --line:#26394A; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px;display:flex;flex-direction:column;gap:28px}
+header .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:600;margin:0}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,42px);line-height:1.1;margin:.2em 0 .3em;text-wrap:balance}
+header p{margin:0;color:var(--muted);max-width:62ch}
+.todo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.todo h2{font-family:var(--display);font-size:20px;margin:0 0 10px}
+.todo ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.todo b{color:var(--blue)}
+.piece{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;border-top:1px solid var(--line);padding-top:24px}
+.when{display:flex;flex-direction:column;align-items:flex-start}
+.dow{font-family:var(--display);font-weight:800;font-size:24px;color:var(--pink);line-height:1}
+.date{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.main{min-width:0;display:flex;flex-direction:column;gap:10px}
+.ch{margin:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--teal)}
+.main h2{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.25;margin:0;text-wrap:balance}
+.note{margin:0;font-size:14px;color:var(--muted)}
+.strip{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.strip img{flex:0 0 auto;height:auto;border-radius:8px;border:1px solid var(--line);scroll-snap-align:start;max-width:70vw}
+.single img{border-radius:10px;border:1px solid var(--line);display:block}
+.wide img{width:100%;max-width:640px}
+.portrait img{width:100%;max-width:340px}
+.cap{margin:0;font-size:13px;color:var(--muted)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+summary{cursor:pointer;padding:10px 14px;font-weight:500;color:var(--blue)}
+summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:12px}
+.copy{padding:0 18px 14px;max-width:68ch;overflow-wrap:anywhere}
+.copy h1,.copy h2,.copy h3{font-family:var(--display);font-weight:600;line-height:1.3;margin:1.2em 0 .3em}
+.copy h1{font-size:19px}.copy h2{font-size:17px}.copy h3{font-size:15px}
+.copy blockquote{margin:.6em 0;padding:.2em 1em;border-left:3px solid var(--pink);background:var(--mint);border-radius:0 8px 8px 0}
+.copy table{border-collapse:collapse;font-size:14px;display:block;overflow-x:auto}
+.copy td,.copy th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.copy code{font-size:12px;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+@media (max-width:560px){.piece{grid-template-columns:1fr;gap:8px}.when{flex-direction:row;gap:8px;align-items:baseline}}
+</style>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Dream About Magic Vacations · Week of Nov 30</p>
+  <h1>Your first week of content</h1>
+  <p>Every post for Nov 30 – Dec 5: the designs as they are in Canva right now, and the full caption or script under each one. Nothing has been posted. Tell me what to change, or say "approved" and I'll prepare the ready-to-post packs.</p>
+</header>
+<section class="todo">
+  <h2>Before these go out</h2>
+  <ol>
+    <li><b>Look over the designs.</b> The headlines now use Canva's standard font so punctuation and numbers show correctly. They're clean but plainer than your usual posts; you can switch headings back to Fraunces in Canva anytime.</li>
+    <li><b>Add your photos.</b> The pale boxes marked "PHOTO" are placeholders for your own park, ship and selfie photos. I didn't use AI images of real places.</li>
+    <li><b>Film the two reels.</b> The scripts and shot lists are under Tuesday and Thursday.</li>
+    <li><b>Have your transfer form link ready</b> for Friday and Saturday, when people DM "TRANSFER".</li>
+    <li><b>Blog:</b> it's a draft in Wix and goes live Monday morning unless you ask for changes.</li>
+  </ol>
+</section>
+<article class="piece" id="p1">
+  <div class="when"><span class="dow">Mon</span><span class="date">Nov 30</span></div>
+  <div class="main">
+    <p class="ch">Blog · Magic Journal</p>
+    <h2>Are Disney Travel Agents Free? How I Get Paid</h2>
+    <p class="note">Already saved as a draft in Wix. Goes live Monday morning once you&#x27;ve looked it over.</p>
+    <div class="wide"><img src="img/blog-header.jpg" alt="Blog header" loading="lazy"></div><p class="cap">Header graphic. The post itself uses your Disneyland Paris castle selfie as its cover.</p>
+    <details><summary>Read the full text</summary><div class="copy"><p><strong>Short answer: yes. When you book a Disney or Universal vacation package with me, my planning is free and you pay the same price you'd pay booking directly with Disney or Universal.</strong> The only fee I charge is $150 per booking, and only for tickets-only bookings. Below I'll explain how I actually get paid, what you get for "free," and the few things worth knowing before you book.</p>
+<p>"Do you cost extra?" is the question I get most, usually right after "Hi!" and usually from a parent who has twelve tabs open about resorts, park tickets and Lightning Lane. Fair question. Nobody wants to pay a middleman for something they could click "book" on themselves. So here's the honest version.</p>
+<blockquote>
+<p><strong>[CTA BUTTON 1] Get your free quote ✨</strong> → P1 CTA link</p>
+</blockquote>
+<h2>How I get paid</h2>
+<p>I'm an Authorized Disney Vacation Planner (EarMarked Gold) and an Authorized Retailer for Universal Orlando Resort and Universal Studios Hollywood. I book through my host agency, <strong>Easy Mouse Trips</strong>.</p>
+<p>When you book a vacation package through me, Disney or Universal pays a commission to my host agency, and I'm paid from that. It comes out of their side of the deal, not yours.</p>
+<p>That's why the price doesn't go up when you add me. The resort, the tickets and the package price are the same ones you'd see booking direct. The difference is that you get a real person, me, who knows the parks and is on your side from the first quote to the last fireworks.</p>
+<h2>Do I pay you, or do I pay Disney?</h2>
+<p>You pay Disney or Universal. I send you a secure booking portal, and your payment goes <strong>directly to Disney or Universal</strong>, not into my bank account. You'll get a confirmation email from them shortly after you pay, the same as if you'd booked it yourself.</p>
+<p>So you're not handing your vacation money to a stranger on Instagram. Your booking lives with Disney or Universal. I'm the person who plans it, manages it and helps you while you're there.</p>
+<h2>The one fee I charge: $150 for tickets-only bookings</h2>
+<p>I'd rather tell you this up front than have you find it in small print.</p>
+<ul>
+<li><strong>Vacation package</strong> (for example, a hotel plus park tickets): planning is <strong>free</strong>.</li>
+<li><strong>Tickets-only booking</strong> (park tickets, no hotel): <strong>$150 planning fee, per booking.</strong> That's one fee for your booking, not $150 per person.</li>
+</ul>
+<p>Here's the tip most people don't know: <strong>tickets can go inside a vacation package.</strong> If you're going to need a hotel anyway, putting your tickets and hotel together in one package means planning is free. When you request a quote, tell me what you're planning and I'll tell you which way makes more sense for your trip.</p>
+<h2>What you get for "free"</h2>
+<p>This is the part that surprises people. "Free" doesn't mean "I book it and disappear."</p>
+<p><strong>Before your trip</strong>
+- <strong>Resort and date advice.</strong> Which resort fits your family and your budget, which days make sense for your group, and the trade-offs. A Deluxe resort near the parks saves walking time; a Value resort saves money for other things. I'll tell you honestly which matters more for you.
+- <strong>Dining reservations.</strong> I watch the booking window for you and go after the meals you care about, from character breakfasts to that one dinner you've been dreaming about. I can't promise a specific table (nobody can), but I know when and how to try.
+- <strong>The extras that make it feel special.</strong> Hotel reservations, Enchanting Extras, Disney VIP tours, celebrations and surprises. If it's your partner's first Disney trip or you're celebrating an anniversary, I plan around it.
+- <strong>Plain-language answers.</strong> Park tickets, Lightning Lane, park hopping, what to book and when. You don't have to become a Disney expert. That's my job.</p>
+<p><strong>While you're in the parks</strong>
+This is what my clients mention most. During your trip I check in with you every day, and when the service is purchased, I make ride reservations for you in real time. I also help with dining changes while you're out enjoying the day. You're in line for one ride; I'm already lining up the next one. (Ride and dining availability is never guaranteed. I just do the refreshing and planning so you don't have to.)</p>
+<p>Here's how two families put it, in their own words from my Facebook reviews:</p>
+<blockquote>
+<p>"We had the absolute best experience working with Emilio as our Walt Disney World planner. He was truly amazing. Every single day, he checked in and helped us with everything, from booking rides to giving helpful suggestions to planning out our days so we could just enjoy being there. We felt completely taken care of from start to finish. Cannot recommend him enough!"
+<strong>Jason D.</strong>, Walt Disney World family trip</p>
+<p>"Emilio was not just an agent but a friend who helped me along the way. He helped me reserve a really cool restaurant for brunch with so many characters, and he even booked rides while I was on a ride. Yes, I could have bought my own tickets, but I would have missed 100% of his expertise!"
+<strong>Chris P.</strong>, Disneyland</p>
+</blockquote>
+<h2>I plan trips I've actually taken</h2>
+<p>I don't just plan these trips, I take them. I've done a Disney VIP tour, visited Disneyland Paris and sailed with Disney Cruise Line. When I tell you a VIP tour is (or isn't) worth it for your group, or how a cruise day actually feels, I'm telling you from experience, not from a brochure.</p>
+<blockquote>
+<p><strong>[CTA BUTTON 2] Tell me about your dream trip</strong> → P1 CTA link</p>
+</blockquote>
+<h2>Already booked directly with Disney? You may still be able to move it to me</h2>
+<p>If you booked a Disney vacation yourself, maybe during a Black Friday sale, it's not too late. <strong>Disney bookings can be moved to me within 30 days of when you booked</strong>, and you get all my planning help from then on.</p>
+<p><strong>How it works:</strong> request my quick transfer form through my quote form (or DM me "TRANSFER" on Instagram), then fill it out with your booking info. I take it from there.</p>
+<p>What to know:
+- <strong>Who qualifies:</strong> you booked directly with Disney, it's within 30 days of your booking date, and it isn't paid in full yet. Disney has to approve the transfer.
+- This is for <strong>Disney bookings only</strong>. <strong>Universal bookings can't be transferred</strong>, so if you're thinking about Universal, talk to me <em>before</em> you book.
+- <strong>Tickets-only bookings can't be transferred.</strong> If that's what you booked, you can still get my full planning help for the $150 per-booking fee.
+- The 30 days are counted from the date you made your booking. If you're close to that date, reach out sooner rather than later.</p>
+<h2>Should you use a travel agent for Disney?</h2>
+<p>You can absolutely book Disney or Universal on your own, and plenty of people do. But if any of these sound like you, it's worth getting a free quote first:
+- It's your first trip (or your first in years) and it already feels like a lot.
+- You want to spend your vacation enjoying the parks, not on your phone grabbing ride times.
+- You're celebrating something and want it to feel special without planning every detail.
+- You want one person to text when something changes.</p>
+<p>Since the price is the same with a package, the question isn't really "Can I afford an agent?" It's "Do I want help?"</p>
+<h2>FAQ</h2>
+<h3>Do you charge a fee?</h3>
+<p>Only for tickets-only bookings: $150 per booking. When you book a vacation package with me, planning is free.</p>
+<h3>Is it really the same price as booking direct?</h3>
+<p>Yes. When you book a vacation package through me, you pay the same price as booking directly with Disney or Universal. Prices are per person, subject to availability, and not final until your booking is confirmed.</p>
+<h3>Do I pay you or Disney?</h3>
+<p>You pay Disney or Universal directly through my secure booking portal. You'll get a confirmation email from them after you pay.</p>
+<h3>Can I move a booking I already made?</h3>
+<p>For Disney, yes: within 30 days of when you booked, if you booked directly with Disney and haven't paid in full yet. Disney has to approve the transfer. Tickets-only and Universal bookings can't be transferred, so contact me before you book Universal.</p>
+<h3>Do you do Universal too?</h3>
+<p>Absolutely. I'm an Authorized Retailer for Universal Orlando Resort (including Epic Universe) and Universal Studios Hollywood, including Halloween Horror Nights.</p>
+<h3>Can I pay over time?</h3>
+<p>Payment plans are available for both Disney and Universal. The terms depend on what and where you book, so ask me for details when you request your quote.</p>
+<h3>Should I tip my travel planner?</h3>
+<p>There's no expectation to. Planning with a vacation package is free. If you loved your trip, the thing that helps me most is a review on my Facebook page or telling a friend.</p>
+<h3>Do you speak Spanish?</h3>
+<p>Yes, I speak Spanish too. If your family is more comfortable planning in Spanish, just tell me in your quote request.</p>
+<hr />
+<blockquote>
+<p><strong>[CTA BOX / BUTTON 3]</strong>
+<strong>Ready to start planning? It's free with a vacation package.</strong>
+Tell me your dates, who's going and what you're dreaming of. I'll put together a custom quote and walk you through it, with no pressure and no obligation.
+<strong>[Get your free quote ✨]</strong> → P1 CTA link</p>
+</blockquote>
+<p><em>Prices are per person, subject to availability, and not final until your booking is confirmed.</em></p>
+<p><em>Booking through Easy Mouse Trips. Disney and Universal names are trademarks of their respective owners.</em></p>
+<hr /></div></details>
+  </div>
+</article>
+<article class="piece" id="p2">
+  <div class="when"><span class="dow">Mon</span><span class="date">Nov 30</span></div>
+  <div class="main">
+    <p class="ch">Instagram · carousel (8 slides)</p>
+    <h2>&quot;Does a Disney travel agent cost extra?&quot;</h2>
+    
+    <div class="strip"><img src="img/carousel-free-1.jpg" alt="carousel-free slide 1" loading="lazy" width="260"><img src="img/carousel-free-2.jpg" alt="carousel-free slide 2" loading="lazy" width="260"><img src="img/carousel-free-3.jpg" alt="carousel-free slide 3" loading="lazy" width="260"><img src="img/carousel-free-4.jpg" alt="carousel-free slide 4" loading="lazy" width="260"><img src="img/carousel-free-5.jpg" alt="carousel-free slide 5" loading="lazy" width="260"><img src="img/carousel-free-6.jpg" alt="carousel-free slide 6" loading="lazy" width="260"><img src="img/carousel-free-7.jpg" alt="carousel-free slide 7" loading="lazy" width="260"><img src="img/carousel-free-8.jpg" alt="carousel-free slide 8" loading="lazy" width="260"></div>
+    <details><summary>Read the full text</summary><div class="copy"><h2>Slides (1080×1350, 8 slides, ≤20 words each)</h2>
+<p><strong>Slide 1 (hook)</strong>
+Does a Disney travel agent cost extra?
+<em>(Honest answer inside.)</em></p>
+<p><strong>Slide 2</strong>
+Book a vacation package with me: same price as booking direct.
+My planning? Free.</p>
+<p><strong>Slide 3</strong>
+You pay Disney or Universal directly, through a secure booking portal.
+Payment plans available. Ask me.</p>
+<p><strong>Slide 4</strong>
+The one fee I charge:
+$150 per booking, only for tickets-only.
+Tickets inside a package? Still free.</p>
+<p><strong>Slide 5</strong>
+Before your trip, I handle:
+Resort + dates that fit you
+Dining reservations
+A plan for every park day</p>
+<p><strong>Slide 6</strong>
+While you're in the parks:
+Daily check-ins
+Ride &amp; dining reservations made for you*
+*when the service is purchased</p>
+<p><strong>Slide 7</strong>
+Booked Disney direct?
+Move it to me within 30 days of booking.
+Not yet paid in full; Disney approval needed.</p>
+<p><strong>Slide 8 (CTA + proof)</strong>
+Free quote: link in bio or DM me "QUOTE" ✨
+"he even booked rides while I was on a ride" – Chris P.
+[Authorized Disney Vacation Planner badge + Universal Authorized Retailer badge]</p>
+<h2>Caption (≤150 words)</h2>
+<p>The question I get most: "Do you cost extra?" ✨</p>
+<p>Honest answer: if you book a Disney or Universal vacation package with me, you pay the same price as booking direct, and my planning is free. Your payment goes straight to Disney or Universal through a secure portal, and payment plans are available (ask me for details).</p>
+<p>The one fee I charge is $150 per booking, and only for tickets-only bookings. Tickets inside a package? No fee.</p>
+<p>What you get for "free": help choosing your resort and dates, dining reservations, a plan for each day, and me checking in while you're in the parks.</p>
+<p>Already booked Disney direct? If it's within 30 days and not paid in full, you can move it to me with my quick transfer form (Disney has to approve).</p>
+<p>Save this for when you start planning. Free quote: link in bio, or DM me "QUOTE".</p>
+<h2>Hashtags (5)</h2>
+<h1>disneytravelagent #disneyworldplanning #disneyvacation #disneyplanning #universalorlando</h1>
+<h2>First comment</h2>
+<p>Got a question I didn't answer here? Drop it below and I'll answer. Prefer private? DM me "QUOTE" ✨</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p3">
+  <div class="when"><span class="dow">Tue</span><span class="date">Dec 1</span></div>
+  <div class="main">
+    <p class="ch">Instagram · Reel A (hook test)</p>
+    <h2>&quot;Booking your Disney package yourself doesn&#x27;t save you a cent.&quot;</h2>
+    <p class="note">You film it. The frames below are the text overlays and cover.</p>
+    <div class="strip"><img src="img/reel-a-1.jpg" alt="reel-a slide 1" loading="lazy" width="180"><img src="img/reel-a-2.jpg" alt="reel-a slide 2" loading="lazy" width="180"><img src="img/reel-a-3.jpg" alt="reel-a slide 3" loading="lazy" width="180"><img src="img/reel-a-4.jpg" alt="reel-a slide 4" loading="lazy" width="180"><img src="img/reel-a-5.jpg" alt="reel-a slide 5" loading="lazy" width="180"><img src="img/reel-a-6.jpg" alt="reel-a slide 6" loading="lazy" width="180"></div>
+    <details><summary>Read the full text</summary><div class="copy"><h2>Hook (0–3 s) (only part that differs)</h2>
+<ul>
+<li><strong>Shot H:</strong> Emilio to camera, selfie framing at home (desk or couch, good window light), leaning in slightly. Starts talking on frame 1, no intro.</li>
+<li><strong>On-screen text (big, top third, appears frame 1):</strong> Booking your Disney package yourself? It doesn't save you a cent.</li>
+<li><strong>VO / to camera:</strong> "Booking your Disney vacation package yourself doesn't save you a cent. Here's why."</li>
+</ul>
+<h2>Body (3–30 s) (same in both reels)</h2>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Shot (what Emilio films)</th>
+<th>On-screen text</th>
+<th>Voiceover</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3–8 s</td>
+<td><strong>Beat 1.</strong> Emilio to camera at home (same set-up as P3 hook). Cut-in: laptop screen on the website quote form (dummy data).</td>
+<td>Same price as booking direct. My planning: free.</td>
+<td>"Book a vacation package with me and you pay the same price as booking direct with Disney. My planning is free."</td>
+</tr>
+<tr>
+<td>8–14 s</td>
+<td><strong>Beat 2.</strong> His own park footage: resort pool/lobby clip, then a table-service dining clip.</td>
+<td>Resort. Dates. Dining. I plan it with you.</td>
+<td>"I help you pick the resort and the dates, and I book your dining reservations."</td>
+</tr>
+<tr>
+<td>14–21 s</td>
+<td><strong>Beat 3.</strong> His own park footage in a ride queue, then close-up of his phone getting a message (staged chat with a test contact: "Checking in! How's day 2 going? ✨").</td>
+<td>In the parks: daily check-ins + reservations made for you* · *ride reservations when the service is purchased</td>
+<td>"And while you're in the parks, I check in every day and make ride and dining reservations for you, when the service is purchased."</td>
+</tr>
+<tr>
+<td>21–25 s</td>
+<td><strong>Beat 4.</strong> Emilio to camera, hand up showing "one".</td>
+<td>The only fee: $150 per booking, tickets-only.</td>
+<td>"The only fee I charge? $150 per booking, and only if you book tickets on their own."</td>
+</tr>
+<tr>
+<td>25–30 s</td>
+<td><strong>Beat 5 (CTA).</strong> Castle/fireworks or ship-deck clip from his own footage, then end card from Canva template.</td>
+<td>DM me "QUOTE" or tap the link in bio ✨</td>
+<td>"Want a free quote? DM me QUOTE, or tap the link in my bio."</td>
+</tr>
+</tbody>
+</table>
+<h2>Shot list (checklist for Emilio)</h2>
+<ol>
+<li>Selfie to camera at home, 3 takes of the hook line (pick the one with the most energy in the first second).</li>
+<li>Selfie to camera: beat 1 line and beat 4 line (hand gesture "one").</li>
+<li>Laptop screen-recording or phone shot of dreamaboutmagicvacations.com quote form, filled with dummy data only.</li>
+<li>From his own park footage: resort clip, dining clip, ride-queue clip, castle/fireworks or Disney Cruise Line deck clip.</li>
+<li>Phone close-up receiving a staged check-in text from a test contact (no real names/numbers on screen).</li>
+<li>End card exported from Canva (see Visual brief).</li>
+</ol>
+<h2>Caption (≤100 words)</h2>
+<p>Booking your Disney package yourself doesn't save you a cent. ✨</p>
+<p>With a vacation package, you pay the same price as booking direct, and my planning is free. Before the trip I help with resort, dates and dining. During the trip I check in every day and make ride and dining reservations for you (ride reservations when the service is purchased).</p>
+<p>The one fee: $150 per booking, only for tickets-only bookings.</p>
+<p>Free quote: DM me "QUOTE" or tap the link in bio.</p>
+<h2>Hashtags (8, same set on P3b)</h2>
+<h1>disneytravelagent #disneyworldplanning #disneyvacation #disneyplanning #disneytips #disneyworld #disneyland #universalorlando</h1>
+<h2>First comment (same on P3b)</h2>
+<p>What do you want to know about booking with an agent? Ask here and I'll answer. Or DM me "QUOTE" and I'll start your free quote ✨</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p4">
+  <div class="when"><span class="dow">Tue</span><span class="date">Dec 1</span></div>
+  <div class="main">
+    <p class="ch">Facebook · blog share</p>
+    <h2>&quot;Do you cost extra?&quot;</h2>
+    <p class="note">Posts only after the blog is live.</p>
+    <div class="wide"><img src="img/fb-share.jpg" alt="Facebook share image" loading="lazy"></div>
+    <details><summary>Read the full text</summary><div class="copy"><p>(99 words)</p>
+<p>"Do you cost extra?" ✨ It's the question I get asked most, so I finally wrote the full, honest answer.</p>
+<p>Short version: when you book a Disney or Universal vacation package with me, planning is free and you pay the same price as booking direct. Your payment goes straight to Disney or Universal.</p>
+<p>The one fee I charge? $150 per booking, only for tickets-only bookings. (Tip: tickets can go inside a package.)</p>
+<p>I explain how I get paid, and what I do while you're in the parks, here:
+https://www.dreamaboutmagicvacations.com/post.html?slug=are-disney-travel-agents-free&amp;utm_source=facebook&amp;utm_medium=social&amp;utm_campaign=2026w48-agent-free&amp;utm_content=p4-blog-share</p>
+<p>Got a question I didn't answer? Ask me below 👇</p>
+<h1>First comment (post from the page right after publishing)</h1>
+<p>Want a free quote for your trip? Start here:
+https://www.dreamaboutmagicvacations.com/?utm_source=facebook&amp;utm_medium=social&amp;utm_campaign=2026w48-agent-free&amp;utm_content=p4-quote#quote</p>
+<p>And my clients' reviews are right here on this page, under the Reviews tab.</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p5">
+  <div class="when"><span class="dow">Wed</span><span class="date">Dec 2</span></div>
+  <div class="main">
+    <p class="ch">Instagram Stories (6 frames)</p>
+    <h2>&quot;Be honest: did you think travel agents cost extra?&quot;</h2>
+    <p class="note">Add the poll and link stickers in the Instagram app. Save as a &quot;Free Quote&quot; highlight.</p>
+    <div class="strip"><img src="img/stories-1.jpg" alt="stories slide 1" loading="lazy" width="180"><img src="img/stories-2.jpg" alt="stories slide 2" loading="lazy" width="180"><img src="img/stories-3.jpg" alt="stories slide 3" loading="lazy" width="180"><img src="img/stories-4.jpg" alt="stories slide 4" loading="lazy" width="180"><img src="img/stories-5.jpg" alt="stories slide 5" loading="lazy" width="180"><img src="img/stories-6.jpg" alt="stories slide 6" loading="lazy" width="180"></div>
+    <details><summary>Read the full text</summary><div class="copy"><p>Instagram Story sequence: "How your free quote works in 4 steps"</p>
+<p>6 frames, 1080×1920, ≤20 words per frame. Post Wed 12/2; save to new highlight <strong>"Free Quote"</strong>.</p>
+<p><strong>Frame 1 (poll)</strong>
+Text: Be honest: did you think travel agents cost extra?
+Poll sticker: "Yes, I did" / "Nope"</p>
+<p><strong>Frame 2 (step 1)</strong>
+Step 1
+Fill out my free quote form: dates, who's going, budget.
+<em>(about 2 minutes)</em></p>
+<p><strong>Frame 3 (step 2)</strong>
+Step 2
+I reply within one business day with a few questions about your dream trip.</p>
+<p><strong>Frame 4 (step 3)</strong>
+Step 3
+You get a custom quote. Planning is free with a package. Nothing's final until you say yes.</p>
+<p><strong>Frame 5 (step 4)</strong>
+Step 4
+Book through my secure portal. Your payment goes directly to Disney or Universal.</p>
+<p><strong>Frame 6 (link sticker)</strong>
+Ready? Let's start dreaming ✨
+Link sticker: <strong>Get my free quote</strong> → P5 URL above
+Small line: I speak Spanish too.</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p6">
+  <div class="when"><span class="dow">Thu</span><span class="date">Dec 3</span></div>
+  <div class="main">
+    <p class="ch">Instagram · Reel B (hook test)</p>
+    <h2>&quot;POV: your Disney travel agent texts you your next ride while you&#x27;re still in line&quot;</h2>
+    <p class="note">Same script as Reel A; only the first 3 seconds change.</p>
+    <div class="strip"><img src="img/reel-b-1.jpg" alt="reel-b slide 1" loading="lazy" width="180"><img src="img/reel-b-2.jpg" alt="reel-b slide 2" loading="lazy" width="180"><img src="img/reel-b-3.jpg" alt="reel-b slide 3" loading="lazy" width="180"><img src="img/reel-b-4.jpg" alt="reel-b slide 4" loading="lazy" width="180"><img src="img/reel-b-5.jpg" alt="reel-b slide 5" loading="lazy" width="180"><img src="img/reel-b-6.jpg" alt="reel-b slide 6" loading="lazy" width="180"></div>
+    <details><summary>Read the full text</summary><div class="copy"><h2>Hook (0–3 s) (only part that differs)</h2>
+<ul>
+<li><strong>Shot H:</strong> Emilio's own ride-queue footage, filmed POV-style (phone held at chest height, queue ahead). At 1 s, a hand lifts a phone into frame and a message pops up (staged chat with a test contact): "Your next ride reservation is booked ✨ check your app". No ride name or time.</li>
+<li><strong>On-screen text (big, top third, frame 1):</strong> POV: your Disney travel agent texts you your next ride while you're still in line</li>
+<li><strong>VO:</strong> none for 0–2 s (let the notification sound land), then at 2–3 s: "That's me. Here's how it works."</li>
+</ul>
+<h2>Body (3–30 s) (same in both reels)</h2>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Shot (what Emilio films)</th>
+<th>On-screen text</th>
+<th>Voiceover</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3–8 s</td>
+<td><strong>Beat 1.</strong> Emilio to camera at home (selfie framing, window light). Cut-in: laptop screen on the website quote form (dummy data).</td>
+<td>Same price as booking direct. My planning: free.</td>
+<td>"Book a vacation package with me and you pay the same price as booking direct with Disney. My planning is free."</td>
+</tr>
+<tr>
+<td>8–14 s</td>
+<td><strong>Beat 2.</strong> His own park footage: resort pool/lobby clip, then a table-service dining clip.</td>
+<td>Resort. Dates. Dining. I plan it with you.</td>
+<td>"I help you pick the resort and the dates, and I book your dining reservations."</td>
+</tr>
+<tr>
+<td>14–21 s</td>
+<td><strong>Beat 3.</strong> His own park footage in a ride queue, then close-up of his phone getting a message (staged chat with a test contact: "Checking in! How's day 2 going? ✨").</td>
+<td>In the parks: daily check-ins + reservations made for you* · *ride reservations when the service is purchased</td>
+<td>"And while you're in the parks, I check in every day and make ride and dining reservations for you, when the service is purchased."</td>
+</tr>
+<tr>
+<td>21–25 s</td>
+<td><strong>Beat 4.</strong> Emilio to camera, hand up showing "one".</td>
+<td>The only fee: $150 per booking, tickets-only.</td>
+<td>"The only fee I charge? $150 per booking, and only if you book tickets on their own."</td>
+</tr>
+<tr>
+<td>25–30 s</td>
+<td><strong>Beat 5 (CTA).</strong> Castle/fireworks or ship-deck clip from his own footage, then end card from Canva template.</td>
+<td>DM me "QUOTE" or tap the link in bio ✨</td>
+<td>"Want a free quote? DM me QUOTE, or tap the link in my bio."</td>
+</tr>
+</tbody>
+</table>
+<h2>Shot list (checklist for Emilio)</h2>
+<ol>
+<li>POV ride-queue clip from his own park footage (or re-use an existing queue clip and film the phone pop-up at home over a screen playing it).</li>
+<li>Phone close-up: staged notification from a test contact, "Your next ride reservation is booked ✨ check your app". Film 2–3 takes.</li>
+<li>Selfie to camera at home: beat 1 line and beat 4 line (hand gesture "one"). Re-use the P3 takes if already filmed, so the body is literally the same edit.</li>
+<li>Laptop/phone shot of the website quote form with dummy data only.</li>
+<li>From his own park footage: resort clip, dining clip, ride-queue clip, castle/fireworks or Disney Cruise Line deck clip.</li>
+<li>End card exported from Canva (same as P3).</li>
+</ol>
+<p><strong>Editing tip:</strong> build P3 first, then duplicate the project and replace only the first 3 seconds. That guarantees the body is identical.</p>
+<h2>Caption (≤100 words)</h2>
+<p>POV: your Disney travel agent texts you your next ride while you're still in line. ✨</p>
+<p>With a vacation package, you pay the same price as booking direct, and my planning is free. Before the trip I help with resort, dates and dining. During the trip I check in every day and make ride and dining reservations for you (ride reservations when the service is purchased).</p>
+<p>The one fee: $150 per booking, only for tickets-only bookings.</p>
+<p>Free quote: DM me "QUOTE" or tap the link in bio.</p>
+<h2>Hashtags (8, same set as P3)</h2>
+<h1>disneytravelagent #disneyworldplanning #disneyvacation #disneyplanning #disneytips #disneyworld #disneyland #universalorlando</h1>
+<h2>First comment (same as P3)</h2>
+<p>What do you want to know about booking with an agent? Ask here and I'll answer. Or DM me "QUOTE" and I'll start your free quote ✨</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p7">
+  <div class="when"><span class="dow">Fri</span><span class="date">Dec 4</span></div>
+  <div class="main">
+    <p class="ch">Instagram · carousel (7 slides)</p>
+    <h2>&quot;Booked your Disney trip direct over Black Friday? You have 30 days to move it to me.&quot;</h2>
+    <p class="note">Have your transfer form link ready for anyone who DMs &quot;TRANSFER&quot;.</p>
+    <div class="strip"><img src="img/carousel-transfer-1.jpg" alt="carousel-transfer slide 1" loading="lazy" width="260"><img src="img/carousel-transfer-2.jpg" alt="carousel-transfer slide 2" loading="lazy" width="260"><img src="img/carousel-transfer-3.jpg" alt="carousel-transfer slide 3" loading="lazy" width="260"><img src="img/carousel-transfer-4.jpg" alt="carousel-transfer slide 4" loading="lazy" width="260"><img src="img/carousel-transfer-5.jpg" alt="carousel-transfer slide 5" loading="lazy" width="260"><img src="img/carousel-transfer-6.jpg" alt="carousel-transfer slide 6" loading="lazy" width="260"><img src="img/carousel-transfer-7.jpg" alt="carousel-transfer slide 7" loading="lazy" width="260"></div>
+    <details><summary>Read the full text</summary><div class="copy"><h2>Slides (1080×1350, 7 slides, ≤20 words each)</h2>
+<p><strong>Slide 1 (hook)</strong>
+Booked your Disney trip direct over Black Friday?
+You have 30 days from booking to move it to me.</p>
+<p><strong>Slide 2</strong>
+You're not stuck planning it alone.
+You gain a planner, free with a vacation package.</p>
+<p><strong>Slide 3</strong>
+What you get:
+Dining reservations
+A plan for each day
+Daily check-ins in the parks
+Ride reservations*
+*when the service is purchased</p>
+<p><strong>Slide 4</strong>
+How to move it:
+DM me "TRANSFER" or use my quote form.
+Then fill out my quick transfer form.</p>
+<p><strong>Slide 5</strong>
+Who qualifies:
+Booked directly with Disney
+Within 30 days of booking
+Not paid in full yet
+Disney must approve</p>
+<p><strong>Slide 6</strong>
+Can't be moved: Universal bookings, tickets-only bookings.
+Tickets-only? I can still plan everything for $150 per booking.</p>
+<p><strong>Slide 7 (CTA)</strong>
+Not sure if you qualify? Ask me.
+DM "TRANSFER" or use the link in bio ✨</p>
+<h2>Caption (≤150 words)</h2>
+<p>Booked Disney yourself during the Black Friday sales? You're not stuck planning it alone. ✨</p>
+<p>You can move a Disney booking to me if you booked directly with Disney, it's within 30 days of booking, and it isn't paid in full yet. Disney has to approve the move.</p>
+<p>With a vacation package, my planning is free. That means help with dining reservations, a plan for each park day, and me checking in every day while you're there (ride reservations when the service is purchased).</p>
+<p>How: DM me "TRANSFER" or use the quote form (link in bio), and I'll send you my quick transfer form to fill out with your booking info.</p>
+<p>Heads up: Universal bookings and tickets-only bookings can't be transferred. Booked tickets only? You can still get my full planning help for my $150 per-booking fee.</p>
+<h2>Hashtags (7)</h2>
+<h1>disneytravelagent #disneyworldplanning #disneyvacation #disneyplanning #disneyworld2027 #disneyland #disneytips</h1>
+<h2>First comment</h2>
+<p>Quick tip: find the date you booked (your Disney confirmation email is a good place to look) and count 30 days from there. Questions? Ask below ✨</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p8">
+  <div class="when"><span class="dow">Sat</span><span class="date">Dec 5</span></div>
+  <div class="main">
+    <p class="ch">Instagram · review spotlight</p>
+    <h2>Chris P., 5 stars</h2>
+    
+    <div class="portrait"><img src="img/review-ig.jpg" alt="Instagram review post" loading="lazy"></div>
+    <details><summary>Read the full text</summary><div class="copy"><h2>Image text (1080×1350, single image)</h2>
+<p><strong>Top (script accent):</strong> happy dreamers</p>
+<p><strong>Review (verbatim):</strong>
+"Emilio was not just an agent but a friend who helped me along the way. He helped me reserve a really cool restaurant for brunch with so many characters, and he even booked rides while I was on a ride. Yes, I could have bought my own tickets, but I would have missed 100% of his expertise!"
+— Chris P., Disneyland (Facebook review)</p>
+<p><strong>Bottom band:</strong> Booked Disney direct? Move it to me within 30 days of booking. <em>(small: Conditions apply.)</em></p>
+<h2>Caption (≤100 words)</h2>
+<p>"He even booked rides while I was on a ride." That's the part my clients mention most. ✨</p>
+<p>If you booked a Disney trip yourself over Black Friday, you can still get this. Booked directly with Disney, within 30 days of booking, and not paid in full yet? Fill out my quick transfer form with your booking info (Disney has to approve). Tickets-only and Universal bookings can't be transferred.</p>
+<p>Thank you, Chris, for letting me be part of your Disneyland trip.</p>
+<p>Request the transfer form or a free quote: link in bio.</p>
+<h2>Hashtags (6)</h2>
+<h1>disneytravelagent #disneyland #disneyvacation #disneyplanning #disneyworldplanning #clientlove</h1>
+<h2>First comment</h2>
+<p>Want to know if your booking is still inside the 30 days? Tell me the date you booked and I'll let you know ✨</p></div></details>
+  </div>
+</article>
+<article class="piece" id="p9">
+  <div class="when"><span class="dow">Sat</span><span class="date">Dec 5</span></div>
+  <div class="main">
+    <p class="ch">Facebook · review spotlight</p>
+    <h2>&quot;Did you book a Disney trip yourself over Black Friday?&quot;</h2>
+    
+    <div class="wide"><img src="img/review-fb.jpg" alt="Facebook review post" loading="lazy"></div>
+    <details><summary>Read the full text</summary><div class="copy"><h2>Post text (50–100 words)</h2>
+<p>Did you book a Disney trip yourself over Black Friday? ✨</p>
+<p>Here's what you'd get. Chris P. said it best after a Disneyland trip: "…he even booked rides while I was on a ride. Yes, I could have bought my own tickets, but I would have missed 100% of his expertise!"</p>
+<p>If you booked within the last 30 days and haven't paid in full, you can move it to me with a quick transfer form (Disney must approve). Tickets-only and Universal bookings can't be transferred.</p>
+<p>Get the form or a free quote: https://www.dreamaboutmagicvacations.com/?utm_source=facebook&amp;utm_medium=social&amp;utm_campaign=2026w48-agent-free&amp;utm_content=p8-review#quote</p>
+<p>Read all my reviews on this page.</p></div></details>
+  </div>
+</article>
+<footer>All designs live in your Canva folder "Marketing 2026-W48". Every quote link carries tracking so we can see which post brought in each request.</footer>
+</div>
