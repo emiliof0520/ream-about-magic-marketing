@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Poppins:wght@400;500;600;700&family=Sacramento&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00969F;--blue:#1C638D;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52;
+--disp:"Fraunces",Georgia,serif;--body:"Poppins",sans-serif;--script:"Sacramento",cursive;--hand:"Caveat",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:var(--body);color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream)}
+.s + .s{margin-top:20px}
+/* paper texture: soft dots */
+.paper{background-color:var(--cream);background-image:radial-gradient(rgba(28,99,141,.07) 2px,transparent 2.5px);background-size:36px 36px}
+.mintbg{background-color:var(--mint);background-image:radial-gradient(rgba(0,150,159,.10) 2px,transparent 2.5px);background-size:36px 36px}
+.pinkbg{background:linear-gradient(160deg,#F8B4C5 0%,var(--pink) 100%)}
+.bluebg{background:var(--blue);color:#fff}
+.logo{position:absolute;width:190px;bottom:40px;right:48px}
+.num{position:absolute;top:44px;right:56px;font-family:var(--hand);font-size:38px;color:var(--pinkd)}
+.script{font-family:var(--script);font-size:88px;line-height:1;color:var(--pinkd)}
+h1,.h{font-family:var(--disp);font-weight:800;letter-spacing:-.02em;line-height:.98;font-variation-settings:"SOFT" 100,"WONK" 1}
+.pol{position:absolute;background:#fff;padding:22px 22px 80px;box-shadow:0 18px 40px rgba(23,58,82,.22)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol .cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-family:var(--hand);font-size:40px;color:var(--ink)}
+.tape{position:absolute;width:170px;height:46px;background:rgba(244,149,173,.75);top:-20px;left:50%;margin-left:-85px;transform:rotate(-4deg)}
+.tape.mint{background:rgba(0,150,159,.55)}
+.tape.butter{background:rgba(255,224,140,.85)}
+.spark{position:absolute;width:var(--w,56px);height:var(--w,56px);background:var(--c,var(--butter));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.pill{display:inline-block;background:var(--teal);color:#fff;font-weight:600;border-radius:999px;padding:12px 30px;font-size:32px}
+.swipe{position:absolute;bottom:56px;left:64px;font-family:var(--hand);font-size:44px;color:var(--blue)}
+.body{font-size:40px;line-height:1.35;font-weight:500}
+.fine{font-size:26px;line-height:1.4;color:#4c6a7d}
+.tick li{list-style:none;font-size:50px;font-weight:500;line-height:1.25;display:flex;gap:22px;align-items:flex-start;padding:22px 0;border-bottom:3px dashed rgba(28,99,141,.18)}
+.tick li:last-child{border-bottom:0}
+.tick li b{flex:0 0 64px;height:64px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:32px}
+</style></head><body>
+
+<!-- 1 HOOK -->
+<section class="s paper" id="s1">
+  <div class="pol" style="left:120px;top:110px;width:840px;height:640px;transform:rotate(-3deg)"><div class="tape"></div><img src="img/paris.jpg" style="object-position:30% 50%"><div class="cap">Disneyland Paris, me ✨</div></div>
+  <div class="spark" style="--w:70px;left:70px;top:70px"></div>
+  <div class="spark" style="--w:44px;--c:var(--pink);left:985px;top:690px"></div>
+  <div style="position:absolute;left:72px;right:72px;top:820px">
+    <h1 style="font-size:104px;color:var(--blue)">Does a Disney travel agent <span style="color:var(--pinkd)">cost extra?</span></h1>
+    <div class="script" style="margin-top:18px;font-size:80px">honest answer inside</div>
+  </div>
+  <div class="swipe" style="left:auto;right:64px;bottom:60px;font-size:50px">swipe →</div>
+</section>
+
+<!-- 2 SAME PRICE -->
+<section class="s mintbg" id="s2">
+  <div class="num">2/8</div>
+  <div style="position:absolute;left:72px;top:110px;width:520px">
+    <div class="script" style="font-size:76px">short answer:</div>
+    <h1 style="font-size:150px;color:var(--blue);margin-top:4px">Nope.</h1>
+    <p class="body" style="margin-top:34px;font-size:46px">Book a vacation package with me and you pay the <b style="color:var(--teal)">same price</b> as booking direct.</p>
+  </div>
+  <div class="pol" style="left:640px;top:150px;width:380px;height:520px;transform:rotate(5deg)"><div class="tape mint"></div><img src="img/epcot.jpg"><div class="cap">EPCOT day</div></div>
+  <div style="position:absolute;left:72px;right:72px;top:820px;background:#fff;border-radius:28px;padding:56px 56px;display:flex;align-items:center;gap:44px;box-shadow:0 14px 30px rgba(23,58,82,.12)">
+    <div class="h" style="font-size:150px;color:var(--pinkd);white-space:nowrap;line-height:.9">$0</div>
+    <div class="body" style="font-size:44px">My planning fee on vacation packages. <span style="font-family:var(--hand);font-size:46px;color:var(--teal)">yes, really</span></div>
+  </div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 3 YOU PAY DISNEY -->
+<section class="s paper" id="s3">
+  <div class="num">3/8</div>
+  <div class="pol" style="left:80px;top:100px;width:470px;height:620px;transform:rotate(-4deg)"><div class="tape butter"></div><img src="img/cruisedeck.jpg"><div class="cap">on board 🛳</div></div>
+  <div style="position:absolute;left:600px;top:150px;width:410px">
+    <div class="script" style="font-size:70px">where your money goes</div>
+    <h1 style="font-size:78px;color:var(--blue);margin-top:10px">Straight to Disney or Universal.</h1>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:800px;display:flex;flex-direction:column;gap:26px">
+    <div style="display:flex;gap:26px;align-items:center;background:#fff;border-radius:24px;padding:30px 38px"><div style="font-size:60px">🔒</div><div class="body" style="font-size:38px">You pay through a <b>secure booking portal</b>, not to me.</div></div>
+    <div style="display:flex;gap:26px;align-items:center;background:#fff;border-radius:24px;padding:30px 38px"><div style="font-size:60px">🗓️</div><div class="body" style="font-size:38px"><b>Payment plans</b> available. Ask me!</div></div>
+  </div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 4 THE ONE FEE -->
+<section class="s pinkbg" id="s4">
+  <div class="num" style="color:#fff">4/8</div>
+  <div style="position:absolute;left:72px;top:110px;right:72px;text-align:center">
+    <div class="script" style="color:#fff;font-size:84px">full transparency</div>
+    <h1 style="font-size:96px;color:#fff;margin-top:6px">The one fee I charge</h1>
+  </div>
+  <!-- ticket stub -->
+  <div style="position:absolute;left:110px;right:110px;top:440px;height:440px;background:var(--cream);border-radius:30px;display:flex;box-shadow:0 20px 40px rgba(120,30,60,.25)">
+    <div style="flex:1;padding:56px 60px;border-right:6px dashed rgba(226,112,143,.5);display:flex;flex-direction:column;justify-content:center">
+      <div class="h" style="font-size:190px;color:var(--pinkd);line-height:.9">$150</div>
+      <div class="body" style="font-size:38px;margin-top:18px">per booking · <b>tickets-only</b></div>
+    </div>
+    <div style="width:230px;display:grid;place-items:center;font-family:var(--hand);font-size:44px;color:var(--teal);text-align:center;line-height:1.05;padding:20px">ADMIT<br>ONE<br>planner</div>
+  </div>
+  <div style="position:absolute;left:110px;right:110px;top:950px;background:#fff;border-radius:24px;padding:36px 44px;text-align:center">
+    <div class="body" style="font-size:42px">Tickets inside a vacation package?</div>
+    <div class="h" style="font-size:72px;color:var(--teal);margin-top:6px">Still free.</div>
+  </div>
+  <div class="spark" style="--w:60px;left:60px;top:400px;--c:#fff"></div>
+  <div class="spark" style="--w:40px;left:980px;top:880px;--c:var(--butter)"></div>
+</section>
+
+<!-- 5 BEFORE YOUR TRIP -->
+<section class="s paper" id="s5">
+  <div class="num">5/8</div>
+  <div class="pol" style="left:590px;top:80px;width:440px;height:580px;transform:rotate(4deg)"><div class="tape"></div><img src="img/keepsakes.jpg"><div class="cap">VIP tour goodies</div></div>
+  <div style="position:absolute;left:72px;top:120px;width:520px">
+    <div class="script" style="font-size:72px">before your trip,</div>
+    <h1 style="font-size:118px;color:var(--blue)">I handle it.</h1>
+    <p class="body" style="margin-top:28px;font-size:40px;max-width:470px">The planning stress? That part's mine.</p>
+  </div>
+  <ul class="tick" style="position:absolute;left:72px;right:72px;top:740px;background:#fff;border-radius:28px;padding:26px 52px;box-shadow:0 14px 30px rgba(23,58,82,.10)">
+    <li><b>✓</b><span>Resort + dates that fit you</span></li>
+    <li><b>✓</b><span>Dining reservations</span></li>
+    <li><b>✓</b><span>A plan for every park day</span></li>
+  </ul>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 6 IN THE PARKS -->
+<section class="s bluebg" id="s6">
+  <div class="num" style="color:var(--pink)">6/8</div>
+  <div style="position:absolute;left:72px;top:110px;width:540px">
+    <div class="script" style="font-size:76px;color:var(--pink)">while you're</div>
+    <h1 style="font-size:108px;color:#fff">in the parks</h1>
+    <p class="body" style="margin-top:30px;color:#fff;font-size:38px">I'm still on your team.</p>
+  </div>
+  <div class="pol" style="left:650px;top:90px;width:360px;height:470px;transform:rotate(5deg)"><div class="tape butter"></div><img src="img/mainst.jpg"><div class="cap">Main Street</div></div>
+  <!-- chat bubbles -->
+  <div style="position:absolute;left:72px;right:72px;top:650px;display:flex;flex-direction:column;gap:26px">
+    <div style="align-self:flex-start;max-width:760px;background:#fff;color:var(--ink);border-radius:36px 36px 36px 8px;padding:28px 38px;font-size:38px;font-weight:500">Good morning! ☀️ Checking in. Here's today's plan.</div>
+    <div style="align-self:flex-start;max-width:760px;background:var(--pink);color:var(--ink);border-radius:36px 36px 36px 8px;padding:28px 38px;font-size:38px;font-weight:500">Ride reservation booked for you ✨*</div>
+    <div style="align-self:flex-end;max-width:520px;background:var(--teal);color:#fff;border-radius:36px 36px 8px 36px;padding:28px 38px;font-size:38px;font-weight:500">you're the best 😭</div>
+  </div>
+  <p class="fine" style="position:absolute;left:72px;bottom:56px;color:#c9dbe8">*Ride reservations when the service is purchased. Example messages.</p>
+</section>
+
+<!-- 7 TRANSFER -->
+<section class="s mintbg" id="s7">
+  <div class="num">7/8</div>
+  <div style="position:absolute;left:72px;top:110px;right:72px">
+    <div class="script" style="font-size:76px">already booked Disney direct?</div>
+    <h1 style="font-size:96px;color:var(--blue);margin-top:8px">You may still be able to move it to me.</h1>
+  </div>
+  <div style="position:absolute;left:72px;top:560px;width:440px;height:440px;background:#fff;border-radius:30px;box-shadow:0 14px 30px rgba(23,58,82,.12);overflow:hidden;text-align:center">
+    <div style="background:var(--pinkd);color:#fff;font-weight:600;font-size:34px;padding:20px">FROM YOUR BOOKING DATE</div>
+    <div class="h" style="font-size:210px;color:var(--teal);line-height:1;margin-top:30px">30</div>
+    <div class="body" style="font-size:40px">days</div>
+  </div>
+  <ul style="position:absolute;left:560px;right:72px;top:570px;list-style:none;display:flex;flex-direction:column;gap:26px;font-size:40px;font-weight:500;line-height:1.3">
+    <li>✓ Booked directly with Disney</li>
+    <li>✓ Not paid in full yet</li>
+    <li>✓ Disney approves the transfer</li>
+    <li style="color:#4c6a7d;font-size:32px">Universal and tickets-only bookings can't be moved.</li>
+  </ul>
+  <div style="position:absolute;left:72px;top:1080px"><span class="pill" style="font-size:40px;padding:18px 40px">DM me "TRANSFER"</span></div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 8 CTA -->
+<section class="s paper" id="s8">
+  <div class="pol" style="left:90px;top:90px;width:430px;height:500px;transform:rotate(-5deg)"><div class="tape mint"></div><img src="img/mickeymeet.jpg" style="object-position:30% 50%"><div class="cap">see you there!</div></div>
+  <div style="position:absolute;left:570px;top:120px;right:64px">
+    <div class="script" style="font-size:72px">ready to plan?</div>
+    <h1 style="font-size:92px;color:var(--blue)">Your free quote</h1>
+    <div style="margin-top:28px;display:flex;flex-direction:column;gap:14px;font-size:36px;font-weight:600">
+      <span>🔗 link in bio</span><span>💬 or DM me <span style="color:var(--pinkd)">"QUOTE"</span></span>
+    </div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:680px;background:#fff;border-radius:28px;padding:44px 52px;box-shadow:0 14px 30px rgba(23,58,82,.12)">
+    <div style="color:var(--teal);font-size:44px;letter-spacing:6px">★★★★★</div>
+    <p class="h" style="font-size:54px;font-weight:600;color:var(--ink);margin-top:14px;line-height:1.15">"He even booked rides while I was on a ride."</p>
+    <p class="body" style="font-size:30px;margin-top:16px;color:#4c6a7d">Chris P., Disneyland · Facebook review</p>
+  </div>
+  <div style="position:absolute;left:72px;bottom:56px;display:flex;gap:22px;align-items:center">
+    <img src="img/adp.jpg" style="height:110px;border-radius:10px"><img src="img/uor.jpg" style="height:110px;border-radius:10px"><img src="img/ush.jpg" style="height:110px;border-radius:10px">
+  </div>
+  <img class="logo" src="img/logo.png" style="bottom:50px;width:170px">
+</section>
+</body></html>
