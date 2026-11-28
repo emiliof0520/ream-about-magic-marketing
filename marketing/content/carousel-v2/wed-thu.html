@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Poppins:wght@400;500;600;700&family=Sacramento&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00969F;--blue:#1C638D;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52;
+--disp:"Fraunces",Georgia,serif;--body:"Poppins",sans-serif;--script:"Sacramento",cursive;--hand:"Caveat",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:var(--body);color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream)}
+.s + .s{margin-top:20px}
+/* paper texture: soft dots */
+.paper{background-color:var(--cream);background-image:radial-gradient(rgba(28,99,141,.07) 2px,transparent 2.5px);background-size:36px 36px}
+.mintbg{background-color:var(--mint);background-image:radial-gradient(rgba(0,150,159,.10) 2px,transparent 2.5px);background-size:36px 36px}
+.pinkbg{background:linear-gradient(160deg,#F8B4C5 0%,var(--pink) 100%)}
+.bluebg{background:var(--blue);color:#fff}
+.logo{position:absolute;width:190px;bottom:40px;right:48px}
+.num{position:absolute;top:44px;right:56px;font-family:var(--hand);font-size:38px;color:var(--pinkd)}
+.script{font-family:var(--script);font-size:88px;line-height:1;color:var(--pinkd)}
+h1,.h{font-family:var(--disp);font-weight:800;letter-spacing:-.02em;line-height:.98;font-variation-settings:"SOFT" 100,"WONK" 1}
+.pol{position:absolute;background:#fff;padding:22px 22px 80px;box-shadow:0 18px 40px rgba(23,58,82,.22)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol .cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-family:var(--hand);font-size:40px;color:var(--ink)}
+.tape{position:absolute;width:170px;height:46px;background:rgba(244,149,173,.75);top:-20px;left:50%;margin-left:-85px;transform:rotate(-4deg)}
+.tape.mint{background:rgba(0,150,159,.55)}
+.tape.butter{background:rgba(255,224,140,.85)}
+.spark{position:absolute;width:var(--w,56px);height:var(--w,56px);background:var(--c,var(--butter));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.pill{display:inline-block;background:var(--teal);color:#fff;font-weight:600;border-radius:999px;padding:12px 30px;font-size:32px}
+.swipe{position:absolute;bottom:56px;left:64px;font-family:var(--hand);font-size:44px;color:var(--blue)}
+.body{font-size:40px;line-height:1.35;font-weight:500}
+.fine{font-size:26px;line-height:1.4;color:#4c6a7d}
+.tick li{list-style:none;font-size:50px;font-weight:500;line-height:1.25;display:flex;gap:22px;align-items:flex-start;padding:22px 0;border-bottom:3px dashed rgba(28,99,141,.18)}
+.tick li:last-child{border-bottom:0}
+.tick li b{flex:0 0 64px;height:64px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:32px}
+</style><style>
+.st{width:1080px;height:1920px;position:relative;overflow:hidden}
+.sticker{position:absolute;left:140px;right:140px;border:5px dashed rgba(28,99,141,.35);border-radius:28px;display:grid;place-items:center;font-family:var(--hand);font-size:40px;color:rgba(28,99,141,.55);background:rgba(255,255,255,.55)}
+.vs{font-family:var(--script);font-size:120px;color:var(--pinkd);text-align:center;line-height:1}
+.opt{position:absolute;width:440px;text-align:center}
+.opt .pol{position:relative;display:block;width:440px;height:520px}
+.opt .lbl{font-family:var(--disp);font-weight:800;font-size:60px;color:var(--blue);margin-top:34px;line-height:1.05}
+.big{position:absolute;inset:0}
+.big img{width:100%;height:100%;object-fit:cover}
+</style></head><body>
+<!-- W1 intro -->
+<section class="st pinkbg" id="w1">
+  <div class="spark" style="--w:90px;left:120px;top:300px;--c:#fff"></div>
+  <div class="spark" style="--w:60px;left:880px;top:420px;--c:var(--butter)"></div>
+  <div style="position:absolute;left:80px;right:80px;top:560px;text-align:center;color:#fff">
+    <div class="script" style="color:#fff;font-size:110px">let's play</div>
+    <h1 style="font-size:150px;color:#fff;margin-top:10px">This<br>or that?</h1>
+    <p class="body" style="font-size:48px;margin-top:40px">Disney vs. Universal edition 🏰🦖</p>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:220px;text-align:center;font-family:var(--hand);font-size:56px;color:#fff">tap to vote →</div>
+  <img class="logo" src="img/logo.png" style="left:50%;margin-left:-110px;width:220px;bottom:80px">
+</section>
+
+<!-- W2 castle vs hogwarts -->
+<section class="st paper" id="w2">
+  <div style="position:absolute;left:0;right:0;top:180px;text-align:center"><div class="script" style="font-size:90px">round 1</div><h1 style="font-size:96px;color:var(--blue)">Pick your castle</h1></div>
+  <div class="opt" style="left:70px;top:520px"><div class="pol" style="transform:rotate(-4deg)"><div class="tape"></div><img src="img/mickeycastle.jpg" style="object-position:62% 50%"></div><div class="lbl">Cinderella<br>Castle</div></div>
+  <div class="opt" style="right:70px;top:520px"><div class="pol" style="transform:rotate(4deg)"><div class="tape mint"></div><img src="img/hogwarts-crop.jpg" style="object-position:40% 30%"></div><div class="lbl">Hogwarts</div></div>
+  <div class="vs" style="position:absolute;left:0;right:0;top:760px">or</div>
+  <div class="sticker" style="top:1400px;height:220px">poll sticker here</div>
+</section>
+
+<!-- W3 ride style -->
+<section class="st mintbg" id="w3">
+  <div style="position:absolute;left:0;right:0;top:180px;text-align:center"><div class="script" style="font-size:90px">round 2</div><h1 style="font-size:96px;color:var(--blue)">Your ride style?</h1></div>
+  <div class="opt" style="left:70px;top:520px"><div class="pol" style="transform:rotate(-4deg)"><div class="tape butter"></div><img src="img/tiana.jpg"></div><div class="lbl">Slow &amp; dreamy</div></div>
+  <div class="opt" style="right:70px;top:520px"><div class="pol" style="transform:rotate(4deg)"><div class="tape"></div><img src="img/velocicoaster.jpg" style="object-position:50% 40%"></div><div class="lbl">Fast &amp; screaming</div></div>
+  <div class="vs" style="position:absolute;left:0;right:0;top:760px">or</div>
+  <div class="sticker" style="top:1400px;height:220px">poll sticker here</div>
+</section>
+
+<!-- W4 snacks -->
+<section class="st paper" id="w4">
+  <div style="position:absolute;left:0;right:0;top:220px;text-align:center"><div class="script" style="font-size:90px">round 3</div><h1 style="font-size:110px;color:var(--blue)">Snack time</h1></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;display:flex;flex-direction:column;gap:34px;align-items:center">
+    <div style="width:100%;background:#fff;border-radius:40px;padding:50px;text-align:center;box-shadow:0 14px 30px rgba(23,58,82,.10)"><div style="font-size:130px">🍦</div><div class="h" style="font-size:80px;color:var(--pinkd);margin-top:10px">Dole Whip</div></div>
+    <div class="vs">or</div>
+    <div style="width:100%;background:#fff;border-radius:40px;padding:50px;text-align:center;box-shadow:0 14px 30px rgba(23,58,82,.10)"><div style="font-size:130px">🍺</div><div class="h" style="font-size:80px;color:var(--teal);margin-top:10px">Butterbeer</div></div>
+  </div>
+  <div class="sticker" style="top:1660px;height:170px">poll sticker here</div>
+</section>
+
+<!-- W5 quiz -->
+<section class="st bluebg" id="w5">
+  <div class="big" style="opacity:.35"><img src="img/epic.jpg"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,99,141,.55),rgba(28,99,141,.95) 70%)"></div>
+  <div style="position:absolute;left:80px;right:80px;top:300px;text-align:center">
+    <div class="script" style="font-size:100px;color:var(--pink)">pop quiz</div>
+    <h1 style="font-size:104px;color:#fff;margin-top:10px">Which theme park opened in Orlando in 2025?</h1>
+  </div>
+  <div class="sticker" style="top:1100px;height:460px;background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.5);color:#fff">quiz sticker here:<br>EPCOT · Epic Universe · Volcano Bay</div>
+  <div style="position:absolute;left:0;right:0;bottom:170px;text-align:center;font-family:var(--hand);font-size:48px;color:var(--butter)">answer on the next slide 👀</div>
+</section>
+
+<!-- W6 answer + soft CTA -->
+<section class="st paper" id="w6">
+  <div class="pol" style="left:200px;top:170px;width:680px;height:820px;transform:rotate(-3deg)"><div class="tape mint"></div><img src="img/epic.jpg" style="object-position:50% 30%"><div class="cap">Epic Universe ✨</div></div>
+  <div style="position:absolute;left:80px;right:80px;top:1100px;text-align:center">
+    <h1 style="font-size:84px;color:var(--blue)">Epic Universe!<br><span style="color:var(--pinkd)">May 22, 2025</span></h1>
+    <p class="body" style="font-size:44px;margin-top:30px">Team Disney, team Universal or both? I plan all of them. ✨</p>
+  </div>
+  <div class="sticker" style="top:1600px;height:170px">link sticker: Plan my trip</div>
+</section>
+
+<!-- T1 photo dump cover -->
+<section class="s" id="t1" style="background:#000">
+  <div class="big"><img src="img/hulk.jpg" style="object-position:50% 60%"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(23,58,82,.85) 100%)"></div>
+  <div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff">
+    <div class="script" style="font-size:96px;color:var(--pink)">photo dump</div>
+    <h1 style="font-size:118px;color:#fff">My Universal faves in 5 pics</h1>
+  </div>
+  <div class="swipe" style="left:auto;right:64px;bottom:56px;color:#fff;font-size:50px">swipe →</div>
+</section>
+
+<section class="s paper" id="t2">
+  <div class="pol" style="left:110px;top:90px;width:860px;height:1060px;transform:rotate(-3deg)"><div class="tape" style="background:#FFE9A8;opacity:.85"></div><img src="img/velocicoaster.jpg"><div class="cap" style="font-size:48px">VelociCoaster 🦖</div></div>
+  <div style="position:absolute;right:56px;bottom:36px;font-family:var(--disp);font-weight:800;font-size:110px;color:var(--pinkd);opacity:.9">1</div>
+  <img class="logo" src="img/logo.png" style="left:60px;right:auto;width:170px;bottom:46px">
+</section>
+<section class="s mintbg" id="t3">
+  <div class="pol" style="left:110px;top:90px;width:860px;height:1060px;transform:rotate(3deg)"><div class="tape" style="background:#F495AD;opacity:.85"></div><img src="img/hogwarts-crop.jpg"><div class="cap" style="font-size:48px">Hogwarts said hi 🪄</div></div>
+  <div style="position:absolute;right:56px;bottom:36px;font-family:var(--disp);font-weight:800;font-size:110px;color:var(--pinkd);opacity:.9">2</div>
+  <img class="logo" src="img/logo.png" style="left:60px;right:auto;width:170px;bottom:46px">
+</section>
+<section class="s paper" id="t4">
+  <div class="pol" style="left:110px;top:90px;width:860px;height:1060px;transform:rotate(-2deg)"><div class="tape" style="background:#00969F;opacity:.85"></div><img src="img/epic.jpg"><div class="cap" style="font-size:48px">Epic Universe ✨</div></div>
+  <div style="position:absolute;right:56px;bottom:36px;font-family:var(--disp);font-weight:800;font-size:110px;color:var(--pinkd);opacity:.9">3</div>
+  <img class="logo" src="img/logo.png" style="left:60px;right:auto;width:170px;bottom:46px">
+</section>
+<section class="s mintbg" id="t5">
+  <div class="pol" style="left:110px;top:90px;width:860px;height:1060px;transform:rotate(3deg)"><div class="tape" style="background:#FFE9A8;opacity:.85"></div><img src="img/stellanova.jpg"><div class="cap" style="font-size:48px">Stella Nova Resort</div></div>
+  <div style="position:absolute;right:56px;bottom:36px;font-family:var(--disp);font-weight:800;font-size:110px;color:var(--pinkd);opacity:.9">4</div>
+  <img class="logo" src="img/logo.png" style="left:60px;right:auto;width:170px;bottom:46px">
+</section>
+<section class="s paper" id="t6">
+  <div class="pol" style="left:110px;top:90px;width:860px;height:1060px;transform:rotate(-3deg)"><div class="tape" style="background:#F495AD;opacity:.85"></div><img src="img/hulk.jpg"><div class="cap" style="font-size:48px">Hulk at sunset 🌅</div></div>
+  <div style="position:absolute;right:56px;bottom:36px;font-family:var(--disp);font-weight:800;font-size:110px;color:var(--pinkd);opacity:.9">5</div>
+  <img class="logo" src="img/logo.png" style="left:60px;right:auto;width:170px;bottom:46px">
+</section>
+<!-- T7 engagement -->
+<section class="s pinkbg" id="t7">
+  <div style="position:absolute;left:80px;right:80px;top:330px;text-align:center;color:#fff">
+    <div class="script" style="font-size:100px;color:#fff">okay, be honest</div>
+    <h1 style="font-size:124px;color:#fff;margin-top:10px">Which one's your favorite?</h1>
+    <div style="display:flex;justify-content:center;gap:22px;margin-top:70px">
+      <span class="h" style="width:120px;height:120px;border-radius:50%;background:#fff;color:var(--pinkd);display:grid;place-items:center;font-size:70px">1</span>
+      <span class="h" style="width:120px;height:120px;border-radius:50%;background:#fff;color:var(--pinkd);display:grid;place-items:center;font-size:70px">2</span>
+      <span class="h" style="width:120px;height:120px;border-radius:50%;background:#fff;color:var(--pinkd);display:grid;place-items:center;font-size:70px">3</span>
+      <span class="h" style="width:120px;height:120px;border-radius:50%;background:#fff;color:var(--pinkd);display:grid;place-items:center;font-size:70px">4</span>
+      <span class="h" style="width:120px;height:120px;border-radius:50%;background:#fff;color:var(--pinkd);display:grid;place-items:center;font-size:70px">5</span>
+    </div>
+    <p style="font-family:var(--hand);font-size:60px;margin-top:60px">tell me in the comments 👇</p>
+  </div>
+  <img class="logo" src="img/logo.png" style="left:50%;margin-left:-110px;width:220px;bottom:70px">
+</section>
+</body></html>
