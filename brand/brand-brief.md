@@ -130,3 +130,12 @@ Taken from the site's "Every kind of dreamer" section (inferred — confirm deta
 - **Reply-time promise:** "within one business day" (website + all content).
 - **Reviews:** Chris P.'s review was 5 stars; OK to show 5 stars on review graphics.
 - **Blog header photo:** Emilio's Disneyland Paris castle selfie. Keep "Epic Universe" mentions.
+
+## 11. Content mix (owner request 2026-11-28: "not SALES SALES SALES")
+Emilio wants the page to be fun and varied, not repetitive selling. Every weekly plan follows this mix (roughly, per 5 posts):
+- **Inspire (1–2):** dreamy, scroll-stopping park/ship/resort moments, photo dumps, "places that feel like magic". No hard CTA.
+- **Help (1):** genuinely useful tips and guides (crowd calendars, what to pack, ride tips, Epic Universe first-timer tips). Soft CTA at most.
+- **Entertain / Connect (1):** Emilio's personality: POVs, this-or-that, rankings, behind the scenes, his own trip stories, trends, polls/quizzes in Stories.
+- **Proof (≤1):** real reviews and client moments, framed as a thank-you or story, not an ad.
+- **Sell (1, max 2):** offers, "free planning", transfers, quote CTAs.
+Rules: never two sales posts back to back; never repeat the same message or same script in one week; vary formats (carousel, reel, photo dump, story, single image); every post should be worth saving or sharing even if the reader never books. Use Emilio's own photos from marketing/photos/library.csv and rotate them so the same photo isn't used twice in two weeks.
