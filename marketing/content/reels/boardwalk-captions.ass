@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,100,&H00FFFFFF,&H00FFFFFF,&H00523A17,&H64000000,-1,0,0,0,100,100,0,0,1,9,4,2,70,70,600,1
+Style: Lbl,Sacramento,170,&H00FFFFFF,&H00FFFFFF,&H008D631C,&H64000000,-1,0,0,0,100,100,0,0,1,7,4,8,60,60,300,1
+Style: Lbl2,Poppins,54,&H00FFFFFF,&H00FFFFFF,&H009F9600,&H009F9600,-1,0,0,0,100,100,1,0,3,14,0,8,60,60,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.18,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Come with me
+Dialogue: 1,0:00:01.20,0:00:02.72,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}to Disney's {\c&HA8E9FF&}BoardWalk{\c&HFFFFFF&}
+Dialogue: 1,0:00:02.74,0:00:04.00,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}at Walt Disney World
+Dialogue: 1,0:00:04.24,0:00:04.90,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Picture this:
+Dialogue: 1,0:00:05.06,0:00:06.18,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}a {\c&HA8E9FF&}seaside{\c&HFFFFFF&} boardwalk
+Dialogue: 1,0:00:06.20,0:00:07.14,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}right by EPCOT
+Dialogue: 1,0:00:07.40,0:00:08.04,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}The lobby?
+Dialogue: 1,0:00:08.06,0:00:08.74,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}{\c&HA8E9FF&}Gorgeous.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.90,0:00:09.90,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}This is a 3-bedroom
+Dialogue: 1,0:00:09.92,0:00:10.80,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}{\c&HA8E9FF&}Grand Villa{\c&HFFFFFF&}
+Dialogue: 1,0:00:10.98,0:00:12.34,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}It sleeps up to {\c&HA8E9FF&}12{\c&HFFFFFF&} people
+Dialogue: 1,0:00:12.36,0:00:13.04,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}and it's basically
+Dialogue: 1,0:00:13.06,0:00:14.18,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}a {\c&HA8E9FF&}whole house{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.40,0:00:15.04,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}{\c&HA8E9FF&}Full kitchen{\c&HFFFFFF&},
+Dialogue: 1,0:00:15.14,0:00:16.54,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}so breakfast is on you,
+Dialogue: 1,0:00:16.56,0:00:17.48,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}not on your budget
+Dialogue: 1,0:00:17.60,0:00:18.38,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}3 bedrooms,
+Dialogue: 1,0:00:18.55,0:00:19.38,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}3 bathrooms
+Dialogue: 1,0:00:19.58,0:00:20.72,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}and a {\c&HA8E9FF&}whirlpool tub{\c&HFFFFFF&}
+Dialogue: 1,0:00:20.74,0:00:22.51,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}with a little {\c&HA8E9FF&}Disney surprise{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.72,0:00:24.42,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Even a {\c&HA8E9FF&}washer and dryer{\c&HFFFFFF&}
+Dialogue: 1,0:00:24.74,0:00:26.02,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Parents, you're welcome
+Dialogue: 1,0:00:26.19,0:00:26.83,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}And then...
+Dialogue: 1,0:00:26.97,0:00:28.13,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}this balcony {\c&HA8E9FF&}view{\c&HFFFFFF&},
+Dialogue: 1,0:00:28.15,0:00:29.13,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}{\c&HA8E9FF&}oh my gosh!{\c&HFFFFFF&}
+Dialogue: 1,0:00:29.30,0:00:30.49,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Perfect for a big family
+Dialogue: 1,0:00:30.51,0:00:31.63,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}or a {\c&HA8E9FF&}group trip{\c&HFFFFFF&}
+Dialogue: 1,0:00:32.09,0:00:32.77,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Want to stay here?
+Dialogue: 1,0:00:32.85,0:00:33.83,Cap,,0,0,0,,{\fad(40,0)\fscx70\fscy70\t(0,140,\fscx104\fscy104)\t(140,220,\fscx100\fscy100)}Let's plan it {\c&HA8E9FF&}together{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.00,0:00:04.07,Lbl,,0,0,0,,{\fad(200,150)}Disney's BoardWalk
+Dialogue: 0,0:00:08.75,0:00:14.23,Lbl,,0,0,0,,{\fad(200,150)\fs130}3-Bedroom Grand Villa
+Dialogue: 0,0:00:10.94,0:00:14.23,Lbl2,,0,0,0,,{\fad(150,150)}SLEEPS UP TO 12
+Dialogue: 0,0:00:26.08,0:00:29.16,Lbl,,0,0,0,,{\fad(200,150)}the view
