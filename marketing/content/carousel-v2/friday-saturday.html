@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Poppins:wght@400;500;600;700&family=Sacramento&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00969F;--blue:#1C638D;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52;
+--disp:"Fraunces",Georgia,serif;--body:"Poppins",sans-serif;--script:"Sacramento",cursive;--hand:"Caveat",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:var(--body);color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cream)}
+.s + .s{margin-top:20px}
+/* paper texture: soft dots */
+.paper{background-color:var(--cream);background-image:radial-gradient(rgba(28,99,141,.07) 2px,transparent 2.5px);background-size:36px 36px}
+.mintbg{background-color:var(--mint);background-image:radial-gradient(rgba(0,150,159,.10) 2px,transparent 2.5px);background-size:36px 36px}
+.pinkbg{background:linear-gradient(160deg,#F8B4C5 0%,var(--pink) 100%)}
+.bluebg{background:var(--blue);color:#fff}
+.logo{position:absolute;width:190px;bottom:40px;right:48px}
+.num{position:absolute;top:44px;right:56px;font-family:var(--hand);font-size:38px;color:var(--pinkd)}
+.script{font-family:var(--script);font-size:88px;line-height:1;color:var(--pinkd)}
+h1,.h{font-family:var(--disp);font-weight:800;letter-spacing:-.02em;line-height:.98;font-variation-settings:"SOFT" 100,"WONK" 1}
+.pol{position:absolute;background:#fff;padding:22px 22px 80px;box-shadow:0 18px 40px rgba(23,58,82,.22)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol .cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-family:var(--hand);font-size:40px;color:var(--ink)}
+.tape{position:absolute;width:170px;height:46px;background:rgba(244,149,173,.75);top:-20px;left:50%;margin-left:-85px;transform:rotate(-4deg)}
+.tape.mint{background:rgba(0,150,159,.55)}
+.tape.butter{background:rgba(255,224,140,.85)}
+.spark{position:absolute;width:var(--w,56px);height:var(--w,56px);background:var(--c,var(--butter));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.pill{display:inline-block;background:var(--teal);color:#fff;font-weight:600;border-radius:999px;padding:12px 30px;font-size:32px}
+.swipe{position:absolute;bottom:56px;left:64px;font-family:var(--hand);font-size:44px;color:var(--blue)}
+.body{font-size:40px;line-height:1.35;font-weight:500}
+.fine{font-size:26px;line-height:1.4;color:#4c6a7d}
+.tick li{list-style:none;font-size:50px;font-weight:500;line-height:1.25;display:flex;gap:22px;align-items:flex-start;padding:22px 0;border-bottom:3px dashed rgba(28,99,141,.18)}
+.tick li:last-child{border-bottom:0}
+.tick li b{flex:0 0 64px;height:64px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:32px}
+</style><style>
+.fb{width:1200px;height:630px;position:relative;overflow:hidden}
+.bigq{font-family:var(--disp);font-weight:600;line-height:1.18;color:var(--ink)}
+.row{display:flex;gap:22px;align-items:center;background:#fff;border-radius:24px;padding:26px 36px;font-size:38px;font-weight:500;box-shadow:0 10px 24px rgba(23,58,82,.08)}
+.row b.ic{flex:0 0 62px;height:62px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:32px}
+</style></head><body>
+<!-- F1 HOOK -->
+<section class="s pinkbg" id="f1">
+  <div class="pol" style="left:110px;top:90px;width:560px;height:700px;transform:rotate(-4deg)"><div class="tape butter"></div><img src="img/tiana.jpg"><div class="cap">Magic Kingdom ✨</div></div>
+  <div style="position:absolute;right:60px;top:300px;width:330px;height:330px;border-radius:50%;background:var(--cream);display:grid;place-items:center;text-align:center;transform:rotate(8deg);box-shadow:0 16px 34px rgba(120,30,60,.25)">
+    <div><div class="h" style="font-size:150px;color:var(--teal);line-height:.85">30</div><div style="font-family:var(--hand);font-size:44px;color:var(--pinkd)">days from<br>booking</div></div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:860px">
+    <div class="script" style="font-size:78px;color:#fff">booked over Black Friday?</div>
+    <h1 style="font-size:92px;color:#fff;margin-top:6px">You can still move your Disney trip to me.</h1>
+  </div>
+  <div class="swipe" style="left:auto;right:64px;color:#fff;font-size:50px">swipe →</div>
+</section>
+
+<!-- F2 -->
+<section class="s paper" id="f2">
+  <div class="num">2/7</div>
+  <div style="position:absolute;left:72px;top:120px;width:560px">
+    <div class="script" style="font-size:74px">good news:</div>
+    <h1 style="font-size:104px;color:var(--blue)">You're not planning it alone.</h1>
+    <p class="body" style="margin-top:32px;font-size:44px;max-width:520px">You gain a planner, <b style="color:var(--teal)">free</b> with a vacation package.</p>
+  </div>
+  <div class="pol" style="left:640px;top:170px;width:390px;height:540px;transform:rotate(5deg)"><div class="tape"></div><img src="img/carsland.jpg" style="object-position:45% 50%"><div class="cap">Cars Land</div></div>
+  <div class="pol" style="left:330px;top:780px;width:470px;height:380px;transform:rotate(-3deg)"><div class="tape mint"></div><img src="img/nightcastle.jpg" style="object-position:50% 30%"><div class="cap">castle at night</div></div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- F3 -->
+<section class="s mintbg" id="f3">
+  <div class="num">3/7</div>
+  <div style="position:absolute;left:72px;top:110px;width:560px">
+    <div class="script" style="font-size:74px">what you get</div>
+    <h1 style="font-size:100px;color:var(--blue)">Me, on your team.</h1>
+  </div>
+  <div class="pol" style="left:660px;top:80px;width:360px;height:470px;transform:rotate(5deg)"><div class="tape butter"></div><img src="img/monsters.jpg"><div class="cap">hi from Monstropolis</div></div>
+  <ul class="tick" style="position:absolute;left:72px;right:72px;top:620px;background:#fff;border-radius:28px;padding:22px 52px;box-shadow:0 14px 30px rgba(23,58,82,.10)">
+    <li><b>✓</b><span>Dining reservations</span></li>
+    <li><b>✓</b><span>A plan for each day</span></li>
+    <li><b>✓</b><span>Daily check-ins in the parks</span></li>
+    <li><b>✓</b><span>Ride reservations*</span></li>
+  </ul>
+  <p class="fine" style="position:absolute;left:72px;bottom:60px">*when the service is purchased</p>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- F4 -->
+<section class="s paper" id="f4">
+  <div class="num">4/7</div>
+  <div style="position:absolute;left:72px;right:72px;top:110px">
+    <div class="script" style="font-size:76px">it's easy</div>
+    <h1 style="font-size:110px;color:var(--blue)">How to move it</h1>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:430px;display:flex;flex-direction:column;gap:44px">
+    <div class="row" style="padding:58px 48px;font-size:48px"><b class="ic" style="flex-basis:84px;height:84px;font-size:46px;background:var(--pinkd)">1</b><span>DM me <b style="color:var(--pinkd)">"TRANSFER"</b> or use my quote form.</span></div>
+    <div class="row" style="padding:58px 48px;font-size:48px"><b class="ic" style="flex-basis:84px;height:84px;font-size:46px">2</b><span>Fill out my quick transfer form.</span></div>
+    <div class="row" style="padding:58px 48px;font-size:48px"><b class="ic" style="flex-basis:84px;height:84px;font-size:46px;background:var(--blue)">3</b><span>I take it from there. <span style="font-family:var(--hand);font-size:50px;color:var(--teal)">that's it!</span></span></div>
+  </div>
+  <div class="spark" style="--w:60px;left:950px;top:150px"></div>
+  <div class="spark" style="--w:40px;--c:var(--pink);left:900px;top:240px"></div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- F5 -->
+<section class="s mintbg" id="f5">
+  <div class="num">5/7</div>
+  <div style="position:absolute;left:72px;right:72px;top:110px">
+    <div class="script" style="font-size:76px">who qualifies?</div>
+    <h1 style="font-size:100px;color:var(--blue)">Check all four:</h1>
+  </div>
+  <ul class="tick" style="position:absolute;left:72px;right:72px;top:400px;background:#fff;border-radius:28px;padding:26px 56px;box-shadow:0 14px 30px rgba(23,58,82,.10)">
+    <li><b>✓</b><span>Booked directly with Disney</span></li>
+    <li><b>✓</b><span>Within 30 days of booking</span></li>
+    <li><b>✓</b><span>Not paid in full yet</span></li>
+    <li><b>✓</b><span>Disney approves the transfer</span></li>
+  </ul>
+  <div class="pol" style="left:640px;top:960px;width:330px;height:300px;transform:rotate(-5deg)"><div class="tape"></div><img src="img/dlphotel.jpg" style="object-position:50% 35%"><div class="cap">Paris</div></div>
+  <img class="logo" src="img/logo.png" style="left:72px;right:auto">
+</section>
+
+<!-- F6 -->
+<section class="s bluebg" id="f6">
+  <div class="num" style="color:var(--pink)">6/7</div>
+  <div style="position:absolute;left:72px;right:72px;top:110px">
+    <div class="script" style="font-size:76px;color:var(--pink)">good to know</div>
+    <h1 style="font-size:100px;color:#fff">What can't be moved</h1>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:440px;display:flex;flex-direction:column;gap:32px">
+    <div style="background:rgba(255,255,255,.1);border:3px solid rgba(255,255,255,.25);border-radius:24px;padding:46px 48px;font-size:48px;font-weight:500;color:#fff">✕ &nbsp;Universal bookings</div>
+    <div style="background:rgba(255,255,255,.1);border:3px solid rgba(255,255,255,.25);border-radius:24px;padding:46px 48px;font-size:48px;font-weight:500;color:#fff">✕ &nbsp;Tickets-only bookings</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:900px;background:var(--cream);border-radius:28px;padding:50px 52px;color:var(--ink)">
+    <div class="script" style="font-size:62px;color:var(--pinkd)">tickets-only?</div>
+    <p class="body" style="font-size:44px;margin-top:8px">I can still plan everything for <b class="h" style="font-size:66px;color:var(--teal)">$150</b> per booking.</p>
+  </div>
+</section>
+
+<!-- F7 -->
+<section class="s paper" id="f7">
+  <div class="pol" style="left:90px;top:100px;width:440px;height:560px;transform:rotate(-4deg)"><div class="tape mint"></div><img src="img/starblaster.jpg"><div class="cap">see you soon!</div></div>
+  <div style="position:absolute;left:580px;top:150px;right:64px">
+    <div class="script" style="font-size:72px">not sure if you qualify?</div>
+    <h1 style="font-size:110px;color:var(--blue)">Ask me!</h1>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:760px;background:#fff;border-radius:28px;padding:48px 52px;box-shadow:0 14px 30px rgba(23,58,82,.12);text-align:center">
+    <div class="body" style="font-size:40px">DM me</div>
+    <div class="h" style="font-size:110px;color:var(--pinkd);margin:6px 0 10px">"TRANSFER"</div>
+    <div class="body" style="font-size:38px">or use the link in bio ✨</div>
+  </div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- R1 IG REVIEW -->
+<section class="s paper" id="r1">
+  <div class="pol" style="left:600px;top:70px;width:420px;height:350px;transform:rotate(5deg)"><div class="tape"></div><img src="img/pixarpier.jpg"><div class="cap">Disneyland Resort</div></div>
+  <div style="position:absolute;left:72px;top:110px;width:500px">
+    <div class="script" style="font-size:80px">happy dreamers</div>
+    <div style="color:var(--teal);font-size:58px;letter-spacing:8px;margin-top:20px">★★★★★</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:470px;background:#fff;border-radius:30px;padding:56px 60px 50px;box-shadow:0 14px 30px rgba(23,58,82,.12)">
+    <div class="h" style="position:absolute;top:-70px;left:40px;font-size:220px;color:var(--pink);line-height:1">“</div>
+    <p class="bigq" style="font-size:43px">Emilio was not just an agent but a friend who helped me along the way. He helped me reserve a really cool restaurant for brunch with so many characters, and he even booked rides while I was on a ride. Yes, I could have bought my own tickets, but I would have missed 100% of his expertise!</p>
+    <p class="body" style="font-size:30px;margin-top:24px;color:#4c6a7d">Chris P., Disneyland · Facebook review</p>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;background:var(--teal);color:#fff;padding:34px 72px 38px">
+    <div style="font-size:38px;font-weight:600;line-height:1.25">Booked Disney direct? Move it to me within 30 days of booking.</div>
+    <div style="font-size:24px;margin-top:8px;opacity:.85">Conditions apply.</div>
+  </div>
+</section>
+
+<!-- R2 FB REVIEW -->
+<section class="fb paper" id="r2">
+  <div class="pol" style="left:50px;top:70px;width:330px;height:420px;padding:16px 16px 62px;transform:rotate(-4deg)"><div class="tape"></div><img src="img/pixarpier.jpg" style="object-position:20% 50%"><div class="cap" style="font-size:32px;bottom:12px">Disneyland Resort</div></div>
+  <div style="position:absolute;left:430px;right:50px;top:46px">
+    <div style="display:flex;align-items:baseline;gap:22px"><div class="script" style="font-size:62px">happy dreamers</div><div style="color:var(--teal);font-size:38px;letter-spacing:5px">★★★★★</div></div>
+    <p class="bigq" style="font-size:31px;margin-top:10px">“Emilio was not just an agent but a friend who helped me along the way. He helped me reserve a really cool restaurant for brunch with so many characters, and he even booked rides while I was on a ride. Yes, I could have bought my own tickets, but I would have missed 100% of his expertise!”</p>
+    <p class="body" style="font-size:22px;margin-top:12px;color:#4c6a7d">Chris P., Disneyland · Facebook review</p>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;background:var(--teal);color:#fff;padding:18px 50px;display:flex;justify-content:space-between;align-items:center">
+    <div style="font-size:27px;font-weight:600">Booked Disney direct? Move it to me within 30 days of booking.</div>
+    <div style="font-size:19px;opacity:.85">Conditions apply.</div>
+  </div>
+</section>
+</body></html>
