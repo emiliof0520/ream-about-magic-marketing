@@ -40,3 +40,7 @@ Planning your own? I'd love to help. Link in bio ✨
 
 Facebook text:
 Messages like this make my week 💛 Thank you, Chris, for trusting me with your Disneyland trip! Read the full review on my page, and if you're dreaming up your own Disney or Universal trip, I'd love to help: https://www.dreamaboutmagicvacations.com/?utm_source=facebook&utm_medium=social&utm_campaign=2026w48-agent-free&utm_content=p8-review#quote
+
+## Tue 12/1 — SWAP: BoardWalk Grand Villa reel replaces Reel A (owner OK pending)
+File: marketing/content/reels/boardwalk-grand-villa-reel-v2-editorial.mp4 · post 7:00 PM ET · caption in chat 2026-11-28.
+Reel A (problem-first hook) moves to a later week; hook test redesigned with two different reels.

@@ -139,3 +139,13 @@ Emilio wants the page to be fun and varied, not repetitive selling. Every weekly
 - **Proof (≤1):** real reviews and client moments, framed as a thank-you or story, not an ad.
 - **Sell (1, max 2):** offers, "free planning", transfers, quote CTAs.
 Rules: never two sales posts back to back; never repeat the same message or same script in one week; vary formats (carousel, reel, photo dump, story, single image); every post should be worth saving or sharing even if the reader never books. Use Emilio's own photos from marketing/photos/library.csv and rotate them so the same photo isn't used twice in two weeks.
+
+## 12. Reel house style (approved by Emilio 2026-11-28)
+Editorial look, based on the BoardWalk Grand Villa reel (marketing/content/reels/boardwalk-build-editorial.py):
+- Opening title: bold white Poppins line + pink Fraunces italic line, top-left.
+- Captions word by word (Poppins bold, cream), key words in gold Fraunces italic, lower-middle (safe from IG UI).
+- Small yellow JetBrains Mono ALL-CAPS tags naming each scene.
+- Warm cinematic color grade + soft vignette; slow push-in on every clip; hard cuts on the voice.
+- No logo during the video; logo only on the deep-blue end card ("Want to stay here? *Let's plan it.*" + LINK IN BIO tag).
+- No music baked in: Emilio adds trending/soft audio in the app at ~10–15% volume.
+- Privacy: never show guest names on TVs, room numbers, key cards or close-up strangers.
