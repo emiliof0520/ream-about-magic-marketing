@@ -44,3 +44,7 @@ Messages like this make my week 💛 Thank you, Chris, for trusting me with your
 ## Tue 12/1 — SWAP: BoardWalk Grand Villa reel replaces Reel A (owner OK pending)
 File: marketing/content/reels/boardwalk-grand-villa-reel-v2-editorial.mp4 · post 7:00 PM ET · caption in chat 2026-11-28.
 Reel A (problem-first hook) moves to a later week; hook test redesigned with two different reels.
+
+## UPDATE 2026-11-30
+- BoardWalk reel was posted Sun 11/29 (a day early, fine). Tuesday slot is now: Facebook blog share (P4) + share the BoardWalk reel to Facebook/TikTok if not done.
+- Test quote submissions (2, by Emilio on 11/12) moved to Wix trash at his request.
