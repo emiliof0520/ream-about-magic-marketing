@@ -4,7 +4,7 @@ channel: blog
 goal: lead
 persona: "First-Timer Family" (A); secondary "Celebrating Couple" (B)
 offer: Free Disney & Universal vacation planning with a vacation package ($150 planning fee per booking for tickets-only)
-status: designed
+status: published
 publish_on: 2026-11-30
 cta: Get your free quote (website quote form)
 utm: ?utm_source=blog&utm_medium=organic&utm_campaign=2026w48-agent-free&utm_content=p1-agent-free-cta
