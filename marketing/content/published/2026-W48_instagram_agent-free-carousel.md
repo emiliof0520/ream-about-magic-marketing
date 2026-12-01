@@ -4,7 +4,7 @@ channel: instagram
 goal: awareness
 persona: A "First-Timer Family" (secondary: B "Celebrating Couple")
 offer: Free planning with a vacation package ($150 tickets-only fee stated openly)
-status: designed
+status: published
 publish_on: 2026-11-30
 cta: Free quote via link in bio, or DM "QUOTE"
 utm: ?utm_source=instagram&utm_medium=bio&utm_campaign=2026w48-agent-free (bio link: https://www.dreamaboutmagicvacations.com/?utm_source=instagram&utm_medium=bio&utm_campaign=2026w48-agent-free#quote)
