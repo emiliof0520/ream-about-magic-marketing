@@ -202,6 +202,7 @@ function onChange(e) {
     var cur = Array.isArray(s.values[name]) ? s.values[name] : [];
     var add = Array.prototype.slice.call(t.files || []);
     store.setValue(name, cur.concat(add).slice(0, 3));
+    t.value = "";
     lastKey = "";
   } else if (f.control === "rating") {
     store.setValue(name, Number(t.value));
@@ -212,7 +213,7 @@ function onChange(e) {
   }
 }
 
-formEl.addEventListener("input", onChange);
+formEl.addEventListener("input", function (e) { if (e.target.type !== "file") onChange(e); });
 formEl.addEventListener("change", function (e) { if (e.target.type === "checkbox" || e.target.type === "radio" || e.target.type === "file" || e.target.tagName === "SELECT") onChange(e); });
 formEl.addEventListener("focusout", function (e) {
   var n = e.target.name;

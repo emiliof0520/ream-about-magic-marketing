@@ -7,3 +7,4 @@
 | 2026-11-30 | 2026-W48_blog_are-disney-travel-agents-free | Wix Blog (Magic Journal) | https://www.dreamaboutmagicvacations.com/post.html?slug=are-disney-travel-agents-free | published | Emilio |
 | 2026-11-30 | 2026-W48_instagram_agent-free-carousel | Instagram carousel | @dreamaboutmagic05 (posted by Emilio) | published | Emilio |
 | 2026-12-01 | 2026-W48_reel_boardwalk-grand-villa | TikTok | posted by Emilio | published | Emilio |
+| 2026-12-02 | review-page | Wix site | https://www.dreamaboutmagicvacations.com/review.html (Client Review form, stars + up to 3 photos, noindex, not in nav) | published | Emilio |
