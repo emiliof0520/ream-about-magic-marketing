@@ -145,7 +145,8 @@ Editorial look, based on the BoardWalk Grand Villa reel (marketing/content/reels
 - Opening title: bold white Poppins line + pink Fraunces italic line, top-left.
 - Captions word by word (Poppins bold, cream), key words in gold Fraunces italic, lower-middle (safe from IG UI).
 - Small yellow JetBrains Mono ALL-CAPS tags naming each scene.
-- Warm cinematic color grade + soft vignette; slow push-in on every clip; hard cuts on the voice.
+- Color grade: BRIGHT and vibrant (Emilio found the BoardWalk reel too dark, 2026-12-02). Lift exposure/shadows, boost saturation and vibrance, no darkening vignette. Check frames for brightness before export. Slow push-in on every clip; hard cuts on the voice.
+- Footage shot in Log (e.g. Apple Log) is flat/grey by design: convert to normal color (Rec.709) first, then grade bright.
 - No logo during the video; logo only on the deep-blue end card ("Want to stay here? *Let's plan it.*" + LINK IN BIO tag).
 - No music baked in: Emilio adds trending/soft audio in the app at ~10–15% volume.
 - Privacy: never show guest names on TVs, room numbers, key cards or close-up strangers.
