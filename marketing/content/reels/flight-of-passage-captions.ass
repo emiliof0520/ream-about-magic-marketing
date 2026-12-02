@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: T1,Poppins,170,&H00F4F5F9,&H00FFFFFF,&H00523A17,&H64000000,-1,0,0,0,100,100,-2,0,1,5,10,7,84,84,360,1
+Style: T2,Fraunces SemiBold,132,&H00AD95F4,&H00FFFFFF,&H00523A17,&H64000000,0,-1,0,0,100,100,-1,0,1,5,10,7,84,84,560,1
+Style: Tag,JetBrains Mono SemiBold,34,&H00523A17,&H00FFFFFF,&H00A8E9FF,&H00A8E9FF,0,0,0,0,100,100,3,0,3,10,0,7,84,84,280,1
+Style: Cap,Poppins,96,&H00F4F5F9,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,-1,0,1,0,6,2,80,80,600,1
+Style: CapI,Fraunces SemiBold,110,&H00A8E9FF,&H00FFFFFF,&H00000000,&H96000000,0,-1,0,0,100,100,-1,0,1,0,6,2,80,80,600,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.10,0:00:02.50,T1,,0,0,0,,{\fad(80,80)\fscx80\fscy80\t(0,150,\fscx100\fscy100)}POV:
+Dialogue: 2,0:00:00.35,0:00:02.50,T2,,0,0,0,,{\fad(80,80)\fscx80\fscy80\t(0,150,\fscx100\fscy100)}you're riding\NFlight of Passage
+Dialogue: 2,0:00:02.50,0:00:07.80,Tag,,0,0,0,,{\fad(100,100)} PANDORA · DISNEY'S ANIMAL KINGDOM 
+Dialogue: 1,0:00:05.10,0:00:06.40,Cap,,0,0,0,,{\fad(80,80)\fscx80\fscy80\t(0,150,\fscx100\fscy100)}grab your goggles
+Dialogue: 1,0:00:06.40,0:00:07.80,Cap,,0,0,0,,{\fad(80,80)\fscx80\fscy80\t(0,150,\fscx100\fscy100)}hop on your {\fnFraunces SemiBold\i1\b0\c&HA8E9FF&\fs110}banshee
+Dialogue: 1,0:00:07.80,0:00:09.20,CapI,,0,0,0,,{\fad(80,80)\fscx80\fscy80\t(0,150,\fscx100\fscy100)}and… fly.
+Dialogue: 1,0:00:19.00,0:00:21.20,Cap,,0,0,0,,{\fad(80,80)\fscx80\fscy80\t(0,150,\fscx100\fscy100)}worth {\fnFraunces SemiBold\i1\b0\c&HA8E9FF&\fs110}every{\fnPoppins\i0\b1\c&HF4F5F9&\fs96} minute in line
