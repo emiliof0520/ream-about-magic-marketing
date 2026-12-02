@@ -73,6 +73,14 @@ function fieldHtml(f, s) {
       if (f.otherOption) html += '<option value="' + OTHER + '"' + (other ? " selected" : "") + ">" + esc(f.otherOption.label || "Other") + "</option>";
       html += "</select>";
       if (other) html += '<input type="text" class="other-input" name="' + esc(f.target) + '__other" aria-label="' + esc(f.label) + ', other" placeholder="Tell me more" value="' + esc(otherText(f, v) || "") + '" style="margin-top:8px">';
+    } else if (f.control === "file") {
+      var files = Array.isArray(v) ? v : [];
+      html += '<label class="photo-drop" for="' + id + '"><span class="photo-btn">&#128247; Add photos</span><span class="photo-hint">Up to 3 photos · JPG, PNG or HEIC</span></label>';
+      html += '<input id="' + id + '" class="photo-input" type="file" accept="image/*" multiple name="' + esc(f.target) + '"' + aria + '>';
+      html += '<div class="photo-list">' + files.map(function (fl, i) {
+        var url = (typeof File !== "undefined" && fl instanceof File) ? URL.createObjectURL(fl) : "";
+        return '<span class="photo-thumb">' + (url ? '<img src="' + url + '" alt="">' : "") + '<button type="button" class="photo-x" data-i="' + i + '" data-name="' + esc(f.target) + '" aria-label="Remove photo">&times;</button></span>';
+      }).join("") + "</div>";
     } else if (f.control === "rating") {
       html += '<div class="stars" role="radiogroup" aria-label="' + esc(f.label) + '">';
       for (var r = 5; r >= 1; r--) {
@@ -81,7 +89,7 @@ function fieldHtml(f, s) {
       html += "</div>";
     } else if (f.control === "checkbox") {
       html += '<label class="opt" for="' + id + '"><input id="' + id + '" type="checkbox" name="' + esc(f.target) + '"' + (v === true ? " checked" : "") + aria + "> " + esc(f.label) + reqMark(f, s) + "</label>";
-    } else if (["payment", "appointment", "unknown", "file", "signature", "address"].indexOf(f.control) >= 0) {
+    } else if (["payment", "appointment", "unknown", "signature", "address"].indexOf(f.control) >= 0) {
       html += '<p class="help">This question can\'t be answered here yet. Please mention it in your message.</p>';
     } else {
       var val = f.validation || {};
@@ -102,7 +110,7 @@ function structureKey(s) {
   if (s.closed) return "closed";
   if (s.outcome) return "done";
   return "step" + s.step + ":" + visibleFields(s).map(function (f) {
-    return f.target + (f.required ? "!" : "") + (isOther(f, s.values[f.target]) ? "o" : "");
+    return f.target + (f.required ? "!" : "") + (isOther(f, s.values[f.target]) ? "o" : "") + (f.control === "file" ? "#" + ((s.values[f.target] || []).length) : "");
   }).join(",");
 }
 
@@ -190,6 +198,11 @@ function onChange(e) {
     store.setValue(name, otherValue(f, " "));
   } else if (f.control === "phone") {
     store.setValue(name, toPhone(t.value));
+  } else if (f.control === "file") {
+    var cur = Array.isArray(s.values[name]) ? s.values[name] : [];
+    var add = Array.prototype.slice.call(t.files || []);
+    store.setValue(name, cur.concat(add).slice(0, 3));
+    lastKey = "";
   } else if (f.control === "rating") {
     store.setValue(name, Number(t.value));
   } else if (f.control === "number") {
@@ -200,13 +213,17 @@ function onChange(e) {
 }
 
 formEl.addEventListener("input", onChange);
-formEl.addEventListener("change", function (e) { if (e.target.type === "checkbox" || e.target.type === "radio" || e.target.tagName === "SELECT") onChange(e); });
+formEl.addEventListener("change", function (e) { if (e.target.type === "checkbox" || e.target.type === "radio" || e.target.type === "file" || e.target.tagName === "SELECT") onChange(e); });
 formEl.addEventListener("focusout", function (e) {
   var n = e.target.name;
   if (n && !/__other$/.test(n) && fieldByTarget(store.getState(), n)) store.validate(n);
 });
 formEl.addEventListener("click", function (e) {
   if (e.target && e.target.id === "back") { store.previous(); }
+  if (e.target && e.target.classList && e.target.classList.contains("photo-x")) {
+    var nm = e.target.getAttribute("data-name"), idx = Number(e.target.getAttribute("data-i"));
+    var arr = (store.getState().values[nm] || []).slice(); arr.splice(idx, 1); store.setValue(nm, arr);
+  }
 });
 formEl.addEventListener("submit", function (e) {
   var s = store.getState();

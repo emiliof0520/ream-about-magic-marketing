@@ -29,6 +29,16 @@
 .stars label:hover,.stars label:hover~label,.stars input:checked~label{color:#F5B83D}
 .stars input:focus-visible+label{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
 .stars label:active{transform:scale(1.15)}
+.photo-input{position:absolute;opacity:0;width:1px;height:1px}
+.photo-drop{display:flex;flex-direction:column;align-items:center;gap:6px;border:2px dashed var(--mint);border-radius:16px;padding:22px;cursor:pointer;background:#fff;text-align:center}
+.photo-drop:hover{border-color:var(--teal)}
+.photo-input:focus-visible+.photo-list,.photo-drop:focus-within{outline:2px solid var(--blue)}
+.photo-btn{display:block;font-weight:600;color:var(--blue)}
+.photo-hint{display:block;font-size:.85rem;font-weight:400;opacity:.7}
+.photo-list{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.photo-thumb{position:relative;width:84px;height:84px;border-radius:12px;overflow:hidden;background:var(--mint)}
+.photo-thumb img{width:100%;height:100%;object-fit:cover}
+.photo-x{position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;border:0;background:rgba(23,58,82,.8);color:#fff;font-size:18px;line-height:1;cursor:pointer}
 </style>
 </head>
 <body>
