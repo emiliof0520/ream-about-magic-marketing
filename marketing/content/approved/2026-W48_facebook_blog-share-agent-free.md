@@ -8,7 +8,7 @@ status: draft
 publish_on: 2026-12-01
 cta: Read the blog post; get a free quote
 utm: "Blog link: ?utm_source=facebook&utm_medium=social&utm_campaign=2026w48-agent-free&utm_content=p4-blog-share | Quote link: ?utm_source=facebook&utm_medium=social&utm_campaign=2026w48-agent-free&utm_content=p4-quote#quote"
-visuals: "[Canva link: 1200x630 crop of the P1 blog header, to be added by creative-designer]"
+visuals: marketing/content/carousel-v2/facebook-blog-share.jpg (1200x630, source blog-share-fb.html)
 notes: >
   Shares P1 (marketing/content/drafts/2026-W48_blog_are-disney-travel-agents-free.md). All facts from brand/brand-brief.md §2 and §10.
   Blog URL uses this site's format post.html?slug=<slug>&utm_... (not /post/<slug>). Publisher: click-test the
