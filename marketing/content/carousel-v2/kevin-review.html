@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Poppins:wght@400;500;600;700&family=Sacramento&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00969F;--blue:#1C638D;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52;
+--disp:"Fraunces",Georgia,serif;--body:"Poppins",sans-serif;--script:"Sacramento",cursive;--hand:"Caveat",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:var(--body);color:var(--ink)}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden}
+.fb{width:1200px;height:630px;position:relative;overflow:hidden}
+.s + .fb{margin-top:20px}
+.paper{background-color:var(--cream);background-image:radial-gradient(rgba(28,99,141,.07) 2px,transparent 2.5px);background-size:36px 36px}
+.script{font-family:var(--script);line-height:1;color:var(--pinkd)}
+.h{font-family:var(--disp);font-weight:800;letter-spacing:-.02em;line-height:.98;font-variation-settings:"SOFT" 100,"WONK" 1}
+.pol{position:absolute;background:#fff;padding:22px 22px 80px;box-shadow:0 18px 40px rgba(23,58,82,.22)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol .cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-family:var(--hand);font-size:40px;color:var(--ink)}
+.tape{position:absolute;width:170px;height:46px;background:rgba(0,150,159,.55);top:-20px;left:50%;margin-left:-85px;transform:rotate(-4deg)}
+.bigq{font-family:var(--disp);font-weight:600;line-height:1.18;color:var(--ink)}
+.hl{background:linear-gradient(transparent 58%,rgba(255,224,140,.95) 58%)}
+.who{color:#4c6a7d;font-weight:500}
+</style></head><body>
+
+<!-- IG 4:5 -->
+<section class="s paper" id="ig">
+  <div class="pol" style="left:574px;top:64px;width:440px;height:600px;transform:rotate(4deg)"><div class="tape"></div><img src="img/kevin-mnsshp.jpg" style="object-position:50% 30%"><div class="cap">Not-So-Scary Halloween Party</div></div>
+  <div style="position:absolute;left:72px;top:120px;width:480px">
+    <div class="script" style="font-size:84px">happy dreamers</div>
+    <div style="color:var(--teal);font-size:58px;letter-spacing:8px;margin-top:22px">★★★★★</div>
+    <div class="h" style="font-size:64px;color:var(--blue);margin-top:40px">“There’s no better way to experience Disney!”</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:740px;background:#fff;border-radius:30px;padding:54px 60px 46px;box-shadow:0 14px 30px rgba(23,58,82,.12)">
+    <div class="h" style="position:absolute;top:-70px;left:40px;font-size:220px;color:var(--pink);line-height:1">“</div>
+    <p class="bigq" style="font-size:41px">Emilio is amazing! He is extremely knowledgeable about the Disney experience and impeccably well-prepared. <span class="hl">Emilio checks in throughout your trip to get you the rides and reservations you want.</span></p>
+    <p class="who" style="font-size:30px;margin-top:22px">Kevin M., Walt Disney World</p>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;bottom:54px;display:flex;justify-content:space-between;align-items:center">
+    <div style="font-family:var(--hand);font-size:50px;color:var(--teal)">thank you, Kevin! 💛</div>
+    <img src="img/logo.png" style="width:190px">
+  </div>
+</section>
+
+<!-- Facebook 1200x630 -->
+<section class="fb paper" id="fb">
+  <div class="pol" style="left:56px;top:46px;width:340px;height:520px;padding:16px 16px 62px;transform:rotate(-3deg)"><div class="tape"></div><img src="img/kevin-mnsshp.jpg" style="object-position:50% 30%"><div class="cap" style="font-size:30px;bottom:14px">Not-So-Scary Halloween Party</div></div>
+  <div style="position:absolute;left:450px;right:56px;top:52px">
+    <div style="display:flex;align-items:baseline;gap:22px"><div class="script" style="font-size:64px">happy dreamers</div><div style="color:var(--teal);font-size:38px;letter-spacing:5px">★★★★★</div></div>
+    <p class="bigq" style="font-size:33px;margin-top:14px">“Emilio is amazing! He is extremely knowledgeable about the Disney experience and impeccably well-prepared. <span class="hl">Emilio checks in throughout your trip to get you the rides and reservations you want.</span> There’s no better way to experience Disney!”</p>
+    <p class="who" style="font-size:23px;margin-top:14px">Kevin M., Walt Disney World</p>
+  </div>
+  <div style="position:absolute;left:450px;right:56px;bottom:38px;display:flex;justify-content:space-between;align-items:center">
+    <div style="font-family:var(--hand);font-size:40px;color:var(--teal)">thank you, Kevin! 💛</div>
+    <img src="img/logo.png" style="width:150px">
+  </div>
+</section>
+</body></html>
