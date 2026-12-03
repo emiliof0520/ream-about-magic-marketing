@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Poppins:wght@400;500;600;700&family=Sacramento&family=Caveat:wght@600&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00969F;--blue:#1C638D;--navy:#123E5C;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Poppins,sans-serif;color:var(--ink)}
+section{position:relative;overflow:hidden;margin-bottom:20px}
+.s{width:1080px;height:1350px}.st{width:1080px;height:1920px}.fb{width:1200px;height:630px}
+.paper{background-color:var(--cream);background-image:radial-gradient(rgba(28,99,141,.07) 2px,transparent 2.5px);background-size:36px 36px}
+.mintbg{background-color:var(--mint);background-image:radial-gradient(rgba(0,150,159,.10) 2px,transparent 2.5px);background-size:36px 36px}
+.navybg{background:linear-gradient(170deg,#1C638D 0%,#123E5C 100%);color:#fff}
+.h{font-family:Fraunces;font-weight:800;letter-spacing:-.02em;line-height:.98;font-variation-settings:"SOFT" 100,"WONK" 1}
+.script{font-family:Sacramento;line-height:1;color:var(--pinkd)}
+.hand{font-family:Caveat}
+.tag{display:inline-block;font-family:"JetBrains Mono";font-weight:600;background:var(--butter);color:var(--ink);padding:10px 20px;letter-spacing:2px;font-size:26px}
+.pill{display:inline-block;background:var(--teal);color:#fff;font-weight:600;border-radius:999px;padding:14px 34px;font-size:32px}
+.hl{background:linear-gradient(transparent 58%,rgba(255,224,140,.95) 58%)}
+.photo{border-radius:28px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.pol{position:absolute;background:#fff;padding:18px 18px 70px;box-shadow:0 18px 40px rgba(23,58,82,.22)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol .cap{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:Caveat;font-size:36px;color:var(--ink)}
+.tape{position:absolute;width:160px;height:42px;background:rgba(244,149,173,.8);top:-18px;left:50%;margin-left:-80px;transform:rotate(-4deg)}
+.card{background:#fff;border-radius:28px;padding:36px 42px;box-shadow:0 14px 30px rgba(23,58,82,.12)}
+.num{position:absolute;top:44px;right:56px;font-family:Caveat;font-size:38px;color:var(--pinkd)}
+.logo{position:absolute;width:170px;bottom:40px;right:52px}
+.li{display:flex;gap:22px;align-items:flex-start;font-size:36px;line-height:1.3;font-weight:500;padding:18px 0;border-bottom:3px dashed rgba(28,99,141,.16)}
+.li:last-child{border-bottom:0}
+.li>b{flex:0 0 58px;height:58px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:30px}
+.src{font-size:20px;color:#6b8596}
+</style></head><body>
+
+<!-- 1 HOOK -->
+<section class="s navybg" id="s1">
+  <div class="photo" style="position:absolute;left:60px;right:60px;top:60px;height:560px"><img src="img/jonas.jpg" style="object-position:50% 30%"></div>
+  <div style="position:absolute;left:72px;right:72px;top:670px">
+    <span class="tag">JUST ANNOUNCED · SUMMER 2027</span>
+    <div class="h" style="font-size:96px;margin-top:30px">The Jonas Brothers are sailing with <span style="color:var(--pink)">Disney Cruise Line</span> 🎤🚢</div>
+    <div class="hand" style="font-size:50px;color:var(--butter);margin-top:36px">JonasCon at Sea → swipe for the details</div>
+  </div>
+</section>
+
+<!-- 2 SAILINGS -->
+<section class="s paper" id="s2">
+  <div class="num">2/5</div>
+  <div style="position:absolute;left:72px;right:72px;top:110px">
+    <div class="script" style="font-size:84px">only two sailings</div>
+    <div class="h" style="font-size:80px;color:var(--blue);margin-top:14px">Pick your ship ⚓</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:420px;display:grid;gap:30px">
+    <div class="card"><div class="tag" style="background:var(--mint)">DISNEY FANTASY</div>
+      <div class="h" style="font-size:62px;margin-top:20px;color:var(--ink)">Sun, July 25, 2027</div>
+      <p style="font-size:34px;margin-top:10px">5-night Bahamian · from <b>Port Canaveral, FL</b></p></div>
+    <div class="card"><div class="tag" style="background:#FCD9E2">DISNEY DESTINY</div>
+      <div class="h" style="font-size:62px;margin-top:20px;color:var(--ink)">Mon, July 26, 2027</div>
+      <p style="font-size:34px;margin-top:10px">5-night Bahamian · from <b>Fort Lauderdale, FL</b></p></div>
+  </div>
+  <p style="position:absolute;left:72px;right:300px;bottom:70px;font-size:32px;line-height:1.35;font-weight:500">Both stop in <b>Nassau</b>, <b>Disney Castaway Cay</b> and <b>Disney Lookout Cay at Lighthouse Point</b> 🏝️</p>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 3 WHAT'S ON BOARD -->
+<section class="s mintbg" id="s3">
+  <div class="num">3/5</div>
+  <div style="position:absolute;left:72px;right:72px;top:110px">
+    <div class="script" style="font-size:84px">what's on board</div>
+    <div class="h" style="font-size:80px;color:var(--blue);margin-top:14px">A live concert <span class="hl">at sea</span> 🎶</div>
+  </div>
+  <div class="card" style="position:absolute;left:72px;right:72px;top:420px;padding:20px 42px">
+    <div class="li"><b>🎤</b><span>Kevin, Joe and Nick come aboard in <b>Nassau</b> for a live concert in the Walt Disney Theatre (about 45 min)</span></div>
+    <div class="li"><b>🎟️</b><span>Every guest gets to attend one of three performances</span></div>
+    <div class="li"><b>🪩</b><span>Deck party, trivia & superfan challenges, films, crafts, karaoke</span></div>
+    <div class="li"><b>✨</b><span>Plus everything you love on a Disney cruise: dining, Broadway-style shows, characters</span></div>
+  </div>
+  <p class="src" style="position:absolute;left:72px;right:300px;bottom:64px;font-size:24px;line-height:1.4">The brothers don't sail the full voyage. Show times and seating shared closer to sailing.</p>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 4 BOOKING RULES -->
+<section class="s paper" id="s4">
+  <div class="num">4/5</div>
+  <div style="position:absolute;left:72px;right:72px;top:100px">
+    <span class="tag" style="background:var(--pink);color:#fff">BOOKING OPENS MON, DEC 7, 2026</span>
+    <div class="h" style="font-size:70px;color:var(--blue);margin-top:26px">Read this before you book 📝</div>
+  </div>
+  <div class="card" style="position:absolute;left:72px;right:72px;top:390px;padding:16px 42px">
+    <div class="li" style="font-size:31px"><b>1</b><span><b>Nonrefundable deposit</b> due by midnight the day you book</span></div>
+    <div class="li" style="font-size:31px"><b>2</b><span><b>No date changes.</b> You'd have to cancel and rebook (fees apply)</span></div>
+    <div class="li" style="font-size:31px"><b>3</b><span>Can't combine with other offers, discounts or future cruise credits</span></div>
+    <div class="li" style="font-size:31px"><b>4</b><span>Want Vacation Protection? Add it <b>when you book</b>, not later</span></div>
+    <div class="li" style="font-size:31px"><b>5</b><span>No early booking for Castaway Club members, and the main guest must stay on the reservation</span></div>
+  </div>
+  <img class="logo" src="img/logo.png">
+</section>
+
+<!-- 5 CTA -->
+<section class="s navybg" id="s5">
+  <div class="num" style="color:var(--butter)">5/5</div>
+  <div class="pol" style="left:600px;top:90px;width:400px;height:520px;transform:rotate(4deg)"><div class="tape"></div><img src="img/cruisedeck.jpg" style="object-position:50% 40%"><div class="cap">see you on board!</div></div>
+  <div style="position:absolute;left:72px;top:140px;width:500px">
+    <div class="script" style="font-size:84px;color:var(--pink)">want in?</div>
+    <div class="h" style="font-size:84px;margin-top:20px">Let me get you ready for Monday</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:720px">
+    <p style="font-size:38px;line-height:1.4;font-weight:500">Send me <b style="color:var(--butter)">which ship, who's going and your cabin wishes</b> before Dec 7, and I'll be ready to book the moment it opens. My help is free.</p>
+    <div style="margin-top:46px;display:flex;gap:22px;align-items:center;flex-wrap:wrap"><span class="pill" style="font-size:36px">DM me “JONAS” 🎤</span><span style="font-size:32px;font-weight:500">or tap the link in my bio</span></div>
+  </div>
+  <img class="logo" src="img/logo.png" style="width:180px">
+</section>
+
+<!-- STORIES -->
+<section class="st navybg" id="t1">
+  <div class="photo" style="position:absolute;left:60px;right:60px;top:220px;height:640px"><img src="img/jonas.jpg" style="object-position:50% 30%"></div>
+  <div style="position:absolute;left:72px;right:72px;top:920px;text-align:center">
+    <span class="tag">JUST ANNOUNCED</span>
+    <div class="h" style="font-size:100px;margin-top:30px">Jonas Brothers × <span style="color:var(--pink)">Disney Cruise Line</span> 😱</div>
+    <div class="hand" style="font-size:54px;color:var(--butter);margin-top:30px">JonasCon at Sea · summer 2027</div>
+  </div>
+</section>
+
+<section class="st paper" id="t2">
+  <div style="position:absolute;left:72px;right:72px;top:260px;text-align:center">
+    <div class="script" style="font-size:96px">only two sailings</div>
+    <div class="h" style="font-size:86px;color:var(--blue);margin-top:10px">5 nights · Bahamas</div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:620px;display:grid;gap:34px">
+    <div class="card"><div class="tag" style="background:var(--mint)">DISNEY FANTASY</div><div class="h" style="font-size:66px;margin-top:20px">July 25, 2027</div><p style="font-size:36px;margin-top:8px">from Port Canaveral</p></div>
+    <div class="card"><div class="tag" style="background:#FCD9E2">DISNEY DESTINY</div><div class="h" style="font-size:66px;margin-top:20px">July 26, 2027</div><p style="font-size:36px;margin-top:8px">from Fort Lauderdale</p></div>
+  </div>
+  <p style="position:absolute;left:90px;right:90px;top:1330px;text-align:center;font-size:38px;line-height:1.35;font-weight:500">Live concert in Nassau 🎤 + Castaway Cay + Lookout Cay 🏝️</p>
+</section>
+
+<section class="st pinkbg" id="t3" style="background:linear-gradient(160deg,#F8B4C5 0%,#F495AD 100%)">
+  <div style="position:absolute;left:72px;right:72px;top:300px;text-align:center;color:var(--ink)">
+    <span class="tag">BOOKING OPENS</span>
+    <div class="h" style="font-size:150px;margin-top:30px;color:#fff;text-shadow:0 6px 0 rgba(23,58,82,.15)">Monday<br>Dec 7</div>
+    <p style="font-size:44px;line-height:1.35;font-weight:600;margin-top:50px">Deposit is due the same day, and it's nonrefundable. Have your plans ready!</p>
+    <p class="hand" style="font-size:64px;margin-top:60px;color:var(--navy)">DM me “JONAS” and I'll get you ready 💛</p>
+  </div>
+  <img src="img/logo.png" style="position:absolute;width:190px;left:50%;margin-left:-95px;bottom:90px">
+</section>
+
+<!-- FACEBOOK -->
+<section class="fb navybg" id="fb">
+  <div class="photo" style="position:absolute;left:40px;top:40px;width:560px;height:550px"><img src="img/jonas.jpg" style="object-position:38% 30%"></div>
+  <div style="position:absolute;left:640px;right:44px;top:56px">
+    <span class="tag" style="font-size:20px">JUST ANNOUNCED · SUMMER 2027</span>
+    <div class="h" style="font-size:60px;margin-top:20px">Jonas Brothers × <span style="color:var(--pink)">Disney Cruise Line</span></div>
+    <p style="font-size:24px;line-height:1.4;margin-top:18px;font-weight:500">2 five-night Bahamian sailings · July 25 &amp; 26, 2027 · live concert on board</p>
+    <span class="pill" style="font-size:24px;margin-top:24px;background:var(--pink);color:var(--ink)">Booking opens Dec 7</span>
+  </div>
+  <img src="img/logo.png" style="position:absolute;width:130px;right:40px;bottom:30px">
+</section>
+</body></html>
