@@ -140,6 +140,14 @@ Emilio wants the page to be fun and varied, not repetitive selling. Every weekly
 - **Sell (1, max 2):** offers, "free planning", transfers, quote CTAs.
 Rules: never two sales posts back to back; never repeat the same message or same script in one week; vary formats (carousel, reel, photo dump, story, single image); every post should be worth saving or sharing even if the reader never books. Use Emilio's own photos from marketing/photos/library.csv and rotate them so the same photo isn't used twice in two weeks.
 
+**Disney / Universal balance (owner request 2026-12-03: "I also need to sell Universal"):**
+- Target about **60% Disney / 40% Universal** across each week's posts (count "both" pieces as half each). Never a week with fewer than **2 Universal-led pieces**.
+- Every week has at least one Universal piece in the Inspire or Help slot, and the Sell slot alternates weeks between Disney and Universal.
+- Journal (blog) posts alternate: Disney-led, then Universal-led. General guides (packing, budgeting, "do I need an agent") always include a Universal section.
+- Cover both Universal parks: Universal Orlando (Epic Universe, Islands of Adventure, Universal Studios Florida, Volcano Bay, hotels) and Universal Studios Hollywood.
+- Universal-specific rules to keep accurate: **Universal bookings cannot be transferred** to Emilio; Emilio is a Universal Authorized Retailer. Check hours, events and dates on universalorlando.com / universalstudioshollywood.com and cite them.
+- The growth analyst tracks Disney vs Universal reach, quotes and bookings separately each week.
+
 ## 12. Reel house style (approved by Emilio 2026-11-28)
 Editorial look, based on the BoardWalk Grand Villa reel (marketing/content/reels/boardwalk-build-editorial.py):
 - Opening title: bold white Poppins line + pink Fraunces italic line, top-left.
