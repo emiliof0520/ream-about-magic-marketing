@@ -10,6 +10,7 @@ cta: Get the transfer form or a free quote (website quote form, link in post)
 utm: ?utm_source=facebook&utm_medium=social&utm_campaign=2026w48-agent-free&utm_content=p8-review (full: https://www.dreamaboutmagicvacations.com/?utm_source=facebook&utm_medium=social&utm_campaign=2026w48-agent-free&utm_content=p8-review#quote)
 visuals: "Facebook 1200x630: https://www.canva.com/d/Xey5TaC-5KWrwRx (same creative as P7 Instagram https://www.canva.com/d/VuCK517cRslf2Nw; Canva folder Marketing 2026-W48; photo circle is a labelled placeholder)"
 notes: >
+  SKIPPED 2026-12-05: Emilio chose not to post the Facebook version.
   Plan P8. utm_content=p8-review, matching the plan's table (brand-editor fixed it from "p8" on 2026-11-27).
   Query string placed before #quote so UTMs are kept.
   Review: Chris P., Disneyland, real Facebook review, verbatim excerpt from

@@ -4,7 +4,7 @@ channel: instagram
 goal: lead
 persona: A "First-Timer Family"
 offer: Free planning with a vacation package + 30-day transfer of direct Disney bookings
-status: designed
+status: published
 publish_on: 2026-12-05
 cta: Request the transfer form or a free quote via link in bio (website quote form)
 utm: ?utm_source=instagram&utm_medium=bio&utm_campaign=2026w48-agent-free (bio link: https://www.dreamaboutmagicvacations.com/?utm_source=instagram&utm_medium=bio&utm_campaign=2026w48-agent-free#quote)
