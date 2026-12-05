@@ -50,7 +50,7 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 - **Balcony view: M027, M028 (day, lake + Boardwalk), M036 (golden hour)**
 - Agency team meeting set-up (Emilio confirmed 12/5: trip booked under his boss's family name; it was a team meeting there). TV shows boss's family name → **crop/blur the TV**; ask boss before posting the meeting itself: M000, M029–M033 Mickey ear hats w/ planner logo + Mickey placemats on table, M034 catering platters, M035 laptop on couch
 - Photos: Q000–Q001 lake view · **Q002–Q015 clean room photos (dining, living, kitchen, bedrooms, baths, laundry)** · Q016 ears table · Q017–Q018 card in hand
-- [CONFIRM] room type (2-bedroom villa? Grand Villa?) and what the party was
+- Room type: **Grand Villa** (Emilio confirmed 12/5). Party = agency team meeting.
 
 ## Loews Sapphire Falls (added) — WATER TAXI TO THE PARKS ⭐ (Universal transportation)
 - M037–M038 lantern staircase (top-down) · **M039 "Water Taxi & Resort Shuttle" sign walk** · M040 path to dock · M041 dock kiosk · **M042–M044 water taxi arriving / boarding line / hotel from dock** · M045–M046 boarding + inside boat · **M047–M048 window views on the canal (Hard Rock Hotel, CityWalk)** · M049 arriving / walking off
@@ -68,7 +68,7 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 
 ## VIP Tour (new folder, partial scan) — PREMIUM / VIP TOUR STORY ⭐
 - **M139 Emilio intro to camera at MK entrance** · M140 MagicBand tap-in · M141–M143 VIP guide on Main Street, **M143 VIP badge** · M144 Main Street shops
-- Exclusive VIP merch shop: M145–M155 (plaid backpacks, ears, caps, tumblers, plush) · M156–M158 checkout (M157–M158 show a woman [CONFIRM who / OK]) · **M159 walking out w/ Disney VIP Tours bags**
+- Exclusive VIP merch shop: M145–M155 (plaid backpacks, ears, caps, tumblers, plush) · M156–M158 checkout (M157–M158: Emilio's coworker or boss, both OK to post, confirmed 12/5) · **M159 walking out w/ Disney VIP Tours bags**
 - **M160 VIP vehicle ride between parks** · M161 Hollywood Studios / Rock 'n' Roller Coaster · M162–M163 Toy Story Land · M164 side entrance (looks backstage → don't post) · **M165 group selfie in ears**
 - **Slinky Dog Dash: M166–M170 queue/loading, M171–M174 reactions + front-seat POV**, M175 · M177 walking
 - M176, M178+ and all VIP photos NOT YET SCANNED (Drive quota hit) — retry
