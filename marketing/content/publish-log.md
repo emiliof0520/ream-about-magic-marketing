@@ -11,3 +11,4 @@
 | 2026-12-03 | homepage-review-kevin-m | Wix site | https://www.dreamaboutmagicvacations.com/#reviews (Kevin M. 5★ card with his photo, full width) | published | Emilio |
 | 2026-12-03 | 2026-W48_facebook_blog-share-agent-free | Facebook | posted by Emilio (image + link) | published | Emilio |
 | 2026-12-04 | 2026-W49_instagram_jonascon-at-sea | Instagram carousel + Stories 1–2 + Facebook | posted by Emilio | published | Emilio |
+| 2026-12-13 | 2026-W50_instagram_universal-timestamps | Instagram carousel + Facebook | approved 12/5; Emilio posts Sun 12/13 (add trending sound) | scheduled | Emilio |

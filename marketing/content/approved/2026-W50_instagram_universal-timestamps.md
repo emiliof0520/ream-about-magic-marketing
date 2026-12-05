@@ -4,12 +4,12 @@ channel: instagram
 goal: engagement
 persona: Universal-curious families / friend groups
 offer: Free planning with a vacation package
-status: designed
+status: approved
 publish_on: 2026-12-13
 cta: Comment their Universal day; free quote via link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W50_universal-timestamps
 visuals: marketing/content/timestamps/universal-timestamps-1.jpg, universal-timestamps-2.jpg (source: carousel-v2/timestamps-universal.html)
-notes: First "Timestamp day" style post (brand/post-styles.md #3). Photos P13, P20, P23, P31, P8, P3 are Emilio's own. Slide 1 band 1 shows a group on the Sapphire Falls staircase (agency trip coworkers, OK per Emilio). 9 PM shot is from HHN night (seasonal, no event claims made). Avoid reusing these exact photos within 2 weeks of the 12/6 photo dump (no overlap: the dump used VelociCoaster, Hogwarts, Epic, Stella Nova, Hulk). Add a trending sound in the app.
+notes: Approved by Emilio 2026-12-05 for Sun 12/13. First "Timestamp day" style post (brand/post-styles.md #3). Photos P13, P20, P23, P31, P8, P3 are Emilio's own. Slide 1 band 1 shows a group on the Sapphire Falls staircase (agency trip coworkers, OK per Emilio). 9 PM shot is from HHN night (seasonal, no event claims made). Avoid reusing these exact photos within 2 weeks of the 12/6 photo dump (no overlap: the dump used VelociCoaster, Hogwarts, Epic, Stella Nova, Hulk). Add a trending sound in the app.
 ---
 
 ## Caption (IG)
