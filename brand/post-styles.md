@@ -3,7 +3,7 @@ Frame sheets of the originals are in `brand/inspo/`. We copy the **format and fe
 
 **Rules for all three**
 - Only Emilio's own photos and footage.
-- No Disney or Universal character art, logos or official stickers cut out as decoration. Use our own doodles: stars, sparkles, tape, pins, arrows and handwriting in brand colors (teal, pink, butter, mint).
+- Characters: Emilio's call (12/5) is that characters are fine and expected in agency content. Use his own photos with characters freely. Claude builds the base with our own doodles (stars, sparkles, tape, pins, handwriting in teal, pink, butter and mint). Emilio adds any character stickers in the Instagram app if he wants them. Never fake an official Disney or Universal post or logo lockup. [CONFIRM once: Easy Mouse Trips / EarMarked brand-use guidelines.]
 - Location pins name only the park or hotel ("📍 Animal Kingdom").
 
 ## 1. Trip-memory collage carousel (inspired by samtodd)
