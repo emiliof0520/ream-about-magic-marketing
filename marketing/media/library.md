@@ -65,7 +65,7 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 - On the truck: M105–M108 guide talking, open-air truck · M109–M112 drive · **M113–M123 giraffes very close (M122–M123 giraffe right next to truck)** · **M116 Emilio selfie w/ giraffes (HOOK)** · M124–M125 group on truck
 - Tasting deck: **M126 deck reveal · M127–M128 guide presents food spread**
 - More deck: M129–M130 deck views · **M131 elephants from the deck** · **M132 guide presents tasting tray** · M133–M135 savanna views · M136 ostrich · **M138 souvenir card (great closing shot)**
-- Photos: Q035–Q037 rainy arrival · Q038–Q039 tour badge (shows a name: crop before posting) · **Q042/Q044 tasting spread** · Q045–Q051 guide + group on the truck/deck · Q052–Q056 coworkers on the bridge (**use only with their OK**) · Q058–Q059 souvenir card · Q060–Q061 Tree of Life
+- Photos: Q035–Q037 rainy arrival · Q038–Q039 tour badge with Emilio's name (OK as is, no blur needed) · **Q042/Q044 tasting spread** · Q045–Q051 guide + group on the truck/deck · Q052–Q056 coworkers on the bridge (**OK to post**, Emilio confirmed 12/6) · Q058–Q059 souvenir card · Q060–Q061 Tree of Life
 
 ## VIP Tour (new folder) — PREMIUM / VIP TOUR STORY ⭐
 - **M139 Emilio intro to camera at MK entrance** · M140 MagicBand tap-in · M141–M143 VIP guide on Main Street, **M143 VIP badge** · M144 Main Street shops
@@ -75,7 +75,7 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 - **Rise of the Resistance (Galaxy's Edge) M176–M191**: walk-in, queue, ride
 - **Runaway Railway M192–M200** · Tower of Terror lobby M201–M202 · Buzz Lightyear M203–M205 · TRON M206
 - **Magic Kingdom fireworks M207–M217** (M207 is 129 s, the full sequence; M210–M211/M216 strongest bursts) · M209, M218 unusable
-- Photos: Q062 Emilio in the plush shop · Q064–Q065 plaid backpack + ears (merch detail) · **Q067–Q074 Emilio with VIP bag + ears at the plush wall (Q071–Q072 best)** · Q075–Q076 Main Street selfies · Q077–Q078 Rock 'n' Roller Coaster guitar · Q079 Toy Story Land · **Q080–Q084 group "hands in" with Mickey treats (hands only, OK)** · Q085–Q087 Runaway Railway queue/preshow selfie · Q089–Q093 Tower of Terror lobby · Q094–Q095 dark ride · Q096–Q097 selfies with two women (**CONFIRM who/OK**) · Q098–Q099 castle at night · **Q102–Q106 Emilio sitting in front of the blue-lit castle (evergreen ⭐)** · Q107–Q109 VIP bag held up to the castle · **Q110–Q116 VIP haul flat-lay ("what I got")** · skip Q063, Q066, Q088, Q100–Q101
+- Photos: Q062 Emilio in the plush shop · Q064–Q065 plaid backpack + ears (merch detail) · **Q067–Q074 Emilio with VIP bag + ears at the plush wall (Q071–Q072 best)** · Q075–Q076 Main Street selfies · Q077–Q078 Rock 'n' Roller Coaster guitar · Q079 Toy Story Land · **Q080–Q084 group "hands in" with Mickey treats (hands only, OK)** · Q085–Q087 Runaway Railway queue/preshow selfie · Q089–Q093 Tower of Terror lobby · Q094–Q095 dark ride · Q096–Q097 selfies with two coworkers (**OK to post**, Emilio confirmed 12/6) · Q098–Q099 castle at night · **Q102–Q106 Emilio sitting in front of the blue-lit castle (evergreen ⭐)** · Q107–Q109 VIP bag held up to the castle · **Q110–Q116 VIP haul flat-lay ("what I got")** · skip Q063, Q066, Q088, Q100–Q101
 
 ## Walt Disney World (added)
 - **Zootopia: Better Zoogether! (Animal Kingdom) M219–M228** — queue, preshow, show

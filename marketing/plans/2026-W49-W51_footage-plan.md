@@ -27,4 +27,4 @@ All facts (hotel tiers, perks like Early Park Admission/Express, transport route
 | 15 | Photo post / story: "VIP haul" flat-lay | Disney | Entertain | Q110–Q116 | any week |
 | — | Zootopia: Better Zoogether reel (M219–M228) — check it's still running first | Disney | Inspire | | W52 |
 
-Open items: confirm official names (villains show, Animation Courtyard attractions, Soarin' film); who's in Q096–Q097 and the Savannah bridge photos (Q052–Q056); blur the badge name in Q038–Q039; crop or blur the boss's family name on the TV in the BoardWalk meeting clips.
+Open items: confirm official names (villains show, Animation Courtyard attractions, Soarin' film); crop or blur the boss's family name on the TV in the BoardWalk meeting clips.
