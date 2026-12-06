@@ -64,17 +64,26 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 - Arrival in rain: **M090 Emilio in poncho (fun hook)** · M091–M093 rainy park walk · **M094–M097 Animal Tours check-in desk, getting tour badge** · **M098–M099 Emilio selfie w/ tour badge** · M100–M104 guides lead group through jungle walkway
 - On the truck: M105–M108 guide talking, open-air truck · M109–M112 drive · **M113–M123 giraffes very close (M122–M123 giraffe right next to truck)** · **M116 Emilio selfie w/ giraffes (HOOK)** · M124–M125 group on truck
 - Tasting deck: **M126 deck reveal · M127–M128 guide presents food spread**
-- M129–M138 + all photos Q035–Q061 NOT YET SCANNED (Drive quota hit) — retry
+- More deck: M129–M130 deck views · **M131 elephants from the deck** · **M132 guide presents tasting tray** · M133–M135 savanna views · M136 ostrich · **M138 souvenir card (great closing shot)**
+- Photos: Q035–Q037 rainy arrival · Q038–Q039 tour badge (shows a name: crop before posting) · **Q042/Q044 tasting spread** · Q045–Q051 guide + group on the truck/deck · Q052–Q056 coworkers on the bridge (**use only with their OK**) · Q058–Q059 souvenir card · Q060–Q061 Tree of Life
 
-## VIP Tour (new folder, partial scan) — PREMIUM / VIP TOUR STORY ⭐
+## VIP Tour (new folder) — PREMIUM / VIP TOUR STORY ⭐
 - **M139 Emilio intro to camera at MK entrance** · M140 MagicBand tap-in · M141–M143 VIP guide on Main Street, **M143 VIP badge** · M144 Main Street shops
 - Exclusive VIP merch shop: M145–M155 (plaid backpacks, ears, caps, tumblers, plush) · M156–M158 checkout (M157–M158: Emilio's coworker or boss, both OK to post, confirmed 12/5) · **M159 walking out w/ Disney VIP Tours bags**
 - **M160 VIP vehicle ride between parks** · M161 Hollywood Studios / Rock 'n' Roller Coaster · M162–M163 Toy Story Land · M164 side entrance (looks backstage → don't post) · **M165 group selfie in ears**
 - **Slinky Dog Dash: M166–M170 queue/loading, M171–M174 reactions + front-seat POV**, M175 · M177 walking
-- M176, M178+ and all VIP photos NOT YET SCANNED (Drive quota hit) — retry
+- **Rise of the Resistance (Galaxy's Edge) M176–M191**: walk-in, queue, ride
+- **Runaway Railway M192–M200** · Tower of Terror lobby M201–M202 · Buzz Lightyear M203–M205 · TRON M206
+- **Magic Kingdom fireworks M207–M217** (M207 is 129 s, the full sequence; M210–M211/M216 strongest bursts) · M209, M218 unusable
+- Photos: Q062 Emilio in the plush shop · Q064–Q065 plaid backpack + ears (merch detail) · **Q067–Q074 Emilio with VIP bag + ears at the plush wall (Q071–Q072 best)** · Q075–Q076 Main Street selfies · Q077–Q078 Rock 'n' Roller Coaster guitar · Q079 Toy Story Land · **Q080–Q084 group "hands in" with Mickey treats (hands only, OK)** · Q085–Q087 Runaway Railway queue/preshow selfie · Q089–Q093 Tower of Terror lobby · Q094–Q095 dark ride · Q096–Q097 selfies with two women (**CONFIRM who/OK**) · Q098–Q099 castle at night · **Q102–Q106 Emilio sitting in front of the blue-lit castle (evergreen ⭐)** · Q107–Q109 VIP bag held up to the castle · **Q110–Q116 VIP haul flat-lay ("what I got")** · skip Q063, Q066, Q088, Q100–Q101
 
-## Walt Disney World (added, partial scan)
+## Walt Disney World (added)
 - **Zootopia: Better Zoogether! (Animal Kingdom) M219–M228** — queue, preshow, show
 - Pandora day M229–M230 · Na'vi River night M231–M233 (dark) · **M234–M238 Na'vi River glowing plants (vivid)**
 - **Skyliner at sunset by Hollywood Studios M239–M241** (transportation post) 
-- M242+ and all WDW photos NOT YET SCANNED (Drive quota hit) — retry
+- **Hollywood Studios, Animation Courtyard M242–M266**: entrance sign + Sorcerer hat M243–M245 · Disney Animation building M246 · animation gallery (concept art, Emmy display, glass slipper, animator desk) M249–M262 · Olaf meet sign M258 · store M263 · 101 Dalmatians topiary M265–M266 [CONFIRM current attraction names on disneyworld.disney.go.com before captioning]
+- **Rock 'n' Roller Coaster M267–M275** (outside, queue, launch tunnel M275)
+- **Villains stage show M276–M290** (Cruella M281–M282, confetti finale M283–M284, Hook M286, Maleficent M288) [CONFIRM official show name] · M280, M291 unusable
+- **The Little Mermaid – A Musical Adventure M292–M301** (marquee M292, Under the Sea M295/M300, Ariel M296–M299, boat M301)
+- **Pluto in Animation Courtyard M302–M303** · Skyliner cabin views M304–M305 · Epcot Japan pagoda M306 · Soarin' M307–M309 (Epcot finale M309) · M297 unusable
+- Photos: Q117–Q118 Zootopia show screens · Q119–Q123 Pandora (dusk shots weak) · **Q124 Na'vi River glow** · Q125–Q126 sunset sky · **Q127–Q128 Skyliner gondolas at sunset** · **Q129–Q131 Rock 'n' Roller Coaster guitar at blue hour** · Q133–Q153 villains show stills (Maleficent Q147–Q148 best) · **Q154–Q156 Emilio selfie at the Villains marquee** · Q157–Q165 Little Mermaid show stills

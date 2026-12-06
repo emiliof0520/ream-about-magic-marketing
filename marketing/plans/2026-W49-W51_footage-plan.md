@@ -14,3 +14,17 @@ Mix rule: ~60% Disney / 40% Universal, min 2 Universal pieces/week, 1–2 sales 
 | — | HHN 2026 + Mickey's Not-So-Scary: save for 2027 announcements/on-sale | both | — | folders | 2027 |
 
 All facts (hotel tiers, perks like Early Park Admission/Express, transport routes, tour details) to be checked on universalorlando.com / disneyworld.disney.go.com before writing. Nothing gets edited until Emilio approves this list.
+
+## Additions from the Dec 5 upload (full scan done 12/6, codes in marketing/media/library.md)
+| # | Piece | Brand | Pillar | Footage | Proposed date |
+|---|---|---|---|---|---|
+| 9 | Reel: "Taking the water taxi to Universal from Loews Sapphire Falls" (transport POV) | Universal | Help | M039, M042–M048, M049; stills Q026–Q029 | W51 |
+| 10 | Reel: "A day on a Disney VIP Tour" (intro → VIP merch → VIP car → Slinky → Rise → Runaway Railway → fireworks) | Disney | Inspire/Sell (premium) | M139, M143, M159, M160, M171–M174, M178–M189, M192–M200, M210–M216 | W51 |
+| 11 | Timestamps carousel: "My VIP Tour day" (style 3) | Disney | Inspire | Q071, Q080, Q087, Q102, Q110 + VIP video frames | W52 |
+| 12 | Reel: Savor the Savannah, full version (rain-poncho hook → badge → giraffes → tasting deck → souvenir card); replaces #7 | Disney | Inspire | M090, M098, M116, M122, M126–M132, M138 | W51 |
+| 13 | Reel: "2 shows you can't skip at Hollywood Studios" (villains show + Little Mermaid) | Disney | Help | Q154 hook, M281–M290, M292–M300 | W52 |
+| 14 | Add Skyliner sunset to #5 transport post | Disney | Help | M239–M241, M304–M305, Q127–Q128 | with #5 |
+| 15 | Photo post / story: "VIP haul" flat-lay | Disney | Entertain | Q110–Q116 | any week |
+| — | Zootopia: Better Zoogether reel (M219–M228) — check it's still running first | Disney | Inspire | | W52 |
+
+Open items: confirm official names (villains show, Animation Courtyard attractions, Soarin' film); who's in Q096–Q097 and the Savannah bridge photos (Q052–Q056); blur the badge name in Q038–Q039; crop or blur the boss's family name on the TV in the BoardWalk meeting clips.
