@@ -4,8 +4,8 @@ channel: instagram reel + tiktok + facebook
 goal: awareness
 persona: first-timer family / thrill fans
 offer: none
-status: designed
-publish_on: 2026-12-08 7:00 PM ET (Tue; Monday is JonasCon booking day)
+status: approved
+publish_on: TikTok 2026-12-06 (Emilio posting today) · Instagram 2026-12-08 7:00 PM ET
 cta: save + follow for more
 utm: n/a (no link)
 visuals: reels/flight-of-passage-pov-fullframe-vertical.mp4 (IG + TikTok), reels/flight-of-passage-pov-widescreen.mp4 (Facebook), cover reels/flight-of-passage-cover.jpg
