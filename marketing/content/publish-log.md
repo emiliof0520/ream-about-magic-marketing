@@ -13,3 +13,4 @@
 | 2026-12-04 | 2026-W49_instagram_jonascon-at-sea | Instagram carousel + Stories 1–2 + Facebook | posted by Emilio | published | Emilio |
 | 2026-12-13 | 2026-W50_instagram_universal-timestamps | Instagram carousel + Facebook | approved 12/5; Emilio posts Sun 12/13 (add trending sound) | scheduled | Emilio |
 | 2026-12-05 | 2026-W48_instagram_review-transfer | Instagram (Chris P. review + 30-day transfer) | posted by Emilio; Facebook version skipped by owner | published | Emilio |
+| 2026-12-06 | 2026-W48_instagram_universal-photo-dump | Instagram carousel (7 slides: Universal faves in 5 pics) | posted by Emilio | published | Emilio |
