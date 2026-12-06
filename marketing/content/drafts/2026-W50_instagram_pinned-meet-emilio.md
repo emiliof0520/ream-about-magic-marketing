@@ -14,7 +14,7 @@ notes: >
   EarMarked Gold (Disney), Universal Authorized Retailer. "Free planning with a vacation package" +
   tickets-only $150 fee per brief. Review quotes verbatim excerpts: Kevin M. (form, share OK),
   Christina P. (form, share OK; trip label omitted until confirmed), Jason D. (site/Facebook review, brief §10).
-  Photos: Emilio's own (Hollywood Studios, Snow White meet, Universal globe, Disneyland Paris castle).
+  Photos: Emilio's own (Hollywood Studios, Snow White meet, Hogwarts (IOA), Disneyland Paris castle).
 ---
 
 ## Caption
