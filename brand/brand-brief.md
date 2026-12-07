@@ -16,7 +16,7 @@
   1. **Free planning with vacation packages.** You pay the same as booking direct with Disney/Universal.
   2. **Real-time help while you're in the parks**: ride & dining reservations made for you during the trip, daily check-ins (every review mentions this).
   3. **Planner who travels it himself**: has done a Disney VIP tour, Disneyland Paris, Disney Cruise Line.
-- **Proof points:** EarMarked by Disney (Gold) / Authorized Disney Vacation Planner; Universal Orlando Resort & Universal Studios Hollywood Authorized Retailer; 5 named client reviews on the site. TODO: years planning, number of families planned for, Google review count/rating.
+- **Proof points:** EarMarked by Disney (Gold) is the **agency's** designation (Easy Mouse Trips), not Emilio's personally. **Don't feature it** (Emilio, 12/7). Authorized Disney Vacation Planner; Universal Orlando Resort & Universal Studios Hollywood Authorized Retailer; 5 named client reviews on the site. TODO: years planning, number of families planned for, Google review count/rating.
 
 ## 2. What we sell
 | Offer / product | Destination | Duration | From price (pp) | Best season | Margin priority (H/M/L) |
