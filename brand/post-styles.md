@@ -30,3 +30,6 @@ Frame sheets of the originals are in `brand/inspo/`. We copy the **format and fe
 
 ## 4. Seamless scrapbook panorama (Emilio inspo 12/7, travel-brand carousel)
 One long beige-paper canvas split into 4–5 slides so photos and tapes run across the swipe. Torn-edge white photos, colored tape banners with script place names (teal WDW, pink Paris, blue Universal, ink MK), kraft cut-out stickers, map pin, hand-drawn arrows, ticket stubs, lined/grid note cards, faint script handwriting. Never cut a face at a slide edge. Background: brand MINT paper (#DDEEE6) with butter-yellow stickers (Emilio picked mint 12/7). Example: carousel-v2/pinned-scrapbook.html.
+
+## 5. Search-bar carousel / reel (Emilio inspo 12/7, Canva-tips account)
+Each slide: a full-bleed photo, a white rounded search bar near the top that "types" a query, and 2–4 floating cards that slide in below it (in the original: texture swatches). Short typing animation per slide works as a Reel/TikTok too. Our version: Emilio's park photos as the background, the search bar holds a real question travelers search ("best Universal hotel for families"), and the floating cards are his photos or 1-line answers. Facts that change must be checked on official sites. Frames: brand/inspo/search-bar-backgrounds-*.jpg.
