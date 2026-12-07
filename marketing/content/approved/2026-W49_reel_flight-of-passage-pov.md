@@ -8,7 +8,7 @@ status: approved
 publish_on: TikTok 2026-12-06 (Emilio posting today) · Instagram 2026-12-08 7:00 PM ET
 cta: save + follow for more
 utm: n/a (no link)
-visuals: reels/flight-of-passage-pov-fullframe-vertical.mp4 (IG + TikTok), reels/flight-of-passage-pov-widescreen.mp4 (Facebook), cover v3 (Emilio in Pandora, IMG_3592): reels/flight-of-passage-cover-v3-widescreen.jpg + -v3-vertical.jpg; v2 rainbow frame as backup; v1 cover rejected by Emilio 12/6
+visuals: v3 FULL-SCREEN 13s recut (12/7, after TikTok data) reels/flight-of-passage-v3-fullscreen-12s.mp4 for IG 12/8 + TikTok re-post ~12/14; older: reels/flight-of-passage-pov-fullframe-vertical.mp4 (IG + TikTok), reels/flight-of-passage-pov-widescreen.mp4 (Facebook), cover v3 (Emilio in Pandora, IMG_3592): reels/flight-of-passage-cover-v3-widescreen.jpg + -v3-vertical.jpg; v2 rainbow frame as backup; v1 cover rejected by Emilio 12/6
 notes: Emilio's own footage. No tips with facts that change (height, Lightning Lane tier) without checking disneyworld.disney.go.com.
 ---
 ## Caption (Instagram + TikTok)
