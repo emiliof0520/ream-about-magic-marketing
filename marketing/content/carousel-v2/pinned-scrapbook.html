@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Poppins:wght@400;500;600;700&family=Sacramento&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--teal:#00969F;--blue:#1C638D;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52;--kraft:#C9A27A;--paper:#EFE6D8}
+:root{--teal:#00969F;--blue:#1C638D;--pink:#F495AD;--pinkd:#E2708F;--mint:#D5EAE1;--cream:#F9F5F4;--butter:#FFE9A8;--ink:#173A52;--kraft:#FFE9A8;--paper:#DDEEE6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#888;font-family:Poppins,sans-serif;color:var(--ink)}
 #pano{position:relative;width:5400px;height:1350px;overflow:hidden;background:var(--paper)}
@@ -37,8 +37,8 @@ ul.help li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-
 svg.d{position:absolute;z-index:8;overflow:visible}
 </style></head><body>
 <div id="pano">
-<svg id="grain"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .25  0 0 0 .22 0"/></filter>
-<filter id="blot"><feTurbulence type="fractalNoise" baseFrequency=".004" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .42  0 0 0 0 .28  0 0 0 .35 -.05"/></filter>
+<svg id="grain"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .2  0 0 0 0 .4  0 0 0 0 .4  0 0 0 .12 0"/></filter>
+<filter id="blot"><feTurbulence type="fractalNoise" baseFrequency=".004" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .0  0 0 0 0 .59  0 0 0 0 .62  0 0 0 .16 -.04"/></filter>
 <rect width="100%" height="100%" filter="url(#blot)"/><rect width="100%" height="100%" filter="url(#n)"/></svg>
 
 <!-- faint handwriting -->
@@ -143,9 +143,9 @@ document.fonts.ready.then(()=>{document.querySelectorAll('.torn').forEach(e=>tor
 <svg class="d" style="left:0;top:0;width:5400px;height:1350px;pointer-events:none" viewBox="0 0 5400 1350">
  <defs>
   <g id="star"><path d="M0-60 C10-20 20-10 60 0 C20 10 10 20 0 60 C-10 20-20 10-60 0 C-20-10-10-20 0-60Z"/></g>
-  <g id="kstar"><path d="M-62 -10 L-40 -58 L5 -66 L52 -40 L66 8 L40 56 L-8 66 L-56 40Z" fill="#C9A27A"/><path d="M0-42 L10-12 L42-12 L16 6 L26 38 L0 18 L-26 38 L-16 6 L-42-12 L-10-12Z" fill="#E2708F"/></g>
-  <g id="pinm"><path d="M0 60 C-30 20-44 0-44-22 A44 44 0 1 1 44-22 C44 0 30 20 0 60Z" fill="#C9A27A" stroke="#173A52" stroke-width="4"/><circle cy="-22" r="15" fill="none" stroke="#173A52" stroke-width="4"/></g>
-  <g id="plane"><path d="M-70 10 L60-30 L75-22 L10 10 L-10 50 L-22 46 L-12 14 L-50 20 L-60 34 L-70 32 L-64 14Z" fill="#C9A27A" stroke="#173A52" stroke-width="4" stroke-linejoin="round"/></g>
+  <g id="kstar"><path d="M-62 -10 L-40 -58 L5 -66 L52 -40 L66 8 L40 56 L-8 66 L-56 40Z" fill="#FFE9A8"/><path d="M0-42 L10-12 L42-12 L16 6 L26 38 L0 18 L-26 38 L-16 6 L-42-12 L-10-12Z" fill="#E2708F"/></g>
+  <g id="pinm"><path d="M0 60 C-30 20-44 0-44-22 A44 44 0 1 1 44-22 C44 0 30 20 0 60Z" fill="#FFE9A8" stroke="#173A52" stroke-width="4"/><circle cy="-22" r="15" fill="none" stroke="#173A52" stroke-width="4"/></g>
+  <g id="plane"><path d="M-70 10 L60-30 L75-22 L10 10 L-10 50 L-22 46 L-12 14 L-50 20 L-60 34 L-70 32 L-64 14Z" fill="#FFE9A8" stroke="#173A52" stroke-width="4" stroke-linejoin="round"/></g>
   <g id="arrow" fill="none" stroke="#173A52" stroke-width="7" stroke-linecap="round"><path d="M0 0 C40 30 60 80 40 140"/><path d="M14 112 L40 142 L66 112"/></g>
  </defs>
  <use href="#kstar" x="1020" y="1230"/>

@@ -29,4 +29,4 @@ Frame sheets of the originals are in `brand/inspo/`. We copy the **format and fe
 - Keep the Disney/Universal 60/40 split (brand brief §11).
 
 ## 4. Seamless scrapbook panorama (Emilio inspo 12/7, travel-brand carousel)
-One long beige-paper canvas split into 4–5 slides so photos and tapes run across the swipe. Torn-edge white photos, colored tape banners with script place names (teal WDW, pink Paris, blue Universal, ink MK), kraft cut-out stickers, map pin, hand-drawn arrows, ticket stubs, lined/grid note cards, faint script handwriting. Never cut a face at a slide edge. Example: carousel-v2/pinned-scrapbook.html.
+One long beige-paper canvas split into 4–5 slides so photos and tapes run across the swipe. Torn-edge white photos, colored tape banners with script place names (teal WDW, pink Paris, blue Universal, ink MK), kraft cut-out stickers, map pin, hand-drawn arrows, ticket stubs, lined/grid note cards, faint script handwriting. Never cut a face at a slide edge. Background: brand MINT paper (#DDEEE6) with butter-yellow stickers (Emilio picked mint 12/7). Example: carousel-v2/pinned-scrapbook.html.
