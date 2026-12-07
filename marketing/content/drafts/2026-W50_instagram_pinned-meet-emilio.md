@@ -8,7 +8,7 @@ status: designed
 publish_on: when Emilio approves (then pin as post #1; replaces the March 2025 pinned post)
 cta: DM or free quote via link in bio
 utm: bio link ?utm_source=instagram&utm_medium=bio&utm_campaign=pinned-meet
-visuals: marketing/content/pinned/meet-emilio-1..4.jpg (source carousel-v2/pinned-meet.html)
+visuals: v2 scrapbook (Emilio inspo 12/7, seamless 5-slide panorama) marketing/content/pinned-v2/meet-emilio-scrapbook-1..5.jpg (source carousel-v2/pinned-scrapbook.html); v1 marketing/content/pinned/meet-emilio-1..4.jpg as backup
 notes: >
   Replaces old pinned post (typo "completly", "completely free" claim, old logo). Credentials per brief §1:
   EarMarked Gold (Disney), Universal Authorized Retailer. "Free planning with a vacation package" +
