@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Caveat:wght@700&display=swap" rel="stylesheet"><style>
+*{margin:0;box-sizing:border-box}body{display:flex;gap:30px;padding:30px;background:#fff;font-family:Poppins}
+.b{width:540px;height:675px;position:relative;overflow:hidden;border-radius:6px}
+.lbl{position:absolute;left:24px;bottom:22px;background:#fff;border-radius:999px;padding:8px 20px;font-size:22px;color:#173A52;box-shadow:0 6px 14px rgba(0,0,0,.15)}
+/* cutting mat teal */
+.mat{background-color:#0E8C93;background-image:
+ linear-gradient(rgba(255,255,255,.55) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.55) 2px,transparent 2px),
+ linear-gradient(rgba(255,255,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.22) 1px,transparent 1px);
+ background-size:90px 90px,90px 90px,18px 18px,18px 18px;background-position:30px 30px}
+.mat:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 120px,rgba(255,255,255,.12) 120px 122px)}
+.mat.pink{background-color:#E2708F}
+/* tiles */
+.tile{background-color:#F9F5F4;background-image:linear-gradient(45deg,#F495AD 25%,transparent 25%,transparent 75%,#F495AD 75%),linear-gradient(45deg,#F495AD 25%,transparent 25%,transparent 75%,#F495AD 75%);background-size:80px 80px;background-position:0 0,40px 40px}
+.tile:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.9) 3px,transparent 3px),linear-gradient(90deg,rgba(255,255,255,.9) 3px,transparent 3px);background-size:40px 40px}
+.pool{background-color:#00969F;background-image:linear-gradient(rgba(255,255,255,.85) 3px,transparent 3px),linear-gradient(90deg,rgba(255,255,255,.85) 3px,transparent 3px);background-size:34px 34px}
+.pool:after{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 30% 20%,rgba(213,234,225,.5),transparent),radial-gradient(50% 40% at 80% 80%,rgba(28,99,141,.35),transparent)}
+</style></head><body>
+<div class="b mat"><span class="lbl">cutting mat · teal</span></div>
+<div class="b mat pink"><span class="lbl">cutting mat · pink</span></div>
+<div class="b tile"><span class="lbl">tiles · pink checker</span></div>
+<div class="b pool"><span class="lbl">tiles · pool mosaic</span></div>
+</body></html>

@@ -33,3 +33,6 @@ One long beige-paper canvas split into 4–5 slides so photos and tapes run acro
 
 ## 5. Search-bar carousel / reel (Emilio inspo 12/7, Canva-tips account)
 Each slide: a full-bleed photo, a white rounded search bar near the top that "types" a query, and 2–4 floating cards that slide in below it (in the original: texture swatches). Short typing animation per slide works as a Reel/TikTok too. Our version: Emilio's park photos as the background, the search bar holds a real question travelers search ("best Universal hotel for families"), and the floating cards are his photos or 1-line answers. Facts that change must be checked on official sites. Frames: brand/inspo/search-bar-backgrounds-*.jpg.
+
+## Fun backgrounds (Emilio loves these, 12/7)
+Use these as slide backgrounds instead of flat color: **cutting mat** (teal or pink, white grid + diagonal guide lines) and **tiles** (pink/cream checker, teal pool mosaic). Brand colors only. CSS in brand/backgrounds-fun.html, samples brand/inspo/backgrounds-fun-samples.jpg. Good for tips, deals, checklists, "easy as 1-2-3" slides; photos and white cards sit on top.
