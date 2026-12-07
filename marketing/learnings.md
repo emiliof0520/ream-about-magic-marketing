@@ -4,6 +4,13 @@ The growth analyst appends here after every cycle. Planners read it before
 every plan. Newest first. Each entry: what we tried → what happened (numbers) →
 what we'll do differently. Mark each **Keep / Kill / Test again**.
 
+## 2026-12-07 — Flight of Passage POV, TikTok (19 h)
+Numbers: 278 views · 26 likes (9.4%, strong) · 2 saves · 0 shares/comments · 0 follows · avg watch 4.3 s of 23.5 s · 2.24% full · ~130 views in hour 1, then TikTok stopped pushing it.
+- **Kill (TikTok):** widescreen video with black bars. It fills about a third of the phone screen and looks like a repost, so people swipe before the ride starts.
+- **Fix (hook, 3rd time now):** BoardWalk 5.1 s, FoP 4.3 s. The first 2 s decide everything. Open on the most intense moment (the dive / banshee / waterfall rainbow) full-screen, with big text, no walk-up or setup shots.
+- **Keep:** people who stayed liked it (9.4% like rate) and saved it. The content is good, the first seconds are not.
+- **Test:** re-cut as 8–12 s, full-screen vertical, payoff first, and post again in a week as a new video.
+
 ## 2026-W48 (early read, Dec 2) — BoardWalk Grand Villa reel
 Numbers: 207 views / 179 viewers in ~3 days · avg watch 5 s of 37 s · skip rate 67.2% (Instagram says lower than typical) · like 4.3%, comment 0.5%, repost 1.6% (all "higher" than typical) · 0 shares, 0 saves, 0 follows · views flat after day 1.
 - **Keep:** editorial style and real rooms. People who stayed liked/reposted at above-typical rates.
