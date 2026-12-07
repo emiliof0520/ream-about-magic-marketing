@@ -17,3 +17,7 @@ Numbers: 207 views / 179 viewers in ~3 days · avg watch 5 s of 37 s · skip rat
 - **Search signal:** people found it searching "3 bedroom grand villa jambo house", "disney boardwalk villas", "secret boardwalk resort room", "3 bedroom family connecting suite disneyland". → Room tours have search demand. Put the exact resort + room name in on-screen text, the caption's first line and hashtags. Plan a recurring **"Disney room tours"** series (big rooms for families/groups).
 
 
+
+## 2026-12-07 — JonasCon at Sea (W49)
+- Both sailings sold out on opening day (12/7). Announced 12/3, posted 12/4 → 3 days of runway was too short to collect and book leads; 0 leads logged in pipeline.
+- Keep: jump on big Disney news fast (same/next day). Test: for hot limited events, push "DM me now / get your info ready" from day one and log every DM as a lead the same day so we can follow up with alternatives.

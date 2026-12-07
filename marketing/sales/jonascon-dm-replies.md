@@ -13,3 +13,7 @@ I don't have pricing yet. I'll see it when booking opens Monday. I'll send you t
 
 ## Monday morning follow-up
 Good morning! JonasCon bookings open today 🎤 I'm ready on my end. Have your card handy for the deposit, since it's due today. I'll message you as soon as I have your options!
+
+## Sold out (12/7) — reply to anyone who asked
+Ugh, I'm so sorry! 😣 JonasCon at Sea sold out the day bookings opened. If you still want a Disney cruise next summer, I'd love to help you find a sailing that works for your crew (and if anything changes with JonasCon, you'll be the first to know). Want me to send you a few options?
+<!-- Don't promise a waitlist or new sailings unless Disney announces one. -->

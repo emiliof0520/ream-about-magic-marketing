@@ -4,12 +4,13 @@ channel: instagram (carousel + stories) + facebook
 goal: lead
 persona: Disney cruise fans / families with teens & millennial Jonas fans
 offer: JonasCon at Sea booking help (bookings open 2026-12-07)
-status: designed
+status: published
 publish_on: 2026-12-04 (Fri) carousel + FB + stories 1–2; story 3 Sun 12/6 evening + Mon 12/7 morning
 cta: DM "JONAS" / quote form before Dec 7
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026w49-jonascon (story link: utm_medium=story; FB: utm_source=facebook)
 visuals: marketing/content/jonascon/jonascon-slide-1..5.jpg, jonascon-story-1..3.jpg, jonascon-facebook.jpg (source carousel-v2/jonascon.html)
 notes: >
+  CLOSED 2026-12-07: both sailings sold out on booking day (per Emilio). Story 3 not reposted Monday; no more JonasCon posts.
   Source: Disney Destinations article "Disney Cruise Line and Jonas Brothers Bring JonasCon at Sea to Summer 2027 Sailings",
   disneytravelagents.com, Dec 3 2026 (owner screenshots saved in marketing/content/jonascon/). Public page: DisneyCruise.com/JonasConAtSea.
   Band photo from that article; owner confirmed he is authorized to use it (2026-12-03). [CONFIRM: swap in the original hi-res asset from the agent site if available.]
