@@ -87,3 +87,84 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 - **The Little Mermaid – A Musical Adventure M292–M301** (marquee M292, Under the Sea M295/M300, Ariel M296–M299, boat M301)
 - **Pluto in Animation Courtyard M302–M303** · Skyliner cabin views M304–M305 · Epcot Japan pagoda M306 · Soarin' M307–M309 (Epcot finale M309) · M297 unusable
 - Photos: Q117–Q118 Zootopia show screens · Q119–Q123 Pandora (dusk shots weak) · **Q124 Na'vi River glow** · Q125–Q126 sunset sky · **Q127–Q128 Skyliner gondolas at sunset** · **Q129–Q131 Rock 'n' Roller Coaster guitar at blue hour** · Q133–Q153 villains show stills (Maleficent Q147–Q148 best) · **Q154–Q156 Emilio selfie at the Villains marquee** · Q157–Q165 Little Mermaid show stills
+
+## Disneyland Paris (Drive folder "Disneyland Paris 2", scanned Dec 8) — EUROPE / BUCKET-LIST STORY ⭐
+Codes: videos PV000–PV159 (iPhone + DJI Mimo), photos PP000–PP075, in drive-paris-dec8.csv order. Low-res photo copies: scratchpad photos-small/PP###.jpg (re-download full res from Drive when used).
+
+## Videos PV000
+- PV000 selfie: Emilio + 2 friends in Mickey/Minnie ears (CONFIRM friends OK)
+- PV001 H Ratatouille area street · PV002 H dark ride/show (blue)
+- **Bistrot Chez Rémy dining sequence (Walt Disney Studios Park, Place de Rémy):** PV003 plaza wide, PV004 restaurant façade "Bistrot Chez Rémy" + walk in, PV005–PV010 entrance hall, Rémy crest podium, dining room decor, hosts (PV009, cast members), PV011 43s giant-scale dining room (bottle caps, umbrella; guests' faces visible), PV012–PV013 menu/table with Rémy place card, PV014 checkered table setting
+→ Reel idea: "Eat like a rat 🐀 at Bistrot Chez Rémy" restaurant tour (walk-in → giant room → menu). CONFIRM menu/price info on disneylandparis.com before captions.
+## Videos PV015
+- PV015 Chez Rémy menu (CONFIRM before quoting) · PV016–PV017 giant dining room ceiling/umbrellas
+- **PV018 V Sleeping Beauty Castle + Cinderella topiary/pumpkin garden, golden hour (vertical, great)**
+- PV019 H Main Street/Town Square · PV020 H castle at sunset from the hub
+- **Night castle show w/ fountains + fireworks: PV021 7s, PV022 34s, PV023 77s, PV024 77s (H)** — CONFIRM show name (Disney Illuminations? Disney Tales of Magic?) on disneylandparis.com
+- PV025–PV026 H Main Street lit at night (pretty)
+- PV027–PV028 H dark ride, green (very dark, likely unusable)
+- PV029 H "it's a small world" topiary garden, overcast
+## Videos PV030
+- PV030 H Emilio + friend on a dark ride (green, Ratatouille ride?) 
+- **Daytime parade, vertical, long: PV031–PV041 (~10 min total)** — Mad Hatter + teacup float (PV031), Toy Story float (PV032), Lion King float (PV033), Aladdin/Little Mermaid (PV034–PV036 dancers), **Maleficent dragon float (PV037–PV038, big wow)**, fairy godmother/Merryweather (PV039), Sleeping Beauty rose float (PV040), Frozen float (PV041). Overcast. CONFIRM parade name (Disney Stars on Parade?)
+- PV042 sideways castle clip (rotate) · PV043 Emilio walking at park entrance plaza (Disneyland Paris sign) · PV044 Disney Village/hotel walkway
+## Videos PV045
+- PV045 walkway by the lake toward hotel w/ suitcases
+- **Hotel room tour (nautical theme — looks like Disney Newport Bay Club, CONFIRM): PV046 lobby, PV047 hallway → room/bed, PV048–PV050 bathroom/closet/safe, PV051 room overview (TV, vanity), PV052 18s porthole Goofy art + lighthouse TV screen** → Room Tours series #? "Disneyland Paris hotel room"
+- PV053 Walt Disney Studios Park entrance arch · PV054 ticket gate scan (Pass shown — check no QR/name readable) · PV055 Mickey water tower + studio façade · PV056 queue/crowd by entrance
+- **Night castle show vertical: PV057 49s, PV058 154s, PV059 127s (fireworks + fountains, red pyro)** — pairs w/ PV021–PV024
+## Videos PV060
+- PV060–PV063 night show w/ drones (drone shapes, **PV063 drone rose over castle — Beauty & the Beast, great**) · PV061 friend in frame
+- PV064 tablet on hotel bed (skip)
+- **PV065–PV066 Emilio talking to camera in Walt Disney Studios Park (sunglasses, energetic) — talking-head hook material**
+- PV067 Crush's Coaster exterior (Finding Nemo) · PV068 Tower of Terror (Paris version) · PV069 Avengers Campus building
+- **Ratatouille ride POV: PV070 18s, PV071 12s (dark, rat-size kitchen/dining)**
+- PV072 Toy Story area (RC Racer-style) · PV073–PV074 Chez Rémy decor again
+## Videos PV075 — Chez Rémy FOOD (2nd visit, iPhone)
+- PV075 menu (friend's face visible behind) · PV076 dining room
+- **Food: PV077–PV079 soup, PV080–PV081 chicken + potatoes + ratatouille, PV082–PV083 chocolate mousse w/ Mickey cookie, PV084 cheese-wedge dessert "Bistrot Chez Rémy" plate, PV085–PV086 dessert trio** → food reel "What I ate at Bistrot Chez Rémy"
+- PV087–PV089 giant champagne-cork chairs, bottle-cap seats, room overview
+## Videos PV090
+- PV090–PV091 Chez Rémy dining room (Christmas decor)
+- **Disneyland Hotel (pink, at park entrance): PV092–PV093 exterior at golden hour, PV094–PV095 grand lobby from above** — CONFIRM it's Disneyland Hotel
+- **PV096–PV097 champagne/drink toast in front of castle at sunset (pink sky!) — gorgeous hook** (alcohol: keep light, no "drink" focus in caption)
+- Night show vertical full sequence: PV098 99s, PV099 32s, PV100 19s, PV101 101s, PV102 78s (lasers/fire), PV103 64s (drones + lasers), PV104 209s (full)
+## Videos PV105
+- PV105 168s night show w/ lasers · PV106 Main Street at night
+- **PV107 Donald Duck meet (hotel/hallway?) — character moment**
+- Foggy morning Discoveryland: PV108 Main Street in fog (castle hidden, moody), PV109 armillary sphere, **PV110 Star Wars Hyperspace Mountain exterior in fog**, PV111 Discoveryland, PV112 dark queue, PV113 Videopolis/Discoveryland theater interior, PV114 Orbitron, PV115
+- **Buzz Lightyear Laser Blast queue: PV116 exterior, PV117–PV119 queue (Buzz statue, alien art)**
+## Videos PV120
+- PV120 castle + garden (overcast)
+- **Inside Sleeping Beauty Castle (La Galerie de la Belle au Bois Dormant): PV121–PV122 approach + walk-in, PV123 ceiling/trees, PV124–PV125 stained-glass windows, PV126–PV127 storybook tapestries, PV128 dancing couple statue, PV129 spiral staircase** → "Secret you can walk INSIDE the castle" reel (great hidden-gem content). CONFIRM gallery name/open status.
+- Fantasyland: PV130 Pinocchio house, PV131 Fantasyland street, PV132 Les Voyages de Pinocchio entrance, PV133–PV134 Pinocchio queue/ride interior
+## Videos PV135
+- PV135–PV136 Pinocchio ride (dark, mostly unusable)
+- Adventureland: PV137 Pirates of the Caribbean sign, PV138 jungle walkway, PV139 Indiana Jones temple/coaster
+- Frontierland: PV140 mariachi statue (Fuente del Oro), **PV141–PV143 Phantom Manor exterior (moody overcast)**, PV144 skip
+- **Phantom Manor ride: PV145 55s stretching room portrait, PV146 foyer, PV147 ballroom, PV148–PV149 graveyard/singing busts (dark)**
+## Videos PV150 (last video sheet)
+- PV150 Phantom Manor ghost town finale · PV151 Phantom Manor exterior low angle (good)
+- PV152 Pirates ride (dark) · PV153 Hyperspace Mountain station (friend's face)
+- PV154–PV156 Discoveryland (Nautilus/Space Mountain dome)
+- **Star Wars Hyperspace Mountain queue/loading: PV157 screens, PV158 C-3PO, PV159 ride vehicle**
+VIDEOS DONE (160). Photos next.
+## Photos PP000
+- PP000/PP017 hotel TV welcome screen shows a GUEST NAME ("Hernandez Vidales") → don't post / blur
+- PP001 night selfie w/ lasers · PP002 Adventureland Pirates ship · **PP003–PP006 Emilio selfies w/ castle + Paris ears (golden hour, best)**
+- PP007–PP011 Emilio at park entrance plaza (Disneyland Paris sign) · PP012 selfie w/ a woman at entrance (CONFIRM who/OK)
+- PP013–PP014 room key cards (hotel check-in moment) · PP015–PP016 coffee cup (hotel logo — possibly Newport Bay Club, CONFIRM)
+- PP018–PP019 laser night show · PP020 selfie w/ friend (Mickey beanie) (CONFIRM OK)
+- **PP021–PP023 Emilio in front of the pink Disneyland Hotel, blue sky (great)**
+## Photos PP024
+- PP024 Disneyland Hotel again · PP025 Emilio w/ Paris ears + drink (Studios) · PP026 Mickey topiary by lake
+- **PP027–PP031 Emilio at "To Infinity and Beyond!" painted gate (Toy Story, Studios) — fun/colorful**
+- PP032 Ratatouille plaza · PP033 Chez Rémy room · PP034 soup
+- PP035–PP036 Main Street dusk · **PP037–PP041 castle selfies close-up (daylight)** · **PP042–PP043 castle at blue hour / pink-lit (no people, great backgrounds)** · PP044 night selfie w/ friend · PP045 castle at night · PP046–PP047 laser selfies
+## Photos PP048
+- PP048–PP051 laser-show selfies (PP051 w/ friend) · PP052 Disneyland Hotel at night
+- **PP053–PP057 Emilio full-body in front of castle + garden (day)** · PP058–PP060 castle overcast
+- **PP061–PP062 Emilio selfie at Phantom Manor w/ Donald ears** 
+- **PP063–PP066 Mickey waffle/cookie held up to castle (snack shot)** 
+- PP067–PP069 Hyperspace Mountain station · PP070–PP071 3D glasses (skip)
+- PP072 3D glasses (skip) · PP073–PP074 Cheshire Cat topiary (Alice's maze area) · PP075 castle overcast
