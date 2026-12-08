@@ -92,7 +92,7 @@ Codes map to `marketing/media/drive-inventory-v2.csv` (`code` column). All phone
 Codes: videos PV000–PV159 (iPhone + DJI Mimo), photos PP000–PP075, in drive-paris-dec8.csv order. Low-res photo copies: scratchpad photos-small/PP###.jpg (re-download full res from Drive when used).
 
 ## Videos PV000
-- PV000 selfie: Emilio + 2 friends in Mickey/Minnie ears (CONFIRM friends OK)
+- PV000 selfie: Emilio + 2 friends in Mickey/Minnie ears (friends OK to post — Emilio 12/8)
 - PV001 H Ratatouille area street · PV002 H dark ride/show (blue)
 - **Bistrot Chez Rémy dining sequence (Walt Disney Studios Park, Place de Rémy):** PV003 plaza wide, PV004 restaurant façade "Bistrot Chez Rémy" + walk in, PV005–PV010 entrance hall, Rémy crest podium, dining room decor, hosts (PV009, cast members), PV011 43s giant-scale dining room (bottle caps, umbrella; guests' faces visible), PV012–PV013 menu/table with Rémy place card, PV014 checkered table setting
 → Reel idea: "Eat like a rat 🐀 at Bistrot Chez Rémy" restaurant tour (walk-in → giant room → menu). CONFIRM menu/price info on disneylandparis.com before captions.
@@ -110,7 +110,7 @@ Codes: videos PV000–PV159 (iPhone + DJI Mimo), photos PP000–PP075, in drive-
 - PV042 sideways castle clip (rotate) · PV043 Emilio walking at park entrance plaza (Disneyland Paris sign) · PV044 Disney Village/hotel walkway
 ## Videos PV045
 - PV045 walkway by the lake toward hotel w/ suitcases
-- **Hotel room tour (nautical theme — looks like Disney Newport Bay Club, CONFIRM): PV046 lobby, PV047 hallway → room/bed, PV048–PV050 bathroom/closet/safe, PV051 room overview (TV, vanity), PV052 18s porthole Goofy art + lighthouse TV screen** → Room Tours series #? "Disneyland Paris hotel room"
+- **Hotel room tour (nautical theme — Disney Newport Bay Club, confirmed by Emilio 12/8): PV046 lobby, PV047 hallway → room/bed, PV048–PV050 bathroom/closet/safe, PV051 room overview (TV, vanity), PV052 18s porthole Goofy art + lighthouse TV screen** → Room Tours series #? "Disneyland Paris hotel room"
 - PV053 Walt Disney Studios Park entrance arch · PV054 ticket gate scan (Pass shown — check no QR/name readable) · PV055 Mickey water tower + studio façade · PV056 queue/crowd by entrance
 - **Night castle show vertical: PV057 49s, PV058 154s, PV059 127s (fireworks + fountains, red pyro)** — pairs w/ PV021–PV024
 ## Videos PV060
@@ -152,9 +152,9 @@ VIDEOS DONE (160). Photos next.
 ## Photos PP000
 - PP000/PP017 hotel TV welcome screen shows a GUEST NAME ("Hernandez Vidales") → don't post / blur
 - PP001 night selfie w/ lasers · PP002 Adventureland Pirates ship · **PP003–PP006 Emilio selfies w/ castle + Paris ears (golden hour, best)**
-- PP007–PP011 Emilio at park entrance plaza (Disneyland Paris sign) · PP012 selfie w/ a woman at entrance (CONFIRM who/OK)
-- PP013–PP014 room key cards (hotel check-in moment) · PP015–PP016 coffee cup (hotel logo — possibly Newport Bay Club, CONFIRM)
-- PP018–PP019 laser night show · PP020 selfie w/ friend (Mickey beanie) (CONFIRM OK)
+- PP007–PP011 Emilio at park entrance plaza (Disneyland Paris sign) · PP012 selfie w/ a woman at entrance (friend, OK to post)
+- PP013–PP014 room key cards (hotel check-in moment) · PP015–PP016 coffee cup (hotel logo — Newport Bay Club)
+- PP018–PP019 laser night show · PP020 selfie w/ friend (Mickey beanie) (OK to post)
 - **PP021–PP023 Emilio in front of the pink Disneyland Hotel, blue sky (great)**
 ## Photos PP024
 - PP024 Disneyland Hotel again · PP025 Emilio w/ Paris ears + drink (Studios) · PP026 Mickey topiary by lake
