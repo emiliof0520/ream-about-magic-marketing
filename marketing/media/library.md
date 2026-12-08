@@ -168,3 +168,44 @@ VIDEOS DONE (160). Photos next.
 - **PP063–PP066 Mickey waffle/cookie held up to castle (snack shot)** 
 - PP067–PP069 Hyperspace Mountain station · PP070–PP071 3D glasses (skip)
 - PP072 3D glasses (skip) · PP073–PP074 Cheshire Cat topiary (Alice's maze area) · PP075 castle overcast
+
+## Disneyland Paris — DJI FOLDER DLP (scanned Dec 9) ⭐ cleaner, more stable than the phone clips
+Codes DV000–DV221 / DP000–DP015 per drive-dji-dlp-dec9.csv (id = full-res MP4, lrf_id = small preview). Trip dates Mar 26–28 2025.
+
+- **Newport Bay Club room tour (BEST room footage, vertical, clean):** DV000–DV002 hotel exterior; DV003 room reveal; DV004–DV005 Mickey-wheel headboard; DV006 nautical carpet; DV007–DV009 room/balcony door/TV; DV010 friend on bed (OK); DV011–DV013 hallway nautical carpet + display cabinet; **DV014 "Newport Bay Club" sign + hotel = opening shot**
+- **Disney Village:** DV015–DV016 striped balloon (PanoraMagique, CONFIRM) over the lake; DV017 Earl of Sandwich storefront
+- **Walt Disney Studios Park (Mar 27):** DV018 park entrance arch; DV019–DV022 walk toward Tower of Terror; DV023 Lightning Lane-style tap reader (green); DV024 Tower of Terror lobby; DV025 dark preshow (skip); DV026–DV027 Avengers Campus plaza + Quinjet; DV028–DV029 Avengers queue (Flight Force? CONFIRM) neon
+- DV030–DV031 Avengers preshow (Iron Man, red/blue lights); DV032–DV034 ride vehicle loading area
+- DV035–DV036 Fantasia-ish blue cone hat by construction walls (CONFIRM what — new World of Frozen area?); DV037–DV038 Finding Nemo/Crush area turtles mural; DV039–DV040 Toy Story Playland: Buzz statue + Toy Soldiers parachute; DV041–DV042 Place de Rémy / Ratatouille land; **DV043–DV044 neon "Gusteau's" sign at night (great Ratatouille hook)**
+- **Ratatouille ride (DV045–DV048, dark, 15–30s):** DV046 giant chef/kitchen scene, DV047 screen scene, DV048 30s Gusteau kitchen + red curtain — usable as quick cuts; DV049 Bistrot Chez Rémy dining under giant leaves (handheld, shaky)
+- DV050 Sorcerer Mickey hat at blue hour (Studios entrance plaza); DV051 Newport Bay Club w/ magnolia blossoms; DV052 Newport Bay lobby entrance w/ luggage (check-in arrival)
+- DV053–DV054 merch: Mickey sweaters, "Disneyland Paris" sparkly sweatshirt
+- **Main Street at night (Mar 26 ~8pm):** DV055–DV057 H wide; **DV058 V Main Street lit up w/ tram tracks**
+- **DV059 111s V FULL night show (castle projections + fireworks) — vertical, stable, the hero clip for the night-show reel**
+- DV060 54s H rose drone + castle; **DV061 296s V + DV062 272s V FULL night show vertical (lasers, fireworks, Ferris-wheel projection, green/pink castle) — best night-show source**
+- **Mar 27 morning:** **DV063 Emilio waving selfie in Mickey sunglasses (great intro/hook)**; DV064–DV065 walk to Disneyland Park entrance; DV066–DV067 Walt Disney Studios gate arch w/ Mickey; DV068 hotel key card (Newport Bay) tapping park entry reader; DV069 palm-tree plaza; DV070–DV074 walking (shaky, filler)
+- **Crush's Coaster queue (Mar 27 ~9am, rope drop):** DV075–DV076 watch-check rope-drop walk; DV077 Crush's Coaster sign; DV078–DV082 outdoor/indoor queue (crowded — "rope drop line" story); DV083–DV085, DV088–DV089 purple-lit Sydney harbour station; DV086–DV087 "Harbour Master Office" wall
+- DV090–DV092 Crush's Coaster load station (purple) + watch showing heart rate after ride (fun "my heart rate after Crush's Coaster" hook, DV092 → CONFIRM readable)
+- **Mar 27 11am, Disneyland Park:** DV093 H Disneyland Hotel/entrance wide; DV094 H group selfie w/ friends (OK); **DV095–DV096 pink Disneyland Hotel + "Disneyland Paris" entrance (V, bright blue sky)**; DV097 walking out; DV098–DV099 Disneyland Park 100%/clock entrance decoration (CONFIRM what — anniversary decor)
+- **Cars Road Trip tram ride (Studios):** DV100–DV101 tram; DV102 Cars sign; DV103 giant wrench; DV104 loop w/ Lightning McQueen (CONFIRM ride name "Cars Road Trip")
+- Cars tram cont.: DV105 "Catastrophe Canyon" fence; DV106 87s canyon w/ water/fire effect; DV107 Fillmore bus/Cars props
+- DV108 Place de Rémy plaza daytime; DV109 Toy Story Playland; **DV110 Emilio selfie w/ Paris Mickey ears + Mickey sunglasses (hook)**; DV111–DV112 Toy Story / RC Racer area
+- **Bistrot Chez Rémy arrival (Mar 27 3pm):** DV113–DV114 exterior w/ sign; DV115 entrance; DV116 "R" podium; DV117–DV118 waiting room w/ frames; DV119 host desk (cast members; fine in passing)
+- **Chez Rémy inside:** DV120 hallway; **DV121 43s walk-in to giant-leaf dining room**; DV122–DV123 Rémy menus on checkered tablecloth (nice detail); DV124 "Poivre Noir" giant pepper box table; DV125 menu close-up (readable — use to CONFIRM menu/price only from official site); **DV126–DV127 giant leaves + cocktail umbrellas wide (V)**
+- **Disneyland Park, Mar 27 6pm (all H):** DV128 Town Square; DV129–DV131 Main Street station/arcade entry; DV132 castle view; DV133 H Emilio selfie w/ ears; DV134 Main Street
+- **Castle at sunset (Mar 27 6pm):** DV135 H Main Street to castle; DV136 V Main Street tram tracks to castle; DV137 H castle + topiary; DV138 H Emilio selfie w/ castle; DV139–DV140 H castle; **DV141 V castle golden hour w/ tracks; DV142 V castle + Cinderella pumpkin topiary garden (spring decor) — beautiful**; DV143 H same
+- DV144 H Frontierland gate
+- **Night show #2 (Mar 27 9pm, all H):** DV145–DV149 (7–181s) fountains/fireworks/lasers — horizontal; use for Facebook/YouTube; vertical crops possible but DV061–DV062 are better for reels
+- Main Street at night after show: DV150–DV151 H; **DV152 V Main Street lit up w/ tram tracks**
+- **Mar 28 foggy morning:** DV153 H foggy castle; DV154–DV159 Adventureland (DV156 friend talking to camera, OK); DV157–DV158 pirate ship; DV160 Indiana Jones Temple du Péril entrance; DV161–DV162 Frontierland adobe/Mexican-style statue; DV163 Big Thunder Mountain in fog; DV164 V Phantom Manor approach
+- DV165–DV166 H dark ride green (Phantom Manor? very dark, skip); DV167 H character (Mickey?) meet near castle wall; DV168–DV169 Fantasyland
+- **"it's a small world" (Mar 28 noon):** DV170–DV172 V pink/teal facade; DV173 H; DV174–DV179 H boat ride, colorful scenes; DV175 Emilio + friend laughing in boat
+- small world cont. DV180–DV184 H (DV182 Emilio laughing selfie)
+- **Adventure Isle / Skull Rock:** DV185 treehouse; DV186 pirate ship; DV187 waterfalls; DV188 broken (0s, skip); DV189 H + **DV190–DV191 V pirate ship + Skull Rock** ; DV192 H
+- DV193–DV194 "Pays de Contes de Fées" storybook sign (Storybook Land canal boats)
+- **Storybook Land boat ride (V, nice & calm):** DV195–DV202 mini villages, Frozen-style snow scene DV197, **DV199 boat into Monstro the whale's mouth (great hook)**, Aladdin cave DV200
+- **Alice's Curious Labyrinth:** DV203 entrance; DV204 Cheshire Cat tree; DV205 tiny door; DV206–DV209 hedge maze + Queen of Hearts castle
+- DV210 Alice maze overview; DV211 "Unbirthday Party" hedge exit
+- **FULL PARADE, vertical (Mar 28 5pm):** DV212 Mad Hatter + Alice teacup float (69s); DV213 Pinocchio/Toy Story floats (81s); DV214 Lion King (77s); DV215 Frozen/Little Mermaid (92s); DV216 Ariel dancers (53s); DV217 Maleficent goons; **DV218 Maleficent DRAGON up close (18s) — hook**; DV219 Merryweather/fairies; DV220 Sleeping Beauty garden float; DV221 Rapunzel/finale (75s). Best parade source — CONFIRM parade name (Disney Stars on Parade?)
+- **Photos DP000–DP015 (Mar 27 sunset + Mar 28):** DP000–DP008 Emilio castle selfies at golden hour w/ Paris ears (DP002/DP003/DP007/DP008 vertical = best for covers); DP009 V clean castle; **DP010 champagne/drink glass in front of castle**; DP011–DP013 castle at blue hour/night (DP012 V pink castle); DP014–DP015 Emilio w/ Donald ears in front of castle (cloudy day)
+- Broken/skip: DV025 dark, DV165–DV166 too dark, DV188 0s file
