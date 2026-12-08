@@ -10,6 +10,7 @@ Numbers: 278 views · 26 likes (9.4%, strong) · 2 saves · 0 shares/comments ·
 - **Fix (hook, 3rd time now):** BoardWalk 5.1 s, FoP 4.3 s. The first 2 s decide everything. Open on the most intense moment (the dive / banshee / waterfall rainbow) full-screen, with big text, no walk-up or setup shots.
 - **Keep:** people who stayed liked it (9.4% like rate) and saved it. The content is good, the first seconds are not.
 - **Test:** re-cut as 8–12 s, full-screen vertical, payoff first, and post again in a week as a new video.
+- **Update 36 h:** 743 views (TikTok gave it a 2nd push around hours 20–30), 72 likes (9.7%), 7 saves, 1 share, 1 comment, 0 follows; avg watch 3.5 s, 0.97% full. Lesson: TikTok re-tests videos a day later, so judge at 48–72 h, not hour 1. Likes and saves are strong; the opening still loses people.
 
 ## 2026-W48 (early read, Dec 2) — BoardWalk Grand Villa reel
 Numbers: 207 views / 179 viewers in ~3 days · avg watch 5 s of 37 s · skip rate 67.2% (Instagram says lower than typical) · like 4.3%, comment 0.5%, repost 1.6% (all "higher" than typical) · 0 shares, 0 saves, 0 follows · views flat after day 1.
