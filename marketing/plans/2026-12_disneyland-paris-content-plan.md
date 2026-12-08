@@ -15,6 +15,8 @@ Footage: marketing/media/library.md → "Disneyland Paris". All reels: full-scre
 Don't post: PP000/PP017 (TV shows a guest's full name), PV054 if the pass is readable. Friends in the footage are OK to post (Emilio, 12/8). Hotel = Disney Newport Bay Club (Emilio, 12/8).
 
 ## Added from the DJI folder (Dec 9)
+| # | Piece | Hook | Footage | When |
+|---|---|---|---|---|
 | 9 | Reel: "Sailing into a whale's mouth 🐳" Storybook Land boat ride | DV199 | DV195–DV202 | Jan |
 | 10 | Reel: Walt Disney Studios Park in 15 s (Tower of Terror, Avengers Campus, Crush's Coaster, Cars, Ratatouille) | DV019/DV022 | DV018–DV048, DV075–DV107 | Jan |
 | 11 | Reel/Story: "My heart rate after Crush's Coaster" | DV092 watch | DV077–DV092 | Jan |
