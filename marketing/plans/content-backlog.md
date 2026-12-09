@@ -12,3 +12,11 @@ The strategist pulls from here when planning. Newest first.
 ## Packing & shopping list journal post (owner, 2026-12-03)
 - Journal 12/14 (or 12/7). Include a Universal section. Emilio to send his own must-haves.
 - Emilio is applying to Amazon Associates. If approved before posting, use his links + the required disclosure ("As an Amazon Associate I earn from qualifying purchases."). If not, write it without product links and add them later.
+
+## Tips & fun-facts topic bank (Emilio loved all of these, 12/9) — use between trip posts
+- Lightning Lane basics (Disney) · Universal Express + single rider lines
+- Rope-drop tips (Disney + Universal) · Volcano Bay virtual line
+- Hidden Mickeys to look for · Disneyland Paris fun facts (dragon under the castle, castle gallery)
+- Best snacks (Disney + Universal) · Park-hopping tips
+- What to pack by season · Disney World in January: what to know
+Every fact checked on the official Disney/Universal site and cited in the draft notes before it goes to Emilio.
