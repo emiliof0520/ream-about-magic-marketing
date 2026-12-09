@@ -36,3 +36,6 @@ Each slide: a full-bleed photo, a white rounded search bar near the top that "ty
 
 ## Fun backgrounds (Emilio loves these, 12/7)
 Use these as slide backgrounds instead of flat color: **cutting mat** (teal or pink, white grid + diagonal guide lines) and **tiles** (pink/cream checker, teal pool mosaic). Brand colors only. CSS in brand/backgrounds-fun.html, samples brand/inspo/backgrounds-fun-samples.jpg. Good for tips, deals, checklists, "easy as 1-2-3" slides; photos and white cards sit on top.
+
+## #6 "Greetings from…" postcard cover ⭐ (Emilio LOVED it, 12/9)
+Reel/TikTok cover, 1080x1920, text in the 3:4 safe zone. Darkened blurred photo from the trip as background; "Greetings from" in Sacramento, butter #FFE9A8 with gold drop; place name in Poppins 900 block caps, each letter filled with a different photo from the video (background-clip:text), 14px white outline + stepped pink 3D shadow (#C9577A → #9E3F5C); subtitle in white Sacramento; ✦ butter sparkles; logo-transparent.png at the bottom (no box). Template: marketing/content/reels/cover-src/cabana/cover.html. Use for every room tour / destination reel cover (next: Newport Bay Club).
