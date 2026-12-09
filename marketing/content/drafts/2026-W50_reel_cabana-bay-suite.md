@@ -19,3 +19,16 @@ Family Suite tour: living room, kitchenette, bedroom, bathroom… and there's a 
 Save this for your Universal trip 📌 and follow for more hotel room tours 🏨
 
 #cabanabay #universalorlando #volcanobay #universalhotels #disneyanduniversaltravelagent
+
+## Voiceover script (Emilio records; ~27 s, matches v2 timing)
+| Time | On screen | Say |
+|---|---|---|
+| 0–3s | Volcano Bay out the window | "This Universal hotel room looks right at Volcano Bay!" |
+| 3–7s | Living room | "Welcome to my Family Suite at Cabana Bay! Here's the living room, so much space to spread out." |
+| 7–10s | Kitchenette | "A little kitchenette for snacks and coffee." |
+| 10–13s | Bedroom | "The bedroom, and how cute is this retro style?" |
+| 13–15s | Bathroom | "And the bathroom." |
+| 15–20s | Bowling + arcade | "But the best part? There's a bowling alley and an arcade right downstairs!" |
+| 20–22s | Pool | "Plus the pool, with fire pits for the evenings." |
+| 22–25s | Volcano view again | "Save this for your Universal trip, and follow for more room tours!" |
+| 25–28s | End card | "Want me to plan your stay? Link in my bio!" |
