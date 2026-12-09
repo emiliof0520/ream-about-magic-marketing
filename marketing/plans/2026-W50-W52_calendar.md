@@ -1,5 +1,5 @@
 # Feed + Stories calendar, W50–W52 (updated 2026-12-09)
-Rule (Emilio 12/9): **no room tours back to back** — at least 1 week and 3 other posts between room tours; never two posts of the same type in a row.
+Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so people don't get bored (aim ~1 tips post for every 2 trip posts). **No room tours back to back** — at least 1 week and 3 other posts between room tours; never two posts of the same type in a row.
 
 ## Feed
 | Date | Post | Type | Status |
@@ -7,10 +7,13 @@ Rule (Emilio 12/9): **no room tours back to back** — at least 1 week and 3 oth
 | Thu 12/10 7 PM | Cabana Bay Family Suite (VO, tight cut, Greetings cover) | room tour · Universal | scheduled by Emilio |
 | Sat 12/12 | Kevin's review | client love · Disney | draft |
 | Sun 12/13 | Universal timestamps carousel | itinerary · Universal | approved |
+| Mon 12/14 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pink checker tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Tue 12/15 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
 | Thu 12/17 7 PM | Sapphire Falls water-taxi reel | transport · Universal | to cut |
+| Fri 12/18 | 🐉 "Fun facts about Disneyland Paris you didn't know" carousel (cutting-mat background) — ties into the Paris reels | fun facts · Paris | to write + fact-check on disneylandparis.com |
 | Sat 12/19 | "Deals right now" (pink checker tiles) | offer | re-verify deals first |
 | Tue 12/22 7 PM | Newport Bay Club room tour (VO + Greetings cover) | room tour · Paris | waiting on VO |
+| Mon 12/21 | 🧳 "Disney World in January: what to know + pack" carousel | tips · Disney | to write + fact-check on disneyworld.disney.go.com |
 | Thu 12/24 | Happy holidays post | seasonal | idea |
 
 ## Stories rhythm (3–5 frames a day)
@@ -21,3 +24,8 @@ Rule (Emilio 12/9): **no room tours back to back** — at least 1 week and 3 oth
   - Thu PM: share reel + story-2 (bowling fact; Poll "no way! 😱 / I knew it 🎳")
   - Fri: story-3 (This or That; Poll "volcano 🌋 / castle 🏰")
   - Sat/Sun: story-4 (Paris teaser; Emoji slider 🐀 or Questions "what do you want to see?")
+
+## Tips & fun-facts formats
+- Carousels on the fun backgrounds Emilio loves (cutting mat, pink checker / pool tiles) or the search-bar style (#5).
+- Every fact checked on an official site and cited in the draft notes; no prices without the disclaimer.
+- Topic bank: Universal Express / single rider tips, Volcano Bay virtual line, Disney Lightning Lane basics, rope-drop tips, best snacks, hidden Mickeys, Disneyland Paris dragon under the castle, park-hopping tips, what to pack by season.
