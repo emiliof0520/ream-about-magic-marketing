@@ -16,3 +16,4 @@
 | 2026-12-06 | 2026-W48_instagram_universal-photo-dump | Instagram carousel (7 slides: Universal faves in 5 pics) | posted by Emilio | published | Emilio |
 | 2026-12-06 | 2026-W49_reel_flight-of-passage-pov | TikTok (widescreen version, cover v3) | posted by Emilio | published | Emilio |
 | 2026-12-07 | 2026-W50_instagram_pinned-meet-emilio | Instagram carousel (5-slide scrapbook), pin #1 | approved 12/7; Emilio posts + pins, unpins old pin | approved | Emilio |
+| 2026-12-08 | 2026-W49_reel_flight-of-passage-pov | Instagram Reel (v3 full-screen 13s, cover v3), scheduled 6 PM | posted by Emilio; stories 12/8 (FoP poll, Paris poll, AMA) provided | published | Emilio |

@@ -4,7 +4,7 @@ channel: instagram reel + tiktok + facebook
 goal: awareness
 persona: first-timer family / thrill fans
 offer: none
-status: approved
+status: published
 publish_on: TikTok 2026-12-06 (Emilio posting today) · Instagram 2026-12-08 7:00 PM ET
 cta: save + follow for more
 utm: n/a (no link)
