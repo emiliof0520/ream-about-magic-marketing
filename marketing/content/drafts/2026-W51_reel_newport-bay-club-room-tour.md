@@ -19,3 +19,14 @@ This is Disney Newport Bay Club at Disneyland Paris. The whole hotel has a seasi
 Would you stay here? Tell me in the comments 👇 Save this for your Paris trip 📌
 
 #disneylandparis #newportbayclub #disneyhotel #disneyroomtour #disneytravelagent
+
+## Voiceover script (Emilio records; v2 will be cut tight to his voice + Inter captions, like Cabana Bay v4)
+1. (hook, Mickey headboard) "This is a Disney hotel room… in PARIS!"
+2. (Newport Bay Club sign + hotel) "I stayed at Disney's Newport Bay Club at Disneyland Paris."
+3. (nautical hallway) "Even the hallways feel like you're on a cruise ship."
+4. (room reveal) "Here's the room, all blue and white, with a seaside vibe."
+5. (headboard close-up) "And look closely… Mickey is hiding in the headboard!"
+6. (desk, window, TV, display cabinet) "There's a desk, big windows, and so many cute little details."
+7. (hotel exterior w/ blossoms) "Would you stay here? Tell me in the comments!"
+8. (end card) "Want me to plan your Paris trip? Link in my bio!"
+Notes: name check — official name is "Disney Newport Bay Club" (verify wording on disneylandparis.com before captions). No prices or room categories.
