@@ -20,3 +20,15 @@ The strategist pulls from here when planning. Newest first.
 - Best snacks (Disney + Universal) · Park-hopping tips
 - What to pack by season · Disney World in January: what to know
 Every fact checked on the official Disney/Universal site and cited in the draft notes before it goes to Emilio.
+
+## Carousel trend formats (Emilio shared 12/9, from a social-media template account)
+Build our own versions in our brand. Don't copy their designs, and don't use Grinch/Elf movie images (someone else's IP).
+- ⭐ "He sees you when…" Santa carousel → "Santa sees you when you're rope-dropping / refreshing Lightning Lane… so let a planner do it, for goodness' sake" (holiday post 12/24)
+- ⭐ "I feel like I haven't done much this year" → "me on a random day in [month]" with Emilio's REAL 2026 trips/photos only (12/27–12/31). Needs his list of trips by month.
+- ⭐ "It's tiiiiime" panorama carousel → "it's tiiiime to plan your 2027 Disney trip" (Jan 1–5, booking season)
+- ⭐ "Follow the line" → pick an emoji 🏰🌋🚀🧙 and follow the line to your perfect trip (Paris / Volcano Bay / EPCOT / Wizarding World) — engagement, anytime
+- 2026 Wrapped → "My 2026 Magic Wrapped" (real numbers only: trips, parks, clients helped, favorite ride)
+- Swipe to defrost → frosted castle photo melts to reveal "you need a Disney trip" (January)
+- "Take home the tree" animated → a little plane ✈️ travels across a panoramic castle shot to "your next vacation" (seamless video carousel)
+- "Btw, it's not normal…" → "btw it's not normal to spend 40 hours planning a Disney trip. Let me do it."
+- Unwrap a surprise → gift a Disney trip for Christmas (needs the gift/deposit details confirmed)
