@@ -12,7 +12,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Thu 12/17 7 PM | Sapphire Falls water-taxi reel | transport · Universal | to cut |
 | Fri 12/18 | 🐉 "Fun facts about Disneyland Paris you didn't know" carousel (cutting-mat background) — ties into the Paris reels | fun facts · Paris | to write + fact-check on disneylandparis.com |
 | Sat 12/19 | "Deals right now" (pink checker tiles) | offer | re-verify deals first |
-| Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pink checker tiles) | tips · Universal | to write + fact-check on universalorlando.com |
+| Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Tue 12/22 7 PM | Newport Bay Club room tour (VO + Greetings cover) | room tour · Paris | waiting on VO |
 | Thu 12/24 | Happy holidays post | seasonal | idea |
 
