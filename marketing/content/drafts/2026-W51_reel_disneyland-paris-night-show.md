@@ -8,8 +8,8 @@ status: draft
 publish_on: 2026-12-15
 cta: Link in bio to plan a Disneyland Paris trip
 utm: ?utm_source=instagram&utm_medium=reel&utm_campaign=paris-night-show
-visuals: content/reels/disneyland-paris-night-show-v1.mp4 (33.3 s, 1080x1920)
-notes: Poll winner (75%). Cinematic edit modeled on Emilio's reference (Fireworks folder). Music = Disney Tales of Magic show soundtrack, taken from the reference video in the Fireworks folder (Emilio OK'd use 12/9). Show name per the official logo in the reference; [CONFIRM] still current on disneylandparis.com before posting. Footage: DJI DV061/DV062 + iPhone PV063 (drone rose), PV058. Build: media-inbox/paris-show/build.py + show.ass.
+visuals: content/reels/disneyland-paris-night-show-v2-horizontal.mp4 (v2, 33.3 s, 1920x1080 from 4K DJI DV146-DV149). v1 vertical rejected by Emilio 12/9 (castle too small/dark; wants horizontal).
+notes: Poll winner (75%). Cinematic edit modeled on Emilio's reference (Fireworks folder). Music = Disney Tales of Magic show soundtrack, taken from the reference video in the Fireworks folder (Emilio OK'd use 12/9). Show name per the official logo in the reference; [CONFIRM] still current on disneylandparis.com before posting. Footage v2: DJI 4K horizontal DV146-DV149 (clear centered view). Build: media-inbox/paris-show/build_h.py + show_h.ass.
 ---
 
 ## Shots (music-synced cuts)
