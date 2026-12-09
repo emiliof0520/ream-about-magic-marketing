@@ -8,13 +8,14 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Sat 12/12 | Kevin's review | client love · Disney | draft |
 | Sun 12/13 | Universal timestamps carousel | itinerary · Universal | approved |
 | Mon 12/14 | 📝 BLOG (Magic Journal #2): "What to Buy Before Your Disney Trip: A Planner's Packing List (+ Gift Ideas)" with a Universal section · same day IG carousel "My Disney packing checklist" (save-worthy, links to blog) | blog + tips · Disney (+Universal) | to write; needs Emilio's own must-haves + Amazon affiliate answer |
-| Tue 12/15 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
+| Tue 12/15 7 PM | 🎆 Disneyland Paris NIGHTTIME SHOW reel (poll winner, 75%) | show · Paris | to cut (vertical PV057–PV059, PV098–PV104, drone rose PV063, DJI DV059/DV061–DV062) · CONFIRM show name on disneylandparis.com |
 | Thu 12/17 7 PM | Sapphire Falls water-taxi reel | transport · Universal | to cut |
 | Fri 12/18 | 🐉 "Fun facts about Disneyland Paris you didn't know" carousel (cutting-mat background) — ties into the Paris reels | fun facts · Paris | to write + fact-check on disneylandparis.com |
 | Sat 12/19 | "Deals right now" (pink checker tiles) | offer | re-verify deals first |
 | Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
-| Tue 12/22 7 PM | Newport Bay Club room tour (VO + Greetings cover) | room tour · Paris | waiting on VO |
+| Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
 | Thu 12/24 | Happy holidays post | seasonal | idea |
+| Tue 12/29 7 PM | Newport Bay Club room tour (VO + Greetings cover), moved back: room tour got 0% in the 12/8 poll | room tour · Paris | waiting on VO |
 
 ## Blog (Magic Journal): every 2 weeks, Mondays, alternating Disney / Universal
 - 11/30 ✅ "Are Disney travel agents free?" (Disney)
@@ -35,3 +36,6 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 - Carousels on the fun backgrounds Emilio loves (cutting mat, pink checker / pool tiles) or the search-bar style (#5).
 - Every fact checked on an official site and cited in the draft notes; no prices without the disclaimer.
 - Topic bank: Universal Express / single rider tips, Volcano Bay virtual line, Disney Lightning Lane basics, rope-drop tips, best snacks, hidden Mickeys, Disneyland Paris dragon under the castle, park-hopping tips, what to pack by season.
+
+
+**Paris poll result (story 12/8):** Nighttime show 75% · Chez Rémy 25% · Room tour 0% · Parade 0%. Order changed to follow the vote (12/9).
