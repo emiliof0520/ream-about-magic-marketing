@@ -17,3 +17,4 @@
 | 2026-12-06 | 2026-W49_reel_flight-of-passage-pov | TikTok (widescreen version, cover v3) | posted by Emilio | published | Emilio |
 | 2026-12-08 | 2026-W50_instagram_pinned-meet-emilio | Instagram carousel (5-slide scrapbook), pin #1 | posted + pinned by Emilio | published | Emilio |
 | 2026-12-08 | 2026-W49_reel_flight-of-passage-pov | Instagram Reel (v3 full-screen 13s, cover v3), scheduled 6 PM | posted by Emilio; stories 12/8 (FoP poll, Paris poll, AMA) provided | published | Emilio |
+| 2026-12-10 | 2026-W50_reel_cabana-bay-suite | Instagram Reel + TikTok (v4 tight cut, Emilio VO, Inter captions), Thu 7 PM | approved 12/9; Emilio posts | approved | Emilio |
