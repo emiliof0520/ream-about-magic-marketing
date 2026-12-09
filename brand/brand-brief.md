@@ -110,6 +110,7 @@ Taken from the site's "Every kind of dreamer" section (inferred — confirm deta
 ## 9. Rules & compliance
 - Footer statement (keep on everything long-form): "Booking through Easy Mouse Trips. Disney and Universal names are trademarks of their respective owners."
 - Never imply we are Disney or Universal, or use their logos beyond the authorized badges.
+- Logo: always use brand/logo/logo-transparent.png as-is (its own white die-cut outline is part of the logo). Never put it on a square/rectangle box or badge, and never strip its outline. (Emilio, 12/9)
 - Seller of Travel registration numbers (CA/FL/WA/HI if selling to residents): TODO (ask Easy Mouse Trips which numbers to display)
 - Things we can't promise: ride/dining availability, prices before quoting; ride reservations only "when the service is purchased".
 - Who approves content: Emilio Fuller

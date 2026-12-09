@@ -8,7 +8,7 @@ status: approved
 publish_on: 2026-12-10 7:00 PM ET (Thu)
 cta: save + follow for more room tours
 utm: n/a
-visuals: ⭐⭐ v4 TIGHT CUT content/reels/cabana-bay-suite-reel-v4-tight.mp4 (28.6 s, no pauses/breaths, Inter captions; media-inbox/cabana-bay/build_v4_tight.py + tight_vo2.py). ⭐ v3 WITH EMILIO VOICEOVER content/reels/cabana-bay-suite-reel-v3-voiceover.mp4 (35 s, VO cleaned: hum cut, de-clip, EQ, level; subtitles; build media-inbox/cabana-bay/build_v3_vo.py, takes from vo-raw.m4a rec. 12/9). Older: content/reels/cabana-bay-suite-reel-v2.mp4 (27.7 s, slower pacing per Emilio; v1 18.9 s kept, 1080x1920, silent → add a trending sound in-app). Source clips 0465 0466 0467 0469 0473 0475 0462 (Sept 9 2026), graded from D-Log.
+visuals: COVER cabana-bay-cover-greetings.jpg (postcard style, 12/9; src reels/cover-src/cabana/cover.html). ⭐⭐ v4 TIGHT CUT content/reels/cabana-bay-suite-reel-v4-tight.mp4 (28.6 s, no pauses/breaths, Inter captions; media-inbox/cabana-bay/build_v4_tight.py + tight_vo2.py). ⭐ v3 WITH EMILIO VOICEOVER content/reels/cabana-bay-suite-reel-v3-voiceover.mp4 (35 s, VO cleaned: hum cut, de-clip, EQ, level; subtitles; build media-inbox/cabana-bay/build_v3_vo.py, takes from vo-raw.m4a rec. 12/9). Older: content/reels/cabana-bay-suite-reel-v2.mp4 (27.7 s, slower pacing per Emilio; v1 18.9 s kept, 1080x1920, silent → add a trending sound in-app). Source clips 0465 0466 0467 0469 0473 0475 0462 (Sept 9 2026), graded from D-Log.
 notes: Room Tours series #2 (first Universal). Room type confirmed by Emilio 12/5: Family Suite. Avoid capacity/perk claims until confirmed on universalorlando.com.
 ---
 ## Caption (IG + TikTok)
