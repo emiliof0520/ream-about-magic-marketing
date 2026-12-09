@@ -4,7 +4,7 @@ channel: instagram
 goal: lead
 persona: all (first-time profile visitors)
 offer: Free planning with a vacation package
-status: approved
+status: published
 publish_on: when Emilio approves (then pin as post #1; replaces the March 2025 pinned post)
 cta: DM or free quote via link in bio
 utm: bio link ?utm_source=instagram&utm_medium=bio&utm_campaign=pinned-meet
