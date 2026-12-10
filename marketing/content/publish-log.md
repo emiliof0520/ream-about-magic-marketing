@@ -22,3 +22,4 @@
 | 2026-12-12 | 2026-W52_instagram_all-i-want-plane-carousel | Instagram carousel (3 synced video slides, pink cutting mat) | approved 12/10; Emilio posts (upload slides 1-3 in order) | approved | Emilio |
 | 2026-12-16 | 2026-W52_instagram_santa-planning-carol | Instagram carousel (4 slides, Santa planning carol) | approved 12/10; Emilio posts | approved | Emilio |
 | 2026-12-20 | 2026-W49_instagram_kevin-review | Instagram + Facebook (review graphic, Kevin's photo) | approved 12/10; Emilio posts; heads-up to Kevin, tag only if he agrees | approved | Emilio |
+| 2026-12-14 | 2026-W51_instagram_disneyland-winter-offer | Instagram carousel (4 slides) + Facebook + 3 stories (poll, link sticker) | approved 12/10; Emilio posts; DM yes/maybe voters, log leads | approved | Emilio |
