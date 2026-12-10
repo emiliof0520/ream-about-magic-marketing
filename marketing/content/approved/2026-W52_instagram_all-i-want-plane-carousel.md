@@ -4,7 +4,7 @@ channel: instagram
 goal: engagement
 persona: Disney-loving families and couples
 offer: none
-status: approved
+status: scheduled
 publish_on: 2026-12-12 7 PM (Saturday)
 cta: Free quote, link in bio
 utm: ?utm_source=instagram&utm_medium=carousel&utm_campaign=all-i-want-plane

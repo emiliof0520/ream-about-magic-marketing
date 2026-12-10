@@ -19,7 +19,7 @@
 | 2026-12-08 | 2026-W49_reel_flight-of-passage-pov | Instagram Reel (v3 full-screen 13s, cover v3), scheduled 6 PM | posted by Emilio; stories 12/8 (FoP poll, Paris poll, AMA) provided | published | Emilio |
 | 2026-12-09 | 2026-W50_reel_cabana-bay-suite | Instagram Reel + TikTok (v4 tight cut, Emilio VO, Inter captions), Wed 7 PM + story | posted by Emilio | published | Emilio |
 | 2026-12-15 | 2026-W51_reel_disneyland-paris-night-show | Instagram Reel (v2 horizontal 4K DJI, Tales of Magic music), Tue 7 PM | approved 12/9; Emilio posts | approved | Emilio |
-| 2026-12-12 | 2026-W52_instagram_all-i-want-plane-carousel | Instagram carousel (3 synced video slides, pink cutting mat) (v2 smooth) | approved 12/10; Emilio schedules Sat 7 PM (upload slides 1-3 in order) | approved | Emilio |
+| 2026-12-12 | 2026-W52_instagram_all-i-want-plane-carousel | Instagram carousel (3 synced video slides, pink cutting mat) (v2 smooth) | scheduled by Emilio for Sat 12/12 7 PM | scheduled | Emilio |
 | 2026-12-16 | 2026-W52_instagram_santa-planning-carol | Instagram carousel (4 slides, Santa planning carol) | approved 12/10; Emilio posts | approved | Emilio |
 | 2026-12-20 | 2026-W49_instagram_kevin-review | Instagram + Facebook (review graphic, Kevin's photo) | approved 12/10; Emilio posts; heads-up to Kevin, tag only if he agrees | approved | Emilio |
 | 2026-12-14 | 2026-W51_instagram_disneyland-winter-offer | Instagram carousel (4 slides) + Facebook + 3 stories (poll, link sticker) | approved 12/10; Emilio posts; DM yes/maybe voters, log leads | approved | Emilio |
