@@ -218,7 +218,7 @@ Seen so far:
 - Pixar Pier: Incredicoaster ride POV D003; Pixar Pal-A-Round + coaster by day R056, by night R074.
 - San Fransokyo Square D006, San Fransokyo bridge D007; Guardians of the Galaxy tower D005.
 - World of Color (night water show) D010 (68 s, horizontal) + photos R078, R065/R066 (dark).
-- Haunted Mansion (holiday/Halloween overlay?) D008 [CONFIRM]; Rise of the Resistance-style stormtrooper hangar D001 [CONFIRM ride]; show stage D000 [CONFIRM]; parade route D002.
-- Lightning Lane tap-in D009. Halloween trick-or-treat candy (Oogie Boogie Bash?) D022 [CONFIRM].
-- Emilio selfies with Mickey ears D033; ride selfie with friends D034, rock-tunnel lift hill D035 (Grizzly River Run? [CONFIRM]).
+- Haunted Mansion Holiday D008 (confirmed by Emilio); Star Wars: Rise of the Resistance stormtrooper hangar D001 (confirmed); show stage D000 [CONFIRM]; parade route D002.
+- Lightning Lane tap-in D009. Oogie Boogie Bash trick-or-treat candy D022 (confirmed).
+- Emilio selfies with Mickey ears D033; ride selfie with friends D034, Grizzly River Run lift hill D035 (confirmed).
 - Entrance plaza photos R039 (Mickey pumpkins, Halloween), R050/R069 (DCA entrance), Sailing Ship Columbia at night R080, R098 drink at a restaurant.
