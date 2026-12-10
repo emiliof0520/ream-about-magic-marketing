@@ -5,14 +5,14 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Date | Post | Type | Status |
 |---|---|---|---|
 | Thu 12/10 7 PM | Cabana Bay Family Suite (VO, tight cut, Greetings cover) | room tour · Universal | scheduled by Emilio |
-| Sat 12/12 | Kevin's review | client love · Disney | draft |
+| Sat 12/12 | ✈️ "All I want for Christmas issss…" animated plane carousel (pink cutting mat, polaroids at the end) — moved up 12/10 so it isn't right on Christmas | engagement · trend | built 12/10, Emilio liked it; waiting on OK |
 | Sun 12/13 | Universal timestamps carousel | itinerary · Universal | approved |
 | Mon 12/14 | 📝 BLOG (Magic Journal #2): "What to Buy Before Your Disney Trip: A Planner's Packing List (+ Gift Ideas)" with a Universal section · same day IG carousel "My Disney packing checklist" (save-worthy, links to blog) | blog + tips · Disney (+Universal) | to write; needs Emilio's own must-haves + Amazon affiliate answer |
 | Tue 12/15 7 PM | 🎆 Disneyland Paris NIGHTTIME SHOW reel (poll winner, 75%) | show · Paris | ✅ approved 12/9 (v2 horizontal 4K, Tales of Magic music); Emilio posts |
 | Thu 12/17 7 PM | Sapphire Falls water-taxi reel | transport · Universal | to cut |
 | Fri 12/18 | 🐉 "Fun facts about Disneyland Paris you didn't know" carousel (cutting-mat background) — ties into the Paris reels | fun facts · Paris | to write + fact-check on disneylandparis.com |
 | Sat 12/19 | "Deals right now" (pink checker tiles) | offer | re-verify deals first |
-| Sun 12/20 | ✈️ "All I want for Christmas issss…" animated plane carousel (pink cutting mat, polaroids at the end) | engagement · trend | built 12/10, Emilio liked it; waiting on OK |
+| Sun 12/20 | Kevin's review (swapped from 12/12) | client love · Disney | draft |
 | Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
 | Thu 12/24 | 🎅 "He sees you when…" Santa carousel (Disney planning carol) = holiday post | engagement · trend | drafted 12/10, waiting on OK |

@@ -5,7 +5,7 @@ goal: lead
 persona: first-timer / busy family (proof)
 offer: none
 status: designed
-publish_on: 2026-12-12 (Saturday, W49 proof slot)
+publish_on: 2026-12-20 (Sunday; swapped with plane carousel per Emilio 12/10)
 cta: request a free quote (link in bio)
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W49_kevin-review
 visuals: marketing/content/carousel-v2/kevin-review-instagram.jpg (4:5), kevin-review-facebook.jpg (1200x630); source kevin-review.html
