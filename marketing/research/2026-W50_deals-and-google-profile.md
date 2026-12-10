@@ -150,3 +150,10 @@ Editor notes on the draft:
 - "help with ... ride reservations" must stay consistent with the brief's rule ("only when the service is purchased"). The editor may prefer "dining reservations and daily check-ins."
 - [CONFIRM] Emilio is happy with "EarMarked Gold" wording.
 - No URLs or prices are included, per Google's rules.
+
+## Re-check 2026-12-10 (official pages, all loaded)
+- **WDW spring 2027 package** (disneyworld.disney.go.com/special-offers/spring-2027-package-offer/): "Save Up to $250 Per Night on Select 4-Night, 4-Day Room-and-Ticket Packages". Deluxe tier $250/night (most nights Feb 28–Jul 28, 2027) or $150 (Sun–Thu Jan 3–Feb 25); moderate tier $150 / $75; value tier $60 / $40. Min 4 nights + 4-day ticket. Book-by not stated. Page says "contact your travel professional."
+- **WDW spring 2027 room offer** (…/spring-2027-room-offer/): up to 25% (Feb 28–Apr 29) / 20% (Sun–Thu Jan 3–Feb 25); stays Jan 3–Apr 29, 2027. Rooms only, no tickets.
+- **Disneyland winter 2027 room offer**: up to 20% at Grand Californian, Disneyland Hotel, Villas at Disneyland Hotel, Pixar Place. Sun–Thu nights Jan 4–Feb 25, 2027. **Book by Feb 17, 2027.**
+- **Universal spring page**: offer text didn't load (JavaScript). Re-check in a browser before using.
+- Also live: Disney+ Perks 3-day 3-park ticket (from $325 + tax, Jan 11–May 21, 2027, no Magic Kingdom), military, passholder offers.
