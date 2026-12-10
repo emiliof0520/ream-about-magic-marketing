@@ -5,7 +5,7 @@ goal: engagement
 persona: First-time / overwhelmed Disney planners (parents)
 offer: none
 status: draft
-publish_on: 2026-12-24
+publish_on: 2026-12-16 (Wednesday; moved from 12/24 per Emilio 12/10, not right on Christmas)
 cta: Free quote, link in bio
 utm: ?utm_source=instagram&utm_medium=carousel&utm_campaign=santa-carol
 visuals: content/carousels/2026-W52_santa/slide-1..4.jpg (1080x1350; source santa.html)

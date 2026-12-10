@@ -9,14 +9,16 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Sun 12/13 | Universal timestamps carousel | itinerary · Universal | approved |
 | Mon 12/14 | 📝 BLOG (Magic Journal #2): "What to Buy Before Your Disney Trip: A Planner's Packing List (+ Gift Ideas)" with a Universal section · same day IG carousel "My Disney packing checklist" (save-worthy, links to blog) | blog + tips · Disney (+Universal) | to write; needs Emilio's own must-haves + Amazon affiliate answer |
 | Tue 12/15 7 PM | 🎆 Disneyland Paris NIGHTTIME SHOW reel (poll winner, 75%) | show · Paris | ✅ approved 12/9 (v2 horizontal 4K, Tales of Magic music); Emilio posts |
+| Wed 12/16 | 🎅 "He sees you when…" Santa carousel (Disney planning carol), moved from 12/24 per Emilio 12/10 | engagement · trend | drafted 12/10, waiting on OK |
 | Thu 12/17 7 PM | Sapphire Falls water-taxi reel | transport · Universal | to cut |
 | Fri 12/18 | 🐉 "Fun facts about Disneyland Paris you didn't know" carousel (cutting-mat background) — ties into the Paris reels | fun facts · Paris | to write + fact-check on disneylandparis.com |
 | Sat 12/19 | "Deals right now" (pink checker tiles) | offer | re-verify deals first |
 | Sun 12/20 | Kevin's review (swapped from 12/12) | client love · Disney | draft |
 | Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
-| Thu 12/24 | 🎅 "He sees you when…" Santa carousel (Disney planning carol) = holiday post | engagement · trend | drafted 12/10, waiting on OK |
 | Tue 12/29 7 PM | Newport Bay Club room tour (VO + Greetings cover), moved back: room tour got 0% in the 12/8 poll | room tour · Paris | waiting on VO |
+
+Thu 12/24: no feed post; a short "Merry Christmas" story only.
 
 ## Blog (Magic Journal): every 2 weeks, Mondays, alternating Disney / Universal
 - 11/30 ✅ "Are Disney travel agents free?" (Disney)
