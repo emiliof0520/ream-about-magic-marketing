@@ -8,14 +8,17 @@ PO=ImageFont.truetype('Poppins_wght_700.ttf',34)
 POs=ImageFont.truetype('Poppins_wght_600.ttf',26)
 SAC=ImageFont.truetype('Sacramento.ttf',56)
 EMO=ImageFont.truetype('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf',109)
-# background: crop 3840x1600 from y=120, scale to 3240x1350
-bg=Image.open('bg_full.png').convert('RGB').crop((0,120,3840,1720)).resize((W,H),Image.LANCZOS)
-bg=ImageEnhance.Brightness(bg).enhance(1.08)
-# soft dark gradient on slide 3 top for text
+# background: pink cutting mat (brand/backgrounds-fun.html), one continuous canvas across 3 slides
+BASE=(226,112,143)
+bg=Image.new('RGBA',(W,H),BASE+(255,))
 ov=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
-for y in range(H):
-    a=int(110*max(0,1-y/700)); d.line([(2160,y),(W,y)],fill=(10,8,30,a))
-bg=Image.alpha_composite(bg.convert('RGBA'),ov)
+for k in range(-H, W+H, 120):  # diagonal guide lines
+    d.line([(k,0),(k+H,H)],fill=(255,255,255,31),width=2)
+for x in range(30%18, W, 18): d.line([(x,0),(x,H)],fill=(255,255,255,56),width=1)
+for y in range(30%18, H, 18): d.line([(0,y),(W,y)],fill=(255,255,255,56),width=1)
+for x in range(30, W, 90): d.line([(x,0),(x,H)],fill=(255,255,255,140),width=2)
+for y in range(30, H, 90): d.line([(0,y),(W,y)],fill=(255,255,255,140),width=2)
+bg=Image.alpha_composite(bg,ov)
 # path
 def path_points():
     pts=[]
@@ -70,7 +73,7 @@ pols=[polaroid('p_paris.jpg',(0.30,0.05,0.30+0.5625*0.9,0.95),'Paris',7),
       polaroid('p_cb.jpg',(0.0,0.18,1,0.18+0.5625),'Universal',6)]
 logo=Image.open('logo.png').convert('RGBA'); logo=logo.resize((300,int(300*logo.height/logo.width)),Image.LANCZOS)
 def shadow_text(img,xy,txt,font,anchor='la',fill=(255,255,255,255)):
-    sh=Image.new('RGBA',img.size,(0,0,0,0)); ImageDraw.Draw(sh).text(xy,txt,font=font,fill=(0,0,0,170),anchor=anchor)
+    sh=Image.new('RGBA',img.size,(0,0,0,0)); ImageDraw.Draw(sh).text(xy,txt,font=font,fill=(120,30,60,110),anchor=anchor)
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
     ImageDraw.Draw(img).text(xy,txt,font=font,fill=fill,anchor=anchor)
 def ease(t): return t*t*(3-2*t)
