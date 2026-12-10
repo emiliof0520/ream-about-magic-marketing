@@ -4,8 +4,8 @@ channel: instagram
 goal: engagement
 persona: Disney-loving families and couples
 offer: none
-status: scheduled
-publish_on: 2026-12-10 7 PM (scheduled by Emilio; moved up from Sat 12/12)
+status: approved
+publish_on: 2026-12-12 7 PM (Saturday)
 cta: Free quote, link in bio
 utm: ?utm_source=instagram&utm_medium=carousel&utm_campaign=all-i-want-plane
 visuals: content/carousels/2026-W52_xmas-plane/slide-1.mp4, slide-2.mp4, slide-3.mp4 (3 video slides, 1080x1350, 7 s, synced so the plane flies across when swiping); preview-all-3-slides.mp4
