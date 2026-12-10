@@ -1,0 +1,254 @@
+<title>Dream About Magic Content Calendar</title>
+<meta name="claude:search" content="A December posting calendar for a Disney and Universal travel agency's Instagram, TikTok and Facebook. Tap a day to see the post, its caption with a copy button, posting steps and the files to download. Looks like a pink-and-teal wall planner with photo thumbnails in each day. Also called a social media schedule, content planner or editorial calendar.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a planner a small-business owner checks every morning
+   IDEA a paper wall calendar pinned above the desk, with polaroid thumbnails in each day
+   PICTURE the month grid itself, each post shown by its real artwork
+   COLOUR cream paper, deep ink blue, brand pink for "ready", teal for "posted", butter for "waiting on you"
+   TYPE Fraunces for the month and day titles + Poppins
+   LAYOUT laptop: grid left (wide), day detail right; phone: title, week-by-week agenda, detail opens under the tapped day */
+:root{color-scheme:light dark;
+--bg:light-dark(#FBF7F4,#14202B);--paper:light-dark(#FFFFFF,#1C2B38);--ink:light-dark(#173A52,#EAF2F5);--soft:light-dark(#5B7182,#A9BCC8);
+--line:light-dark(#EADFD9,#2E4150);--pink:light-dark(#E2708F,#F495AD);--pinkbg:light-dark(#FDE7ED,#3A2531);
+--teal:light-dark(#00838B,#4FC3C9);--tealbg:light-dark(#DDF1EF,#183A3C);--butter:light-dark(#FFE9A8,#4A3E17);--butterink:light-dark(#7A5A00,#FFE08A);
+--blue:light-dark(#1C638D,#7DB8DB);--bluebg:light-dark(#E3EEF6,#1D3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Poppins,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:1280px;margin:0 auto;padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:18px}
+h1{font:800 clamp(32px,4.4vw,50px)/1.05 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0}
+.sub{color:var(--soft);margin:4px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:13px;padding:4px 11px;border-radius:30px;white-space:nowrap}
+.c-posted{background:var(--tealbg);color:var(--teal)}.c-ready{background:var(--pinkbg);color:var(--pink)}
+.c-making{background:var(--bluebg);color:var(--blue)}.c-you{background:var(--butter);color:var(--butterink)}.c-open{background:transparent;color:var(--soft);border:1.5px dashed var(--line)}
+.chip b{font-size:15px}
+.main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:start}
+.cal{background:var(--paper);border-radius:22px;padding:14px;box-shadow:0 1px 0 var(--line),0 10px 30px color-mix(in srgb,var(--ink) 8%,transparent)}
+.dow,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow div{font-size:13px;font-weight:600;color:var(--soft);text-align:center;padding:4px 0 8px}
+.day{all:unset;box-sizing:border-box;cursor:pointer;min-height:118px;border-radius:14px;padding:7px;background:var(--bg);display:flex;flex-direction:column;gap:5px;border:2px solid transparent;position:relative}
+.day:hover{border-color:var(--line)}.day:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.day.sel{border-color:var(--ink)}.day.blank{visibility:hidden;cursor:default}
+.day.today .n{background:var(--ink);color:var(--bg);border-radius:20px;padding:0 7px}
+.n{font-weight:700;font-size:14px;align-self:flex-start}
+.thumbs{display:flex;gap:3px;flex:1;align-items:flex-end}
+.thumbs img{width:100%;max-width:56px;aspect-ratio:4/5;object-fit:cover;border-radius:5px;background:var(--line)}
+.tag{font-size:12px;font-weight:600;line-height:1.25;border-radius:7px;padding:3px 6px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tag.posted{background:var(--tealbg);color:var(--teal)}.tag.ready{background:var(--pinkbg);color:var(--pink)}.tag.making{background:var(--bluebg);color:var(--blue)}.tag.you{background:var(--butter);color:var(--butterink)}.tag.open{border:1.5px dashed var(--line);color:var(--soft)}
+.panel{position:sticky;top:16px;background:var(--paper);border-radius:22px;padding:22px;box-shadow:0 1px 0 var(--line),0 10px 30px color-mix(in srgb,var(--ink) 8%,transparent)}
+.panel h2{font:800 30px/1.1 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0 0 2px}
+.empty{color:var(--soft)}
+.post{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.post h3{font:600 22px/1.2 Fraunces,Georgia,serif;margin:6px 0 4px}
+.meta{color:var(--soft);font-size:14px;margin:0 0 10px}
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip figure{margin:0;flex:0 0 auto;scroll-snap-align:start;width:132px}
+.strip figure.wide{width:240px}
+.strip img{width:100%;border-radius:10px;display:block;aspect-ratio:4/5;object-fit:cover;background:var(--line)}
+.strip figure.wide img{aspect-ratio:16/9}
+.strip figcaption{font-size:12px;color:var(--soft);margin-top:3px}
+.vid{position:relative}.vid:after{content:"▶ video";position:absolute;left:6px;top:6px;font-size:11px;font-weight:700;background:rgba(0,0,0,.6);color:#fff;padding:2px 7px;border-radius:10px}
+.steps{margin:10px 0;padding-left:20px}.steps li{margin:3px 0}
+details.cap{background:var(--bg);border-radius:12px;padding:10px 14px;margin:10px 0}
+details.cap summary{cursor:pointer;font-weight:600}
+.captext{white-space:pre-wrap;font-size:14px;margin:10px 0 4px;overflow-wrap:anywhere}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;font-weight:600;font-size:14px;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;gap:6px;border-radius:12px;background:var(--pink);color:#fff}
+.btn.alt{background:var(--bluebg);color:var(--blue)}
+.btn:hover{filter:brightness(1.06)}.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}.btn[disabled]{opacity:.5;cursor:default}
+.dl{display:grid;gap:6px;margin-top:8px}
+.dl .btn{justify-content:space-between;background:var(--bg);color:var(--ink);border:1.5px solid var(--line)}
+.dl .btn small{color:var(--soft);font-weight:500}
+.note{font-size:13px;color:var(--soft);margin-top:8px}
+.toast{font-size:13px;font-weight:600;color:var(--teal);min-height:1.2em;margin-top:6px}
+.agenda{display:none}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static}}
+@media(max-width:600px){.cal{display:none}.agenda{display:grid;gap:10px}
+ .aday{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;background:var(--paper);border-radius:16px;padding:10px 12px;border:2px solid transparent}
+ .aday.sel{border-color:var(--ink)}.aday .d{text-align:center;font:800 24px/1 Fraunces,serif}.aday .d small{display:block;font:600 12px Poppins,sans-serif;color:var(--soft);margin-bottom:2px}
+ .aday .tags{display:grid;gap:4px}.early summary{cursor:pointer;font-weight:600;color:var(--soft);padding:6px 0}.wk{font-weight:600;font-size:13px;color:var(--soft);margin:10px 0 0}}
+</style>
+
+<div class="wrap">
+ <header>
+  <div><h1>December posting calendar</h1><p class="sub">Tap a day to see the post, copy the caption and download the files.</p></div>
+  <div class="legend" id="legend"></div>
+ </header>
+ <div class="main">
+  <div>
+   <div class="cal" id="cal"><div class="dow"><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div><div>Sun</div></div><div class="grid" id="grid"></div></div>
+   <div class="agenda" id="agenda"></div>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+ </div>
+</div>
+
+<script>
+{
+const ST={posted:'Posted',ready:'Ready to post',making:'Claude is making it',you:'Waiting on you',open:'Open slot'};
+const F=(file,label,kind)=>({file,label,kind:kind||'img'});
+const POSTS=[
+{d:1,s:'posted',t:'BoardWalk Grand Villa reel',p:'TikTok'},
+{d:3,s:'posted',t:'Blog share: "Are Disney travel agents free?"',p:'Facebook'},
+{d:4,s:'posted',t:'JonasCon at Sea carousel',p:'Instagram + Facebook'},
+{d:5,s:'posted',t:'Chris P. review + 30-day transfer',p:'Instagram'},
+{d:6,s:'posted',t:'Universal photo dump + Flight of Passage POV',p:'Instagram + TikTok'},
+{d:8,s:'posted',t:'Pinned "Meet Emilio" + Flight of Passage reel',p:'Instagram'},
+{d:9,s:'posted',t:'Cabana Bay Family Suite room tour',p:'Instagram + TikTok · 7 PM'},
+{d:12,s:'ready',t:'"All I want for Christmas" plane carousel',p:'Instagram carousel · 3 video slides',
+ steps:['Upload slide 1, 2 and 3 in that order as ONE carousel so the plane lines up when people swipe.','Optional: add quiet Christmas music in the app.'],
+ files:[F('plane-slide-1.mp4','Slide 1','vid'),F('plane-slide-2.mp4','Slide 2','vid'),F('plane-slide-3.mp4','Slide 3','vid')],
+ cap:`All I want for Christmas issssss… ✈️🏰✨
+
+Swipe to see where the plane lands 👉
+
+Tag the person you'd take on a Disney trip 👇🎄
+
+Want to make it happen in 2027? Tap the link in my bio for a free quote 💛
+
+#AllIWantForChristmas #DisneylandParis #DisneyTrip #DisneyTravelAgent #DreamAboutMagicVacations #DisneyChristmas #ChristmasCarousel`},
+{d:13,s:'ready',t:'Universal timestamps carousel',p:'Instagram + Facebook',
+ steps:['Add a trending sound in the app.','Facebook: same post with the quote link below.'],
+ files:[F('universal-timestamps-1.jpg','Slide 1'),F('universal-timestamps-2.jpg','Slide 2')],
+ cap:`timestamps from a day at Universal Orlando 🌍✨
+
+7:30 AM lantern staircase at Loews Sapphire Falls
+9:00 AM the mandatory sign + globe pics
+1:00 PM waiting for the Gringotts dragon 🔥
+9:00 PM Halloween Horror Nights 🎃 (fall nights only!)
+
+what does YOUR Universal day look like? tell me below 👇
+
+Want one planned for you? Free planning with a vacation package. Free quote → link in bio 💌
+
+#universalorlando #universalstudios #universalorlandoresort #sapphirefalls #diagonalley #universaltravelagent #themeparktravel #disneyanduniversaltravelagent`,
+ fb:'https://www.dreamaboutmagicvacations.com/?utm_source=facebook&utm_medium=social&utm_campaign=2026-W50_universal-timestamps'},
+{d:14,s:'ready',t:'Disneyland winter offer: up to 20% off hotels',p:'Instagram carousel + Facebook + 3 stories',
+ steps:['Post the 4 slides as one carousel.','Story 1: share the post + poll "Would you go to Disneyland in winter? ❄️" (yes! 🙋 / maybe 👀).','Story 2: link sticker to your quote form, "Check if your dates qualify".','DM everyone who votes yes or maybe: "want me to check some dates for you?" Forward replies to Claude to log as leads.'],
+ files:[F('disneyland-offer-slide-1.jpg','Slide 1'),F('disneyland-offer-slide-2.jpg','Slide 2'),F('disneyland-offer-slide-3.jpg','Slide 3'),F('disneyland-offer-slide-4.jpg','Slide 4')],
+ cap:`Disneyland hotels are up to 20% off this winter 👀✨
+
+If a cozy Disneyland trip has been on your list, this is a good one:
+🏨 Up to 20% off Standard, Premium and Concierge rooms at Disney's Grand Californian, Disneyland Hotel, The Villas at Disneyland Hotel and Pixar Place Hotel
+🌙 Sunday to Thursday nights, Jan 4 – Feb 25, 2027
+⏰ Book by Feb 17, 2027
+
+Perfect for couples, a long weekend that starts on a Sunday, or little ones who aren't in school yet 💛
+
+Send me your dates (link in bio) or DM me "DISNEYLAND" and I'll check if your nights qualify and put your quote together.
+
+Savings are subject to availability and limited rooms; park tickets and park reservations are separate. Prices are per person, subject to availability, and not final until your booking is confirmed. Offer details: disneyland.disney.go.com (Winter 2027 room offer).
+
+#disneyland #disneylandresort #grandcalifornian #pixarplacehotel #disneytravelagent #disneylandtrip #dreamaboutmagic`,
+ fb:'https://www.dreamaboutmagicvacations.com/?utm_source=facebook&utm_medium=social&utm_campaign=2026-W51_disneyland-winter-offer#quote'},
+{d:15,s:'ready',t:'Disneyland Paris night show reel',p:'Instagram Reel · 7 PM',
+ steps:['Use the full 4K file Claude sent in chat on 12/9 if you still have it; the copy here is 1080p.','Pick a cover frame with the castle lit up.','If Instagram mutes the music, add "Tales of Magic" from Instagram\'s music library.','"You voted 🎆" story frame: Claude is making it.'],
+ files:[F('paris-night-show-1080p.mp4','Reel (1080p)','wide')],
+ cap:`You voted, so here it is 🎆✨
+
+Disney Tales of Magic at Disneyland Paris. Lasers, drones, fountains and fireworks, all over Sleeping Beauty's castle. I got chills the whole time 🥹🏰
+
+Would you watch this in person? Tell me below 👇
+
+Want to see it for yourself? I plan Disneyland Paris trips 💛 Tap the link in my bio for a free quote.
+
+#DisneylandParis #DisneyTalesOfMagic #DisneyFireworks #DisneyParis #DisneyTravelAgent #DreamAboutMagicVacations #ParisTravel #DisneyNighttimeSpectacular`},
+{d:16,s:'ready',t:'Santa "planning carol" carousel',p:'Instagram carousel',
+ steps:['Post the 4 slides as one carousel.','Reply to every "slide 2 is me" comment; those are future clients.'],
+ files:[F('santa-slide-1.jpg','Slide 1'),F('santa-slide-2.jpg','Slide 2'),F('santa-slide-3.jpg','Slide 3'),F('santa-slide-4.jpg','Slide 4')],
+ cap:`Santa's watching… and so am I 👀🎅
+
+Be honest, which slide is YOU? 1, 2 or 3? Tell me below 👇
+
+Lightning Lanes, dining reservations, which hotel, which park on which day… I handle all of it for you, so you can just enjoy the magic ✨
+
+Merry Christmas from Dream About Magic Vacations 🎄 Tap the link in my bio for a free quote for your 2027 trip.
+
+#DisneyPlanning #DisneyTravelAgent #DisneyWorld #LightningLane #DisneyChristmas #DreamAboutMagicVacations #DisneyMom #DisneyTips`},
+{d:17,s:'making',t:'Sapphire Falls water taxi reel',p:'Instagram Reel + TikTok · 7 PM'},
+{d:18,s:'making',t:'"Fun facts about Disneyland Paris" carousel',p:'Instagram carousel'},
+{d:19,s:'open',t:'Open: a fun or tips post (not another sale)',p:'To decide'},
+{d:20,s:'ready',t:"Kevin's review",p:'Instagram + Facebook',
+ steps:['Give Kevin a heads-up first, and tag him only if he says yes.','Instagram: the 4:5 image. Facebook: the wide image + the quote link below.'],
+ files:[F('kevin-review-instagram.jpg','Instagram'),F('kevin-review-facebook.jpg','Facebook','wide')],
+ cap:`"There's no better way to experience Disney!" 💛
+
+Thank you, Kevin! This is my favorite part of the job: while you're in the parks, I'm checking in, grabbing the rides and reservations you want, so you can just enjoy the magic (like Kevin did on his Halloween Party trip 🎃).
+
+Planning Disney or Universal? My planning is free when you book a vacation package with me. Tap the link in my bio for a free quote ✨
+
+#disneytravelagent #waltdisneyworld #mickeysnotsoscaryhalloweenparty #disneyplanning #dreamaboutmagic`,
+ fb:'https://www.dreamaboutmagicvacations.com/?utm_source=facebook&utm_medium=social&utm_campaign=2026-W49_kevin-review#quote'},
+{d:21,s:'making',t:'"5 Universal tips first-timers miss" carousel',p:'Instagram carousel'},
+{d:21,s:'you',t:'Blog: packing list + gift ideas',p:'Website (Magic Journal)',steps:['Send Claude your packing must-haves and the names of the 7 Amazon products.']},
+{d:22,s:'making',t:'Bistrot Chez Rémy reel',p:'Instagram Reel + TikTok · 7 PM'},
+{d:24,s:'open',t:'Christmas Eve: "Merry Christmas" story only',p:'Instagram story'},
+{d:28,s:'making',t:'Blog: Epic Universe first-timer guide',p:'Website (Magic Journal)'},
+{d:29,s:'you',t:'Newport Bay Club room tour',p:'Instagram Reel + TikTok · 7 PM',steps:['Record the voiceover and send it to Claude.']}
+];
+const SH={'BoardWalk Grand Villa reel':'BoardWalk reel','Blog share: "Are Disney travel agents free?"':'Blog share','JonasCon at Sea carousel':'JonasCon','Chris P. review + 30-day transfer':'Chris review','Universal photo dump + Flight of Passage POV':'Photo dump','Pinned "Meet Emilio" + Flight of Passage reel':'Meet Emilio','Cabana Bay Family Suite room tour':'Cabana Bay','"All I want for Christmas" plane carousel':'Plane ✈️','Universal timestamps carousel':'Timestamps','Disneyland winter offer: up to 20% off hotels':'Disneyland offer','Disneyland Paris night show reel':'Night show 🎆','Santa "planning carol" carousel':'Santa 🎅','Sapphire Falls water taxi reel':'Water taxi','"Fun facts about Disneyland Paris" carousel':'Paris facts','Open: a fun or tips post (not another sale)':'Open','"5 Universal tips first-timers miss" carousel':'Universal tips','Blog: packing list + gift ideas':'Packing blog','Bistrot Chez Rémy reel':'Chez Rémy','Christmas Eve: "Merry Christmas" story only':'Story only','Blog: Epic Universe first-timer guide':'Epic blog','Newport Bay Club room tour':'Newport Bay'};
+const sh=p=>SH[p.t]||p.t;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const th=f=>'t/'+f.file.replace(/\.mp4$/,'.jpg');
+const byDay={};POSTS.forEach(p=>(byDay[p.d]=byDay[p.d]||[]).push(p));
+const now=new Date();const todayD=(now.getFullYear()===2026&&now.getMonth()===11)?now.getDate():(now<new Date(2026,11,1)?0:32);
+const firstOpen=Object.keys(byDay).map(Number).sort((a,b)=>a-b).find(d=>d>=todayD&&byDay[d].some(p=>p.s!=='posted'));
+let sel=firstOpen||12;
+try{const h=location.hash.match(/^#dec-(\d{1,2})$/);if(h&&+h[1]>=1&&+h[1]<=31)sel=+h[1]}catch(e){}
+
+const counts={};POSTS.forEach(p=>counts[p.s]=(counts[p.s]||0)+1);
+document.getElementById('legend').innerHTML=['posted','ready','making','you','open'].map(k=>`<span class="chip c-${k}"><b>${counts[k]||0}</b>${ST[k]}</span>`).join('');
+
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function cell(d){
+ const ps=byDay[d]||[];const imgs=ps.flatMap(p=>(p.files||[]).slice(0,1)).slice(0,3);
+ return `<button class="day${d===sel?' sel':''}${d===todayD?' today':''}" data-d="${d}" aria-label="December ${d}${ps.length?', '+ps.length+' post'+(ps.length>1?'s':''):''}">
+ <span class="n">${d}</span>${imgs.length?`<span class="thumbs">${imgs.map(f=>`<img src="${th(f)}" alt="" loading="lazy">`).join('')}</span>`:''}
+ ${ps.map(p=>`<span class="tag ${p.s}">${esc(sh(p))}</span>`).join('')}</button>`}
+function renderGrid(){
+ const lead=(new Date(2026,11,1).getDay()+6)%7;let h='';for(let i=0;i<lead;i++)h+='<div class="day blank"></div>';
+ for(let d=1;d<=31;d++)h+=cell(d);document.getElementById('grid').innerHTML=h;
+ let a='',wk=-1,early='';const days=Object.keys(byDay).map(Number).sort((x,y)=>x-y);
+ days.filter(d=>d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted')).forEach(d=>{early+=`<button class="aday" data-d="${d}"><span class="d"><small>${DOW[new Date(2026,11,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`});
+ if(early)a+=`<details class="early"><summary>Earlier this month (already posted)</summary><div style="display:grid;gap:10px;margin-top:10px">${early}</div></details>`;
+ days.filter(d=>!(d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted'))).forEach(d=>{const w=Math.floor((d+lead-1)/7);if(w!==wk){wk=w;a+=`<p class="wk">Week of Dec ${Math.max(1,w*7-lead+1)}</p>`}
+  a+=`<button class="aday${d===sel?' sel':''}" data-d="${d}"><span class="d"><small>${DOW[new Date(2026,11,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`;
+  if(d===sel)a+='<div id="aslot"></div>'});
+ document.getElementById('agenda').innerHTML=a;
+ document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#dec-'+sel)}catch(e){}renderGrid();renderPanel()}));
+}
+function renderPanel(){
+ const ps=byDay[sel]||[];const dt=new Date(2026,11,sel);
+ let h=`<h2>${dt.toLocaleDateString('en-US',{weekday:'long'})}, Dec ${sel}</h2>`;
+ if(!ps.length)h+='<p class="empty">Nothing planned this day.</p>';
+ ps.forEach((p,i)=>{
+  h+=`<div class="post"><span class="chip c-${p.s}">${ST[p.s]}</span><h3>${esc(p.t)}</h3><p class="meta">${esc(p.p)}</p>`;
+  if(p.files)h+=`<div class="strip">${p.files.map(f=>`<figure class="${f.kind==='wide'?'wide':''}"><div class="${/\.mp4$/.test(f.file)?'vid':''}"><img src="${th(f)}" alt="${esc(f.label)}" loading="lazy"></div><figcaption>${esc(f.label)}</figcaption></figure>`).join('')}</div>`;
+  if(p.steps)h+=`<ol class="steps">${p.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`;
+  if(p.cap)h+=`<details class="cap" open><summary>Caption</summary><div class="captext">${esc(p.cap)}</div>${p.fb?`<div class="captext"><b>Facebook link:</b> ${esc(p.fb)}</div>`:''}<div class="btns"><button class="btn" data-copy="${i}">Copy caption</button>${p.fb?`<button class="btn alt" data-copyfb="${i}">Copy Facebook link</button>`:''}</div></details>`;
+  if(p.files)h+=`<div class="dl">${p.files.map((f,j)=>`<button class="btn" data-dl="${i}:${j}"><span>⬇ ${esc(f.label)}</span><small>${esc(f.file)}</small></button>`).join('')}</div><p class="note" data-dlnote hidden>Downloads aren't available in this view. Open the calendar in a browser on claude.ai to save files.</p>`;
+  if(p.s==='posted')h+='<p class="note">Already live.</p>';
+  h+=`<div class="toast" data-toast="${i}"></div></div>`});
+ const panel=document.getElementById('panel');panel.innerHTML=h;
+ const slot=document.getElementById('aslot');if(slot&&matchMedia('(max-width:600px)').matches){slot.appendChild(panel)}else if(panel.parentElement.id==='aslot'){document.querySelector('.main').appendChild(panel)}
+ const say=(i,m)=>{const t=panel.querySelector(`[data-toast="${i}"]`);if(t){t.textContent=m;setTimeout(()=>{if(t.textContent===m)t.textContent=''},3500)}};
+ panel.querySelectorAll('[data-copy],[data-copyfb]').forEach(b=>b.addEventListener('click',async()=>{const i=+(b.dataset.copy??b.dataset.copyfb);const txt=b.dataset.copy!==undefined?ps[i].cap:ps[i].fb;
+  try{await navigator.clipboard.writeText(txt);say(i,'Copied ✓')}catch(e){say(i,'Copy didn\'t work here. Press and hold the text to copy it.')}}));
+ panel.querySelectorAll('[data-dl]').forEach(b=>b.addEventListener('click',async()=>{const[i,j]=b.dataset.dl.split(':').map(Number);const f=ps[i].files[j];
+  if(!dls){say(i,'Downloads aren\'t available in this view.');return}
+  b.disabled=true;say(i,'Preparing '+f.label+'…');
+  try{const r=await fetch('f/'+f.file);if(!r.ok)throw{code:'fetch'};const blob=await r.blob();await dls.save({filename:f.file,data:blob});say(i,'Saved ✓')}
+  catch(e){const c=e&&e.code;say(i,c==='declined'?'Download cancelled.':c==='rate_limited'?'One download at a time. Try again in a moment.':c==='host_unavailable'?'This app can\'t save files. Open the calendar in a browser.':'That download didn\'t work. Try again.')}
+  b.disabled=false}));
+ if(dlsChecked&&!dls)panel.querySelectorAll('[data-dlnote]').forEach(n=>n.hidden=false);
+}
+let dls=null,dlsChecked=false;
+renderGrid();renderPanel();
+addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{renderGrid();renderPanel()},150)});
+if(window.claude&&window.claude.use){window.claude.use('downloads').then(d=>{dls=d;dlsChecked=true;if(!d)document.querySelectorAll('[data-dlnote]').forEach(n=>n.hidden=false)}).catch(()=>{dlsChecked=true})}else{dlsChecked=true}
+}
+</script>
