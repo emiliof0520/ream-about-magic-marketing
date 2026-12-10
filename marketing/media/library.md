@@ -209,3 +209,16 @@ Codes DV000–DV221 / DP000–DP015 per drive-dji-dlp-dec9.csv (id = full-res MP
 - **FULL PARADE, vertical (Mar 28 5pm):** DV212 Mad Hatter + Alice teacup float (69s); DV213 Pinocchio/Toy Story floats (81s); DV214 Lion King (77s); DV215 Frozen/Little Mermaid (92s); DV216 Ariel dancers (53s); DV217 Maleficent goons; **DV218 Maleficent DRAGON up close (18s) — hook**; DV219 Merryweather/fairies; DV220 Sleeping Beauty garden float; DV221 Rapunzel/finale (75s). Best parade source — CONFIRM parade name (Disney Stars on Parade?)
 - **Photos DP000–DP015 (Mar 27 sunset + Mar 28):** DP000–DP008 Emilio castle selfies at golden hour w/ Paris ears (DP002/DP003/DP007/DP008 vertical = best for covers); DP009 V clean castle; **DP010 champagne/drink glass in front of castle**; DP011–DP013 castle at blue hour/night (DP012 V pink castle); DP014–DP015 Emilio w/ Donald ears in front of castle (cloudy day)
 - Broken/skip: DV025 dark, DV165–DV166 too dark, DV188 0s file
+
+## Disneyland Resort (California), Drive folder "Disneyland Resort" (added by Emilio 12/10; trip Sept 2025, Halloween time)
+303 files: 118 photos (HEIC/JPG), 185 videos (iPhone MOV + DJI Osmo/Mimo MP4). **Google Drive download quota hit on 12/10** after about 36 videos + 13 photos: retry the rest after the quota resets (do not work around it). Codes: D### videos, R### photos (sheets in scratchpad sheets_dlr/).
+Seen so far:
+- **Storytellers Cafe at Disney's Grand Californian** (offer hotel!): entrance with Halloween pumpkin decor D013, dining room D014–D015, buffet walk-through and plates D016–D030 (salads, carving station, desserts, bread). Good for "eat at the Grand Californian" reel.
+- Cars Land: Cozy Cone Motel D004, Flo's V8 Cafe / Route 66 D031; photos R000/R014 at the Cars Land postcard mural, R001 with friends.
+- Pixar Pier: Incredicoaster ride POV D003; Pixar Pal-A-Round + coaster by day R056, by night R074.
+- San Fransokyo Square D006, San Fransokyo bridge D007; Guardians of the Galaxy tower D005.
+- World of Color (night water show) D010 (68 s, horizontal) + photos R078, R065/R066 (dark).
+- Haunted Mansion (holiday/Halloween overlay?) D008 [CONFIRM]; Rise of the Resistance-style stormtrooper hangar D001 [CONFIRM ride]; show stage D000 [CONFIRM]; parade route D002.
+- Lightning Lane tap-in D009. Halloween trick-or-treat candy (Oogie Boogie Bash?) D022 [CONFIRM].
+- Emilio selfies with Mickey ears D033; ride selfie with friends D034, rock-tunnel lift hill D035 (Grizzly River Run? [CONFIRM]).
+- Entrance plaza photos R039 (Mickey pumpkins, Halloween), R050/R069 (DCA entrance), Sailing Ship Columbia at night R080, R098 drink at a restaurant.
