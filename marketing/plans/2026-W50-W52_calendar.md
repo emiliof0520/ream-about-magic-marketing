@@ -14,7 +14,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Sat 12/19 | "Deals right now" (pink checker tiles) | offer | re-verify deals first |
 | Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
-| Thu 12/24 | Happy holidays post | seasonal | idea |
+| Thu 12/24 | 🎅 "He sees you when…" Santa carousel (Disney planning carol) = holiday post | engagement · trend | drafted 12/10, waiting on OK |
 | Tue 12/29 7 PM | Newport Bay Club room tour (VO + Greetings cover), moved back: room tour got 0% in the 12/8 poll | room tour · Paris | waiting on VO |
 
 ## Blog (Magic Journal): every 2 weeks, Mondays, alternating Disney / Universal
