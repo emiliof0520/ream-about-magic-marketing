@@ -203,6 +203,7 @@ try{const h=location.hash.match(/^#dec-(\d{1,2})$/);if(h&&+h[1]>=1&&+h[1]<=31)se
 const counts={};POSTS.forEach(p=>counts[p.s]=(counts[p.s]||0)+1);
 document.getElementById('legend').innerHTML=['posted','ready','making','you','open'].map(k=>`<span class="chip c-${k}"><b>${counts[k]||0}</b>${ST[k]}</span>`).join('');
 
+const PANEL=document.getElementById('panel'),MAIN=document.querySelector('.main');
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function cell(d){
  const ps=byDay[d]||[];const imgs=ps.flatMap(p=>(p.files||[]).slice(0,1)).slice(0,3);
@@ -218,8 +219,9 @@ function renderGrid(){
  days.filter(d=>!(d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted'))).forEach(d=>{const w=Math.floor((d+lead-1)/7);if(w!==wk){wk=w;a+=`<p class="wk">Week of Dec ${Math.max(1,w*7-lead+1)}</p>`}
   a+=`<button class="aday${d===sel?' sel':''}" data-d="${d}"><span class="d"><small>${DOW[new Date(2026,11,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`;
   if(d===sel)a+='<div id="aslot"></div>'});
+ if(PANEL.parentElement&&PANEL.parentElement.id==='aslot')MAIN.appendChild(PANEL);
  document.getElementById('agenda').innerHTML=a;
- document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#dec-'+sel)}catch(e){}renderGrid();renderPanel()}));
+ document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#dec-'+sel)}catch(e){}renderGrid();renderPanel();if(matchMedia('(max-width:600px)').matches){const sb=document.querySelector('.aday.sel');if(sb)sb.scrollIntoView({block:'start',behavior:'smooth'})}}));
 }
 function renderPanel(){
  const ps=byDay[sel]||[];const dt=new Date(2026,11,sel);
@@ -233,8 +235,8 @@ function renderPanel(){
   if(p.files)h+=`<div class="dl">${p.files.map((f,j)=>`<button class="btn" data-dl="${i}:${j}"><span>⬇ ${esc(f.label)}</span><small>${esc(f.file)}</small></button>`).join('')}</div><p class="note" data-dlnote hidden>Downloads aren't available in this view. Open the calendar in a browser on claude.ai to save files.</p>`;
   if(p.s==='posted')h+='<p class="note">Already live.</p>';
   h+=`<div class="toast" data-toast="${i}"></div></div>`});
- const panel=document.getElementById('panel');panel.innerHTML=h;
- const slot=document.getElementById('aslot');if(slot&&matchMedia('(max-width:600px)').matches){slot.appendChild(panel)}else if(panel.parentElement.id==='aslot'){document.querySelector('.main').appendChild(panel)}
+ const panel=PANEL;panel.innerHTML=h;
+ const slot=document.getElementById('aslot');if(slot&&matchMedia('(max-width:600px)').matches){slot.appendChild(panel)}else if(panel.parentElement.id==='aslot'){MAIN.appendChild(panel)}
  const say=(i,m)=>{const t=panel.querySelector(`[data-toast="${i}"]`);if(t){t.textContent=m;setTimeout(()=>{if(t.textContent===m)t.textContent=''},3500)}};
  panel.querySelectorAll('[data-copy],[data-copyfb]').forEach(b=>b.addEventListener('click',async()=>{const i=+(b.dataset.copy??b.dataset.copyfb);const txt=b.dataset.copy!==undefined?ps[i].cap:ps[i].fb;
   try{await navigator.clipboard.writeText(txt);say(i,'Copied ✓')}catch(e){say(i,'Copy didn\'t work here. Press and hold the text to copy it.')}}));
@@ -248,7 +250,8 @@ function renderPanel(){
 }
 let dls=null,dlsChecked=false;
 renderGrid();renderPanel();
-addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{renderGrid();renderPanel()},150)});
+let wasPhone=matchMedia('(max-width:600px)').matches;
+addEventListener('resize',()=>{const p=matchMedia('(max-width:600px)').matches;if(p!==wasPhone){wasPhone=p;renderGrid();renderPanel()}});
 if(window.claude&&window.claude.use){window.claude.use('downloads').then(d=>{dls=d;dlsChecked=true;if(!d)document.querySelectorAll('[data-dlnote]').forEach(n=>n.hidden=false)}).catch(()=>{dlsChecked=true})}else{dlsChecked=true}
 }
 </script>
