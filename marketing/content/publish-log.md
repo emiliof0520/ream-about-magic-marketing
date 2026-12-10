@@ -17,7 +17,7 @@
 | 2026-12-06 | 2026-W49_reel_flight-of-passage-pov | TikTok (widescreen version, cover v3) | posted by Emilio | published | Emilio |
 | 2026-12-08 | 2026-W50_instagram_pinned-meet-emilio | Instagram carousel (5-slide scrapbook), pin #1 | posted + pinned by Emilio | published | Emilio |
 | 2026-12-08 | 2026-W49_reel_flight-of-passage-pov | Instagram Reel (v3 full-screen 13s, cover v3), scheduled 6 PM | posted by Emilio; stories 12/8 (FoP poll, Paris poll, AMA) provided | published | Emilio |
-| 2026-12-10 | 2026-W50_reel_cabana-bay-suite | Instagram Reel + TikTok (v4 tight cut, Emilio VO, Inter captions), Thu 7 PM | approved 12/9; Emilio posts | approved | Emilio |
+| 2026-12-09 | 2026-W50_reel_cabana-bay-suite | Instagram Reel + TikTok (v4 tight cut, Emilio VO, Inter captions), Wed 7 PM + story | posted by Emilio | published | Emilio |
 | 2026-12-15 | 2026-W51_reel_disneyland-paris-night-show | Instagram Reel (v2 horizontal 4K DJI, Tales of Magic music), Tue 7 PM | approved 12/9; Emilio posts | approved | Emilio |
 | 2026-12-12 | 2026-W52_instagram_all-i-want-plane-carousel | Instagram carousel (3 synced video slides, pink cutting mat) | approved 12/10; Emilio posts (upload slides 1-3 in order) | approved | Emilio |
 | 2026-12-16 | 2026-W52_instagram_santa-planning-carol | Instagram carousel (4 slides, Santa planning carol) | approved 12/10; Emilio posts | approved | Emilio |

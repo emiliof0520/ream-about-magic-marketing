@@ -4,7 +4,7 @@ channel: instagram reel + tiktok (+ facebook)
 goal: awareness
 persona: Universal families / groups
 offer: none
-status: approved
+status: published
 publish_on: 2026-12-10 7:00 PM ET (Thu)
 cta: save + follow for more room tours
 utm: n/a

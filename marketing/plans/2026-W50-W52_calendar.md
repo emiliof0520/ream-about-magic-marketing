@@ -4,7 +4,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 ## Feed
 | Date | Post | Type | Status |
 |---|---|---|---|
-| Thu 12/10 7 PM | Cabana Bay Family Suite (VO, tight cut, Greetings cover) | room tour · Universal | scheduled by Emilio |
+| Wed 12/9 7 PM | Cabana Bay Family Suite (VO, tight cut, Greetings cover) | room tour · Universal | ✅ posted by Emilio (+ story) |
 | Sat 12/12 | ✈️ "All I want for Christmas issss…" animated plane carousel (pink cutting mat, polaroids at the end) — moved up 12/10 so it isn't right on Christmas | engagement · trend | ✅ approved 12/10; Emilio posts |
 | Sun 12/13 | Universal timestamps carousel | itinerary · Universal | approved |
 | Mon 12/14 | 📝 BLOG (Magic Journal #2): "What to Buy Before Your Disney Trip: A Planner's Packing List (+ Gift Ideas)" with a Universal section · same day IG carousel "My Disney packing checklist" (save-worthy, links to blog) | blog + tips · Disney (+Universal) | to write; needs Emilio's own must-haves + Amazon affiliate answer |
