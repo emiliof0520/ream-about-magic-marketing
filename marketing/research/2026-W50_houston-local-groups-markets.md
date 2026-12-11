@@ -22,3 +22,4 @@ Note: Facebook groups can't be browsed without login; names below need Emilio to
 - Contact: (281) 340-7777, exhibit@houstonbe.com. Booth store: https://bes-exhibitor-booths.myshopify.com/ ; page: https://bridalextravaganza.com/buy-a-booth-at-the-bridal-extravaganza/
 - Store has a section for non-wedding businesses. Organizer claims 8,500+ attendees annually.
 - Questions to ask: how many travel/honeymoon agents already booked (category limits?), booth location, attendee list/leads included?, power/table/chairs included, load-in times.
+- 2026-12-11: Emilio decided NOT to do the bridal show (too expensive). Revisit if budget allows (April Woodlands show).
