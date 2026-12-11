@@ -8,3 +8,6 @@ Goal: support the Disneyland winter room offer (up to 20% off, Sun–Thu nights 
 6. **Haunted Mansion Holiday** (quick reel, only while it's running; check end date on official site): D008 + ride D043–D055. Could go in December if dates allow.
 7. **Disneyland Lightning Lane tip** (carousel or reel with D009): [CONFIRM current Lightning Lane rules at Disneyland].
 Save for fall 2027: Oogie Boogie Bash D022 (trick-or-treat), Halloween entrance R039.
+
+## Recurring: "Start planning next Halloween now" (Emilio 12/11)
+Post Oogie Boogie Bash footage (D022 trick-or-treat, D043–D055 Haunted Mansion Holiday, Halloween entrance R039) here and there through the year with "you can start planning next Halloween now". Never state 2027 party dates, prices or ticket on-sale dates until Disney announces them (cite the official page). First one: Jan or Feb; then roughly monthly, more often once dates are announced.
