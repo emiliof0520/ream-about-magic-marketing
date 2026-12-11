@@ -211,7 +211,7 @@ Codes DV000–DV221 / DP000–DP015 per drive-dji-dlp-dec9.csv (id = full-res MP
 - Broken/skip: DV025 dark, DV165–DV166 too dark, DV188 0s file
 
 ## Disneyland Resort (California), Drive folder "Disneyland Resort" (added by Emilio 12/10; trip Sept 2025, Halloween time)
-303 files: 118 photos (HEIC/JPG), 185 videos (iPhone MOV + DJI Osmo/Mimo MP4). **Google Drive download quota hit on 12/10** after about 36 videos + 13 photos: retry the rest after the quota resets (do not work around it). Codes: D### videos, R### photos (sheets in scratchpad sheets_dlr/).
+303 files: 118 photos (HEIC/JPG), 185 videos (iPhone MOV + DJI Osmo/Mimo MP4). **Google Drive download quota hit on 12/10 and again 12/11.** Catalogued so far: 61 of 185 videos, 26 of 118 photos. Retry the rest a little at a time on later days (do not work around the quota). Codes: D### videos, R### photos (sheets in scratchpad sheets_dlr/).
 Seen so far:
 - **Storytellers Cafe at Disney's Grand Californian** (offer hotel!): entrance with Halloween pumpkin decor D013, dining room D014–D015, buffet walk-through and plates D016–D030 (salads, carving station, desserts, bread). Good for "eat at the Grand Californian" reel.
 - Cars Land: Cozy Cone Motel D004, Flo's V8 Cafe / Route 66 D031; photos R000/R014 at the Cars Land postcard mural, R001 with friends.
@@ -222,3 +222,4 @@ Seen so far:
 - Lightning Lane tap-in D009. Oogie Boogie Bash trick-or-treat candy D022 (confirmed).
 - Emilio selfies with Mickey ears D033; ride selfie with friends D034, Grizzly River Run lift hill D035 (confirmed).
 - Entrance plaza photos R039 (Mickey pumpkins, Halloween), R050/R069 (DCA entrance), Sailing Ship Columbia at night R080, R098 drink at a restaurant.
+- Batch 2 (12/11): Tiana's Bayou Adventure exterior + ride-through D037–D041; Haunted Mansion Holiday ride (Jack Skellington, Oogie Boogie, ballroom) D043–D055; Guardians tower lit purple at night D056; Pixar Pal-A-Round at night D057; selfie with friends D045.
