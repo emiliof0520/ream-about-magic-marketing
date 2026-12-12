@@ -8,7 +8,7 @@ status: approved
 publish_on: 2026-12-16 (Wednesday; moved from 12/24 per Emilio 12/10, not right on Christmas)
 cta: Free quote, link in bio
 utm: ?utm_source=instagram&utm_medium=carousel&utm_campaign=santa-carol
-visuals: content/carousels/2026-W52_santa/slide-1..4.jpg (1080x1350; source santa.html)
+visuals: content/carousels/2026-W52_santa/slide-1..4.jpg (1080x1350; source santa.html) — v2 12/12: red&cream gingham bg + Emilio's Christmas stickers (stickers/ cut from his sticker sheet); v1 kept as santa_v1.html
 notes: Trend format ("He sees you when…" Santa carousel, Emilio shared 12/9) rebuilt in our own design; no template/IP copied. Fact check 12/10: Lightning Lane Multi Pass purchases open 7:00 AM ET (disneyworld.disney.go.com/lightning-lane-passes/). "47 YouTube videos" and "2 AM" are obvious jokes, not claims. Approved by Emilio 12/10.
 ---
 
