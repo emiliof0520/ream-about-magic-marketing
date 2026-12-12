@@ -1,5 +1,5 @@
 <title>Dream About Magic Content Calendar</title>
-<meta name="claude:search" content="A December posting calendar for a Disney and Universal travel agency's Instagram, TikTok and Facebook. Tap a day to see the post, its caption with a copy button, posting steps and the files to download. Looks like a pink-and-teal wall planner with photo thumbnails in each day. Also called a social media schedule, content planner or editorial calendar.">
+<meta name="claude:search" content="A December and January posting calendar for a Disney and Universal travel agency's Instagram, TikTok and Facebook. Tap a day to see the post, its caption with a copy button, posting steps and the files to download. Looks like a pink-and-teal wall planner with photo thumbnails in each day. Also called a social media schedule, content planner or editorial calendar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -67,6 +67,7 @@ details.cap summary{cursor:pointer;font-weight:600}
 .toast{font-size:13px;font-weight:600;color:var(--teal);min-height:1.2em;margin-top:6px}
 .agenda{display:none}
 @media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static}}
+.vt.mt{display:flex}
 .vt{display:none;gap:6px;background:var(--paper);border-radius:14px;padding:4px;box-shadow:0 1px 0 var(--line)}
 .vt button{all:unset;box-sizing:border-box;cursor:pointer;font-weight:600;font-size:14px;padding:8px 14px;min-height:40px;border-radius:10px;color:var(--soft)}
 .vt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -82,8 +83,9 @@ details.cap summary{cursor:pointer;font-weight:600}
 
 <div class="wrap">
  <header>
-  <div><h1>December posting calendar</h1><p class="sub">Tap a day to see the post, copy the caption and download the files.</p></div>
+  <div><h1 id="mtitle">December posting calendar</h1><p class="sub">Tap a day to see the post, copy the caption and download the files.</p></div>
   <div class="legend" id="legend"></div>
+  <div class="vt mt" id="mt" role="group" aria-label="Month"><button data-m="0">December</button><button data-m="1">January</button></div>
   <div class="vt" id="vt" role="group" aria-label="View"><button data-v="month">📅 Month</button><button data-v="list">☰ List</button></div>
  </header>
  <div class="main">
@@ -196,17 +198,59 @@ Planning Disney or Universal? My planning is free when you book a vacation packa
 {d:22,s:'making',t:'Bistrot Chez Rémy reel',p:'Instagram Reel + TikTok · 7 PM'},
 {d:24,s:'open',t:'Christmas Eve: "Merry Christmas" story only',p:'Instagram story'},
 {d:28,s:'making',t:'Blog: Epic Universe first-timer guide',p:'Website (Magic Journal)'},
-{d:29,s:'you',t:'Newport Bay Club room tour',p:'Instagram Reel + TikTok · 7 PM',steps:['Record the voiceover and send it to Claude.']}
+{d:29,s:'you',t:'Newport Bay Club room tour',p:'Instagram Reel + TikTok · 7 PM',steps:['Record the voiceover and send it to Claude.']},
+{mo:1,d:5,s:'you',t:'"Dinner inside the Grand Californian" reel',p:'Instagram Reel + TikTok · 7 PM · suggested date',
+ steps:['Record the voiceover (script is in our chat) and send it to Claude.','Claude adds your 3 Storytellers character clips + soft music, then sends the final video.','Caption may change slightly once the character clips are in.'],
+ files:[F('grand-californian-dinner.mp4','Reel draft (no sound)','vid')],
+ cap:`Dinner inside Disney's Grand Californian Hotel 🍽️✨
+
+This is Storytellers Cafe, a character dining buffet right inside the hotel, and save room for the dessert table 🍰
+
+Here's the fun part: Grand Californian rooms are up to 20% off this winter on select Sunday–Thursday nights, Jan 4–Feb 25, 2027. You have to book by Feb 17. 🏰
+
+Want to know if your dates qualify? Send me a DM or grab a free quote at the link in bio, and I'll check for you 💌
+
+*Offer is for select rooms and nights, subject to availability, limit 2 rooms, not valid on rooms already booked. Prices are per person, subject to availability, and not final until your booking is confirmed.*
+
+#Disneyland #GrandCalifornian #DisneylandResort #DisneyTravelAgent #HoustonTravelAgent #DisneylandFood #DreamAboutMagic`},
+{mo:1,d:7,s:'ready',t:'"What a Disney World trip for 2 actually costs" carousel',p:'Instagram carousel + Facebook · suggested date',
+ steps:['Post all 7 slides as one carousel, in order.','Before posting: tell Claude if the $5,416.96 includes taxes (if not, Claude adds "+ tax").','If it posts later than early January, re-run the quote in case the price changed.','Reply to every "how much for us?" comment with a DM: those are leads.'],
+ files:[1,2,3,4,5,6,7].map(i=>F('trip-cost-slide-'+i+'.jpg','Slide '+i)),
+ cap:`What does a Walt Disney World trip for 2 ACTUALLY cost? 👀 I priced a real one so you don't have to guess.
+
+✨ Disney's Lakeshore Lodge, Disney World's brand-new resort (opens July 1, 2027)
+📅 6 nights, Sept 12–18, 2027
+🎟️ 4-Day Park Hopper tickets for 2 adults
+💰 $5,416.96 total, about $2,708 per person
+
+And you don't need it all at once:
+1️⃣ Book with a $200 deposit
+2️⃣ Pay whatever you want, whenever you want
+3️⃣ Have it paid off 30 days before check-in
+
+Book in January and it's about $745 a month until August. 🙌
+
+Want me to price YOUR dates? Send me a DM or grab a free quote at the link in bio 💌 Planning is free on packages.
+
+*Total for 2 adults, priced Dec 12, 2026 for these exact dates and room. Flights and food not included. Prices are per person, subject to availability, and not final until your booking is confirmed.*
+
+#DisneyWorld #LakeshoreLodge #DisneyTravelAgent #DisneyOnABudget #HoustonTravelAgent #DisneyPlanning #DreamAboutMagic`}
 ];
 const SH={'BoardWalk Grand Villa reel':'BoardWalk reel','Blog share: "Are Disney travel agents free?"':'Blog share','JonasCon at Sea carousel':'JonasCon','Chris P. review + 30-day transfer':'Chris review','Universal photo dump + Flight of Passage POV':'Photo dump','Pinned "Meet Emilio" + Flight of Passage reel':'Meet Emilio','Cabana Bay Family Suite room tour':'Cabana Bay','"All I want for Christmas" plane carousel':'Plane ✈️','Universal timestamps carousel':'Timestamps','Disneyland winter offer: up to 20% off hotels':'Disneyland offer','Disneyland Paris night show reel':'Night show 🎆','Santa "planning carol" carousel':'Santa 🎅','Sapphire Falls water taxi reel':'Water taxi','"Fun facts about Disneyland Paris" carousel':'Paris facts','Open: a fun or tips post (not another sale)':'Open','Open (plane carousel moved to tonight, 12/10)':'Open','"5 Universal tips first-timers miss" carousel':'Universal tips','Blog: packing list + gift ideas':'Packing blog','Bistrot Chez Rémy reel':'Chez Rémy','Christmas Eve: "Merry Christmas" story only':'Story only','Blog: Epic Universe first-timer guide':'Epic blog','Newport Bay Club room tour':'Newport Bay'};
+Object.assign(SH,{'"Dinner inside the Grand Californian" reel':'GC dinner','"What a Disney World trip for 2 actually costs" carousel':'Trip cost'});
 const sh=p=>SH[p.t]||p.t;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const th=f=>'t/'+f.file.replace(/\.mp4$/,'.jpg');
-const byDay={};POSTS.forEach(p=>(byDay[p.d]=byDay[p.d]||[]).push(p));
-const now=new Date();const todayD=(now.getFullYear()===2026&&now.getMonth()===11)?now.getDate():(now<new Date(2026,11,1)?0:32);
-const firstOpen=Object.keys(byDay).map(Number).sort((a,b)=>a-b).find(d=>d>=todayD&&byDay[d].some(p=>p.s!=='posted'));
-let sel=firstOpen||12;
-try{const h=location.hash.match(/^#dec-(\d{1,2})$/);if(h&&+h[1]>=1&&+h[1]<=31)sel=+h[1]}catch(e){}
+const MONS=[{y:2026,m:11,name:'December',sh:'Dec',k:'dec'},{y:2027,m:0,name:'January',sh:'Jan',k:'jan'}];
+const byM=MONS.map(()=>({}));POSTS.forEach(p=>{const b=byM[p.mo||0];(b[p.d]=b[p.d]||[]).push(p)});
+const now=new Date();let cur=0,byDay,todayD,sel;
+const M=()=>MONS[cur];const nDays=()=>new Date(M().y,M().m+1,0).getDate();
+function setMonth(i,d){cur=i;byDay=byM[i];const mm=M();todayD=(now.getFullYear()===mm.y&&now.getMonth()===mm.m)?now.getDate():(now<new Date(mm.y,mm.m,1)?0:32);
+ const fo=Object.keys(byDay).map(Number).sort((a,b)=>a-b).find(x=>x>=todayD&&byDay[x].some(p=>p.s!=='posted'));sel=d||fo||1;
+ document.getElementById('mtitle').textContent=mm.name+' posting calendar';
+ document.querySelectorAll('#mt button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+setMonth(0);
+try{const h=location.hash.match(/^#(dec|jan)-(\d{1,2})$/);if(h&&+h[2]>=1&&+h[2]<=31)setMonth(h[1]==='jan'?1:0,+h[2])}catch(e){}
 
 const counts={};POSTS.forEach(p=>counts[p.s]=(counts[p.s]||0)+1);
 document.getElementById('legend').innerHTML=['posted','ready','making','you','open'].map(k=>`<span class="chip c-${k}"><b>${counts[k]||0}</b>${ST[k]}</span>`).join('');
@@ -217,25 +261,25 @@ const PANEL=document.getElementById('panel'),MAIN=document.querySelector('.main'
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function cell(d){
  const ps=byDay[d]||[];const imgs=ps.flatMap(p=>(p.files||[]).slice(0,1)).slice(0,3);
- return `<button class="day${d===sel?' sel':''}${d===todayD?' today':''}" data-d="${d}" aria-label="December ${d}${ps.length?', '+ps.length+' post'+(ps.length>1?'s':''):''}">
+ return `<button class="day${d===sel?' sel':''}${d===todayD?' today':''}" data-d="${d}" aria-label="${M().name} ${d}${ps.length?', '+ps.length+' post'+(ps.length>1?'s':''):''}">
  <span class="n">${d}</span>${imgs.length?`<span class="thumbs">${imgs.map(f=>`<img src="${th(f)}" alt="" loading="lazy">`).join('')}</span>`:''}
  ${ps.map(p=>`<span class="tag ${p.s}">${esc(sh(p))}</span>`).join('')}</button>`}
 function renderGrid(){
- const lead=(new Date(2026,11,1).getDay()+6)%7;let h='';for(let i=0;i<lead;i++)h+='<div class="day blank"></div>';
- for(let d=1;d<=31;d++)h+=cell(d);document.getElementById('grid').innerHTML=h;
+ const lead=(new Date(M().y,M().m,1).getDay()+6)%7;let h='';for(let i=0;i<lead;i++)h+='<div class="day blank"></div>';
+ for(let d=1;d<=nDays();d++)h+=cell(d);document.getElementById('grid').innerHTML=h;
  let a='',wk=-1,early='';const days=Object.keys(byDay).map(Number).sort((x,y)=>x-y);
- days.filter(d=>d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted')).forEach(d=>{early+=`<button class="aday" data-d="${d}"><span class="d"><small>${DOW[new Date(2026,11,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`});
+ days.filter(d=>d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted')).forEach(d=>{early+=`<button class="aday" data-d="${d}"><span class="d"><small>${DOW[new Date(M().y,M().m,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`});
  if(early)a+=`<details class="early"><summary>Earlier this month (already posted)</summary><div style="display:grid;gap:10px;margin-top:10px">${early}</div></details>`;
- days.filter(d=>!(d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted'))).forEach(d=>{const w=Math.floor((d+lead-1)/7);if(w!==wk){wk=w;a+=`<p class="wk">Week of Dec ${Math.max(1,w*7-lead+1)}</p>`}
-  a+=`<button class="aday${d===sel?' sel':''}" data-d="${d}"><span class="d"><small>${DOW[new Date(2026,11,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`;
+ days.filter(d=>!(d<todayD&&d!==sel&&byDay[d].every(p=>p.s==='posted'))).forEach(d=>{const w=Math.floor((d+lead-1)/7);if(w!==wk){wk=w;a+=`<p class="wk">Week of ${M().sh} ${Math.max(1,w*7-lead+1)}</p>`}
+  a+=`<button class="aday${d===sel?' sel':''}" data-d="${d}"><span class="d"><small>${DOW[new Date(M().y,M().m,d).getDay()]}</small>${d}</span><span class="tags">${byDay[d].map(p=>`<span class="tag ${p.s}">${esc(p.t)}</span>`).join('')}</span></button>`;
   if(d===sel)a+='<div id="aslot"></div>'});
  if(PANEL.parentElement&&PANEL.parentElement.id==='aslot')MAIN.appendChild(PANEL);
  document.getElementById('agenda').innerHTML=a;
- document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#dec-'+sel)}catch(e){}renderGrid();renderPanel();if(isList()){const sb=document.querySelector('.aday.sel');if(sb)sb.scrollIntoView({block:'start',behavior:'smooth'})}else if(matchMedia('(max-width:860px)').matches){PANEL.scrollIntoView({block:'start',behavior:'smooth'})}}));
+ document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#'+M().k+'-'+sel)}catch(e){}renderGrid();renderPanel();if(isList()){const sb=document.querySelector('.aday.sel');if(sb)sb.scrollIntoView({block:'start',behavior:'smooth'})}else if(matchMedia('(max-width:860px)').matches){PANEL.scrollIntoView({block:'start',behavior:'smooth'})}}));
 }
 function renderPanel(){
- const ps=byDay[sel]||[];const dt=new Date(2026,11,sel);
- let h=`<h2>${dt.toLocaleDateString('en-US',{weekday:'long'})}, Dec ${sel}</h2>`;
+ const ps=byDay[sel]||[];const dt=new Date(M().y,M().m,sel);
+ let h=`<h2>${dt.toLocaleDateString('en-US',{weekday:'long'})}, ${M().sh} ${sel}</h2>`;
  if(!ps.length)h+='<p class="empty">Nothing planned this day.</p>';
  ps.forEach((p,i)=>{
   h+=`<div class="post"><span class="chip c-${p.s}">${ST[p.s]}</span><h3>${esc(p.t)}</h3><p class="meta">${esc(p.p)}</p>`;
@@ -261,6 +305,7 @@ function renderPanel(){
 let dls=null,dlsChecked=false;
 function setMode(m){mode=m;try{localStorage.setItem('calview',m)}catch(e){}document.body.classList.toggle('list',m==='list');document.querySelectorAll('#vt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===m));renderGrid();renderPanel()}
 document.querySelectorAll('#vt button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.v)));
+document.querySelectorAll('#mt button').forEach(b=>b.addEventListener('click',()=>{setMonth(+b.dataset.m);try{history.replaceState(null,'','#'+M().k+'-'+sel)}catch(e){}renderGrid();renderPanel()}));
 setMode(mode);
 let wasPhone=matchMedia('(max-width:600px)').matches;
 addEventListener('resize',()=>{const p=matchMedia('(max-width:600px)').matches;if(p!==wasPhone){wasPhone=p;renderGrid();renderPanel()}});
