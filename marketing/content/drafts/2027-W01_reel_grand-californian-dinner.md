@@ -31,3 +31,12 @@ Want to know if your dates qualify? Send me a DM or grab a free quote at the lin
 *Offer is for select rooms and nights, subject to availability, limit 2 rooms, not valid on rooms already booked. Prices are per person, subject to availability, and not final until your booking is confirmed.*
 
 #Disneyland #GrandCalifornian #DisneylandResort #DisneyTravelAgent #HoustonTravelAgent #DisneylandFood #DreamAboutMagic
+
+**Voiceover script (proposed 12/12, ~20 s, about 50 words):**
+| Time | On screen | Say |
+|---|---|---|
+| 0–3 s | carving, desserts | "Okay, you HAVE to eat dinner inside Disney's Grand Californian." |
+| 3–10 s | chicken, salmon, salads, mac & cheese | "This is Storytellers Cafe, right inside the hotel… and look at this spread." |
+| 10–15 s | bread, my plate, dining room | "My plate was FULL, and the whole place feels like a cozy mountain lodge." |
+| 15–21 s | entrance, end card | "And right now, Grand Californian rooms are up to 20% off this winter. Send me your dates and I'll check if they qualify!" |
+Audio rule: with a voiceover, no trending song. Only soft background music, low.
