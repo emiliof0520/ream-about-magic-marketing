@@ -22,7 +22,7 @@ notes: >
 **Caption:**
 Dinner inside Disney's Grand Californian Hotel 🍽️✨
 
-This is Storytellers Cafe, right in the hotel, and yes, I went back for dessert. Twice. 🍰
+This is Storytellers Cafe, right in the hotel, and save room for the dessert table 🍰
 
 Here's the fun part: Grand Californian rooms are up to 20% off this winter on select Sunday–Thursday nights, Jan 4–Feb 25, 2027. You have to book by Feb 17. 🏰
 
