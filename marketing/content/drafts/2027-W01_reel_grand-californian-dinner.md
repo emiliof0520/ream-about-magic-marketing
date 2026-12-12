@@ -11,9 +11,11 @@ utm: ?utm_source=instagram&utm_medium=social&utm_campaign=dlr-winter-offer
 visuals: marketing/content/reels/2027-W01_grand-californian-dinner/2027-W01_grand-californian-dinner.mp4 (1080x1920, 21 s, no audio)
 notes: >
   Footage is Emilio's own (Storytellers Cafe, Sept 2025, Halloween decor visible).
-  Official Disneyland site confirms only that Storytellers Cafe is dining at Disney's
-  Grand Californian Hotel & Spa; meal format, menu and prices were NOT verified, so the
-  caption does not state them. Offer facts from research/2026-W50_deals-and-google-profile.md
+  Checked 12/12 on disneyland.disney.go.com/dining/grand-californian-hotel/storytellers-cafe/:
+  buffet + Character Dining; breakfast, brunch and dinner. Characters are listed "during
+  breakfast and brunch"; dinner has characters only at seasonal celebrations (Halloween
+  dinner, holiday "yuletide dinner" with Mickey, Scrooge McDuck & pals). So for a January
+  post: say characters at breakfast/brunch; don't promise characters at dinner. Prices not stated. Offer facts from research/2026-W50_deals-and-google-profile.md
   (12/10 re-check). No audio: add a trending sound in Instagram.
 ---
 
