@@ -38,3 +38,11 @@ Numbers: 3,562 views (+1,141%), 931 accounts reached (+1,505%), followers flat a
 - **Fix:** stories only reach ~2–5% of followers (12–36 views). Every story needs a sticker (the Paris poll got 2 replies, the most of any story) and stories should go up daily so Instagram shows them more.
 - **Audience:** mostly women 25–44 = parents planning family trips, which matches Persona A (First-Timer Family). Write hooks and captions for her ("your kids", "first trip", "save this for your trip").
 - **Faces:** Emilio's face posts (Meet Emilio, Paris selfie poll) get replies. Plan to show his face more (he's filming talking videos this week).
+
+## 2026-12-12 — TikTok 7-day dashboard (Dec 5–11), from Emilio's screenshots
+Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5 comments, 3 shares, **7 profile views, 0 new followers** (676). Traffic 90% For You, 8% search. Top: Flight of Passage 948 views, BoardWalk villa 457 (2 weeks old), Cabana Bay 131. Viewers 63% women. Most active: Fri 2–3 PM.
+- **Keep:** TikTok finds NEW people (93% of viewers are new), more than Instagram. Keep posting every reel there.
+- **Keep:** room tours with the exact resort + room name keep getting found for weeks (BoardWalk still 457 views/week from search). Use resort/room names in the first caption line + on-screen text every time.
+- **Fix (same as Instagram):** people watch but don't visit the profile or follow (7 profile views). Add a spoken/on-screen ask in the video itself ("follow for Disney & Universal room tours") and a "comment QUOTE" call to action, and pin a "Meet Emilio / free quotes" video to the top of the profile.
+- **Fix:** "creators your viewers also watched" are generic (Taco Bell, TikTok Tips), so TikTok hasn't locked in a travel audience yet. Post more consistently in ONE lane (Disney/Universal rooms + POV rides) and use the same series names so TikTok learns who to show it to.
+- **Test:** post TikToks around midday–early afternoon (viewers most active ~10 AM–6 PM, peak Fri 2–3 PM) instead of 7 PM; compare first-24h views.
