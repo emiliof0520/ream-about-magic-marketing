@@ -4,7 +4,7 @@ channel: instagram
 goal: engagement
 persona: First-time / overwhelmed Disney planners (parents)
 offer: none
-status: approved  # copy approved; v3 visuals awaiting Emilio OK (12/12)
+status: approved  # v3 visuals APPROVED by Emilio 12/12/2026
 publish_on: 2026-12-16 (Wednesday; moved from 12/24 per Emilio 12/10, not right on Christmas)
 cta: Free quote, link in bio
 utm: ?utm_source=instagram&utm_medium=carousel&utm_campaign=santa-carol
