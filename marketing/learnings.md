@@ -29,3 +29,12 @@ Numbers: 207 views / 179 viewers in ~3 days · avg watch 5 s of 37 s · skip rat
 ## 2026-12-07 — JonasCon at Sea (W49)
 - Both sailings sold out on opening day (12/7). Announced 12/3, posted 12/4 → 3 days of runway was too short to collect and book leads; 0 leads logged in pipeline.
 - Keep: jump on big Disney news fast (same/next day). Test: for hot limited events, push "DM me now / get your info ready" from day one and log every DM as a lead the same day so we can follow up with alternatives.
+
+## 2026-12-12 — Instagram 30-day dashboard (Nov 12–Dec 11), from Emilio's screenshots
+Numbers: 3,562 views (+1,141%), 931 accounts reached (+1,505%), followers flat at 695 (net +0), 26 profile visits, **0 bio link taps**. Views split evenly: stories ~1.2K (followers only), reels ~1.2K (mostly NON-followers), posts ~1.2K (mostly followers). Interactions: posts 57, stories 38, reels 31. Best: Flight of Passage reel 198 views (7 likes, 2 reposts), Cabana Bay reel 143. Stories 12–36 views each. Audience: 76% women; 66% are 25–44 (35–44 is the biggest group).
+- **Keep:** posting consistently works. Reach went up ~12× in a month.
+- **Keep:** reels are the only thing reaching new people. Keep at least 2 reels a week and post every reel to TikTok too.
+- **Fix (biggest problem):** reach grows but nobody follows or taps the link (26 profile visits → 0 link taps → 0 new followers). Test: (1) a "DM me QUOTE" keyword call to action on posts instead of only "link in bio"; (2) the story link sticker (Mon 12/14); (3) a "follow for…" line on every reel end card; (4) Emilio checks that the bio link opens and the bio says what he does + "free quote" in one line.
+- **Fix:** stories only reach ~2–5% of followers (12–36 views). Every story needs a sticker (the Paris poll got 2 replies, the most of any story) and stories should go up daily so Instagram shows them more.
+- **Audience:** mostly women 25–44 = parents planning family trips, which matches Persona A (First-Timer Family). Write hooks and captions for her ("your kids", "first trip", "save this for your trip").
+- **Faces:** Emilio's face posts (Meet Emilio, Paris selfie poll) get replies. Plan to show his face more (he's filming talking videos this week).
