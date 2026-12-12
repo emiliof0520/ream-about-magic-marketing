@@ -12,7 +12,18 @@ visuals: marketing/content/reels/2026-W51_meet-emilio/meet-emilio-v2-silent.mp4 
 notes: All claims from brand/brand-brief.md (USPs: free planning with packages, in-park ride & dining help, planner who has visited the parks himself). Only on-camera clip available locally is IMG_3358 (MK entrance wave); stronger talking clips (M139, DV063, PV065–66, M116, DV110) are on Drive and blocked by the quota. Swap them in for v2 if Emilio sends them. Family photos OK'd by Emilio 12/12. No trending song under VO; use soft background music only.
 ---
 
-## v2 shots (all video)
+## v3 PLAN (chosen by Emilio 12/12): talking-to-camera reel
+v1 (photos) and v2 (b-roll only) were rejected by Emilio, who wants a video of himself. He'll film these this week; Claude edits (jump cuts, big captions, 1–2 s park b-roll cutaways, soft music, logo end card).
+Lines (one clip each, several takes OK):
+1. Hook: "Hi! I'm Emilio, and I plan Disney and Universal vacations."
+2. Why me: "I've been to Disney World, Disneyland, Disneyland Paris, Universal, and on a Disney cruise, so I plan your trip like I'm going with you."
+3. What I do: "While you're in the parks, I grab your ride and dining reservations for you."
+4. Offer: "And planning is free when you book a vacation package with me."
+5. CTA: "Send me your dates and I'll send you a free quote!"
+6. Bonus: silent clips of him walking, waving, laughing, pointing at a castle.
+B-roll ready for cutaways: Paris castle show (paris-show/body.mp4), BoardWalk (IMG_1063/1083), Tree of Life + Pandora (FoP DJI_0664/0686), Cabana Bay (DJI_0475/0461), Grand Californian (gc/D013), MK wave (IMG_3358).
+
+## v2 shots (all video, rejected)
 1. 0–3.2 MK entrance wave (IMG_3358) · 2. 3.2–5.2 Disneyland Paris castle show (paris-show/body.mp4) · 3. 5.2–8.2 BoardWalk walk with Emilio talking in the selfie window (boardwalk/IMG_1063) · 4. Tree of Life (FoP DJI_0664) · 5. Cabana Bay Galaxy Bowl (DJI_0475) · 6. Storytellers Cafe entrance, Grand Californian (gc/D013) · 7. BoardWalk lake (IMG_1083) · 8. Pandora (DJI_0686) · 9. Cabana Bay lobby (DJI_0461) · 10. Paris fireworks (body.mp4 @21s) · 11. End card
 
 ## Shot list + VO (v1 timings; v2 will be re-timed to Emilio's VO) (Emilio reads; ~2.5 words/sec)
