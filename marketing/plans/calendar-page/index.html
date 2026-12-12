@@ -67,7 +67,14 @@ details.cap summary{cursor:pointer;font-weight:600}
 .toast{font-size:13px;font-weight:600;color:var(--teal);min-height:1.2em;margin-top:6px}
 .agenda{display:none}
 @media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.panel{position:static}}
-@media(max-width:600px){.cal{display:none}.agenda{display:grid;gap:10px}
+.vt{display:none;gap:6px;background:var(--paper);border-radius:14px;padding:4px;box-shadow:0 1px 0 var(--line)}
+.vt button{all:unset;box-sizing:border-box;cursor:pointer;font-weight:600;font-size:14px;padding:8px 14px;min-height:40px;border-radius:10px;color:var(--soft)}
+.vt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){.vt{display:flex}
+ .cal{padding:8px;border-radius:16px}.grid,.dow{gap:3px}.dow div{font-size:11px;padding:2px 0 6px}
+ .day{min-height:64px;padding:4px;border-radius:10px;gap:3px}.n{font-size:13px}.thumbs{display:none}
+ .day .tag{font-size:9.5px;line-height:1.2;padding:2px 3px;border-radius:5px;-webkit-line-clamp:2;word-break:normal;overflow-wrap:normal;hyphens:none}
+ body.list .cal{display:none}body.list .agenda{display:grid;gap:10px}
  .aday{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;background:var(--paper);border-radius:16px;padding:10px 12px;border:2px solid transparent}
  .aday.sel{border-color:var(--ink)}.aday .d{text-align:center;font:800 24px/1 Fraunces,serif}.aday .d small{display:block;font:600 12px Poppins,sans-serif;color:var(--soft);margin-bottom:2px}
  .aday .tags{display:grid;gap:4px}.early summary{cursor:pointer;font-weight:600;color:var(--soft);padding:6px 0}.wk{font-weight:600;font-size:13px;color:var(--soft);margin:10px 0 0}}
@@ -77,6 +84,7 @@ details.cap summary{cursor:pointer;font-weight:600}
  <header>
   <div><h1>December posting calendar</h1><p class="sub">Tap a day to see the post, copy the caption and download the files.</p></div>
   <div class="legend" id="legend"></div>
+  <div class="vt" id="vt" role="group" aria-label="View"><button data-v="month">📅 Month</button><button data-v="list">☰ List</button></div>
  </header>
  <div class="main">
   <div>
@@ -203,6 +211,8 @@ try{const h=location.hash.match(/^#dec-(\d{1,2})$/);if(h&&+h[1]>=1&&+h[1]<=31)se
 const counts={};POSTS.forEach(p=>counts[p.s]=(counts[p.s]||0)+1);
 document.getElementById('legend').innerHTML=['posted','ready','making','you','open'].map(k=>`<span class="chip c-${k}"><b>${counts[k]||0}</b>${ST[k]}</span>`).join('');
 
+let mode='month';try{mode=localStorage.getItem('calview')||'month'}catch(e){}
+const isList=()=>mode==='list'&&matchMedia('(max-width:600px)').matches;
 const PANEL=document.getElementById('panel'),MAIN=document.querySelector('.main');
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function cell(d){
@@ -221,7 +231,7 @@ function renderGrid(){
   if(d===sel)a+='<div id="aslot"></div>'});
  if(PANEL.parentElement&&PANEL.parentElement.id==='aslot')MAIN.appendChild(PANEL);
  document.getElementById('agenda').innerHTML=a;
- document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#dec-'+sel)}catch(e){}renderGrid();renderPanel();if(matchMedia('(max-width:600px)').matches){const sb=document.querySelector('.aday.sel');if(sb)sb.scrollIntoView({block:'start',behavior:'smooth'})}}));
+ document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.d;try{history.replaceState(null,'','#dec-'+sel)}catch(e){}renderGrid();renderPanel();if(isList()){const sb=document.querySelector('.aday.sel');if(sb)sb.scrollIntoView({block:'start',behavior:'smooth'})}else if(matchMedia('(max-width:860px)').matches){PANEL.scrollIntoView({block:'start',behavior:'smooth'})}}));
 }
 function renderPanel(){
  const ps=byDay[sel]||[];const dt=new Date(2026,11,sel);
@@ -236,7 +246,7 @@ function renderPanel(){
   if(p.s==='posted')h+='<p class="note">Already live.</p>';
   h+=`<div class="toast" data-toast="${i}"></div></div>`});
  const panel=PANEL;panel.innerHTML=h;
- const slot=document.getElementById('aslot');if(slot&&matchMedia('(max-width:600px)').matches){slot.appendChild(panel)}else if(panel.parentElement.id==='aslot'){MAIN.appendChild(panel)}
+ const slot=document.getElementById('aslot');if(slot&&isList()){slot.appendChild(panel)}else if(panel.parentElement.id==='aslot'){MAIN.appendChild(panel)}
  const say=(i,m)=>{const t=panel.querySelector(`[data-toast="${i}"]`);if(t){t.textContent=m;setTimeout(()=>{if(t.textContent===m)t.textContent=''},3500)}};
  panel.querySelectorAll('[data-copy],[data-copyfb]').forEach(b=>b.addEventListener('click',async()=>{const i=+(b.dataset.copy??b.dataset.copyfb);const txt=b.dataset.copy!==undefined?ps[i].cap:ps[i].fb;
   try{await navigator.clipboard.writeText(txt);say(i,'Copied ✓')}catch(e){say(i,'Copy didn\'t work here. Press and hold the text to copy it.')}}));
@@ -249,7 +259,9 @@ function renderPanel(){
  if(dlsChecked&&!dls)panel.querySelectorAll('[data-dlnote]').forEach(n=>n.hidden=false);
 }
 let dls=null,dlsChecked=false;
-renderGrid();renderPanel();
+function setMode(m){mode=m;try{localStorage.setItem('calview',m)}catch(e){}document.body.classList.toggle('list',m==='list');document.querySelectorAll('#vt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===m));renderGrid();renderPanel()}
+document.querySelectorAll('#vt button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.v)));
+setMode(mode);
 let wasPhone=matchMedia('(max-width:600px)').matches;
 addEventListener('resize',()=>{const p=matchMedia('(max-width:600px)').matches;if(p!==wasPhone){wasPhone=p;renderGrid();renderPanel()}});
 if(window.claude&&window.claude.use){window.claude.use('downloads').then(d=>{dls=d;dlsChecked=true;if(!d)document.querySelectorAll('[data-dlnote]').forEach(n=>n.hidden=false)}).catch(()=>{dlsChecked=true})}else{dlsChecked=true}
