@@ -4,12 +4,13 @@ channel: instagram
 goal: lead
 persona: Disney couple / first-time WDW planner
 offer: none (standard price, real quote)
-status: designed
+status: approved
 publish_on: [CONFIRM: suggest early Jan 2027]
 cta: DM dates or free-quote link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=wdw-cost-breakdown
 visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..7.jpg
 notes: >
+  APPROVED by Emilio 12/12/2026 ("yes! perfect!"). Still open: [CONFIRM: taxes included in $5,416.96?]
   Numbers from Emilio's own sample quote in his agent portal (screenshot 12/12/2026):
   Disney's Lakeshore Lodge, Resort Studio - No Balcony, Sep 12-18 2027 (6 nights), 2 adults,
   4-Day Park Hopper; subtotal $5,416.96 USD, "Standard Price"; modify/cancel without penalty
@@ -18,8 +19,7 @@ notes: >
   Deposit/payments checked 12/12 on disneyworld.disney.go.com/terms-conditions-package-2027/:
   $200 deposit per reservation (booked 31+ days out, due within 3 days of booking);
   payment in full due 30 days before arrival; Disney does not auto-charge the balance.
-  30 days before Sep 12 = Aug 13 (matches the portal's penalty-free date; Emilio said Aug 14,
-  slides use Aug 13) [CONFIRM in portal].
+  30 days before Sep 12 = Aug 13 (Emilio confirmed Aug 13 on 12/12).
   Lakeshore Lodge opens July 1, 2027 (Disney press release, disneyexperiences.com/dse-press/?p=4720).
   Images: Disney-supplied agent renderings + Disney's Lakeshore Lodge logo, sent by Emilio 12/12
   ("pictures Disney sent us that we can use"); ©Disney artist-rendering credit kept on every slide
