@@ -1,0 +1,33 @@
+---
+id: 2027-W01_reel_grand-californian-dinner
+channel: instagram
+goal: lead
+persona: Disney family planner
+offer: Disneyland winter room offer (up to 20% off, book by Feb 17, 2027)
+status: designed
+publish_on: [CONFIRM: date — suggest early Jan 2027, while the offer is live]
+cta: DM or free-quote link in bio
+utm: ?utm_source=instagram&utm_medium=social&utm_campaign=dlr-winter-offer
+visuals: marketing/content/reels/2027-W01_grand-californian-dinner/2027-W01_grand-californian-dinner.mp4 (1080x1920, 21 s, no audio)
+notes: >
+  Footage is Emilio's own (Storytellers Cafe, Sept 2025, Halloween decor visible).
+  Official Disneyland site confirms only that Storytellers Cafe is dining at Disney's
+  Grand Californian Hotel & Spa; meal format, menu and prices were NOT verified, so the
+  caption does not state them. Offer facts from research/2026-W50_deals-and-google-profile.md
+  (12/10 re-check). No audio: add a trending sound in Instagram.
+---
+
+**On-screen:** "come eat with us 🍽️ / Dinner INSIDE Disney's Grand Californian" (first 3 s) → carving station, desserts, roast chicken, salmon, salads, mac & cheese, bread, my plate, dining room, Storytellers Cafe entrance → end card with the offer.
+
+**Caption:**
+Dinner inside Disney's Grand Californian Hotel 🍽️✨
+
+This is Storytellers Cafe, right in the hotel, and yes, I went back for dessert. Twice. 🍰
+
+Here's the fun part: Grand Californian rooms are up to 20% off this winter on select Sunday–Thursday nights, Jan 4–Feb 25, 2027. You have to book by Feb 17. 🏰
+
+Want to know if your dates qualify? Send me a DM or grab a free quote at the link in bio, and I'll check for you 💌
+
+*Offer is for select rooms and nights, subject to availability, limit 2 rooms, not valid on rooms already booked. Prices are per person, subject to availability, and not final until your booking is confirmed.*
+
+#Disneyland #GrandCalifornian #DisneylandResort #DisneyTravelAgent #HoustonTravelAgent #DisneylandFood #DreamAboutMagic
