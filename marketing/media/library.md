@@ -233,3 +233,7 @@ Night shows, all vertical. Show names are my best guess from the footage — [CO
 - D077 (106 s): show barge with characters on the river (likely Fantasmic!).
 - D082 (5 s): only metadata loaded, no frames.
 - Still missing: D078–D184 range not yet seen (~106 videos) and 87 of 92 photos.
+
+## Emilio uploads 12/12 (direct in chat)
+- Photos → marketing/photos/ (17 files, see library.csv rows added 12/12): Disney bus selfie, Art of Animation Little Mermaid room (6 + mirror selfie), MK castle w/ family [ASK before posting faces], Tangled wall, Tiana's Bayou PhotoPass [strangers — don't post as-is], EPCOT Cosmic Rewind, Walt statue + Spaceship Earth (3), Spaceship Earth walkway (2).
+- Video: marketing/media/clips/mk-entrance-waving-emilio-IMG_3358.MOV — 4.5 s, 4K HEVC vertical (HDR likely → tone-map), 2024-07-22, Emilio waving & walking at Magic Kingdom entrance. Good reel opener / "Meet Emilio" / "come with me" hook. (Not in git: too big.)
