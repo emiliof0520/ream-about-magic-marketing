@@ -8,7 +8,7 @@ status: designed
 publish_on: [CONFIRM: date — suggest early Jan 2027, while the offer is live]
 cta: DM or free-quote link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=dlr-winter-offer
-visuals: marketing/content/reels/2027-W01_grand-californian-dinner/2027-W01_grand-californian-dinner.mp4 (1080x1920, 21 s, no audio)
+visuals: marketing/content/reels/2027-W01_grand-californian-dinner/2027-W01_grand-californian-dinner.mp4 (1080x1920, 23 s, no audio, v2 with characters)
 notes: >
   Footage is Emilio's own (Storytellers Cafe, Sept 2025, Halloween decor visible).
   Checked 12/12 on disneyland.disney.go.com/dining/grand-californian-hotel/storytellers-cafe/:
@@ -34,11 +34,14 @@ Want to know if your dates qualify? Send me a DM or grab a free quote at the lin
 
 #Disneyland #GrandCalifornian #DisneylandResort #DisneyTravelAgent #HoustonTravelAgent #DisneylandFood #DreamAboutMagic
 
-**Voiceover script (proposed 12/12, ~20 s, about 50 words):**
+**Cut v2 (12/12):** carving → Donald waving at our table → desserts → roast chicken → salmon → Clarabelle dancing → mac & cheese → Goofy → my plate → photo with Daisy → dining room → entrance → offer card. 23 s. Character clips from Emilio's own iPhone videos/photo (Sept 2025, Halloween season), sent in chat 12/12; HDR converted to normal color.
+
+**Voiceover script (~20 s, about 50 words):**
 | Time | On screen | Say |
 |---|---|---|
-| 0–3 s | carving, desserts | "Okay, you HAVE to eat dinner inside Disney's Grand Californian." |
-| 3–10 s | chicken, salmon, salads, mac & cheese | "This is Storytellers Cafe, right inside the hotel… and look at this spread." |
-| 10–15 s | bread, my plate, dining room | "My plate was FULL, and the whole place feels like a cozy mountain lodge." |
-| 15–21 s | entrance, end card | "And right now, Grand Californian rooms are up to 20% off this winter. Send me your dates and I'll check if they qualify!" |
+| 0–3 s | carving, Donald waving | "Okay, you HAVE to eat dinner inside Disney's Grand Californian." |
+| 3–10 s | desserts, chicken, salmon, Clarabelle | "This is Storytellers Cafe, a character buffet right inside the hotel… look at this spread." |
+| 10–16 s | mac & cheese, Goofy, my plate, Daisy | "The characters come right to your table, and my plate was FULL." |
+| 16–23 s | dining room, entrance, end card | "And right now, Grand Californian rooms are up to 20% off this winter. Send me your dates and I'll check if they qualify!" |
 Audio rule: with a voiceover, no trending song. Only soft background music, low.
+Note: official site lists characters at breakfast/brunch; at dinner only during seasonal celebrations. The caption says breakfast/brunch is when characters visit, so the footage (a Halloween-season dinner) doesn't overpromise.
