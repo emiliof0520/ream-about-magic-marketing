@@ -156,8 +156,8 @@ Savings are subject to availability and limited rooms; park tickets and park res
 #disneyland #disneylandresort #grandcalifornian #pixarplacehotel #disneytravelagent #disneylandtrip #dreamaboutmagic`,
  fb:'https://www.dreamaboutmagicvacations.com/?utm_source=facebook&utm_medium=social&utm_campaign=2026-W51_disneyland-winter-offer#quote'},
 {d:15,s:'ready',t:'Disneyland Paris night show reel',p:'Instagram Reel · 7 PM',
- steps:['Use the full 4K file Claude sent in chat on 12/9 if you still have it; the copy here is 1080p.','Pick a cover frame with the castle lit up.','If Instagram mutes the music, add "Tales of Magic" from Instagram\'s music library.','"You voted 🎆" story frame: Claude is making it.'],
- files:[F('paris-night-show-1080p.mp4','Reel (1080p)','wide')],
+ steps:['Use the full 4K file Claude sent in chat on 12/9 if you still have it; the copy here is 1080p.','Cover: use the cover image here (tap "Edit cover" → "Add from camera roll").','If Instagram mutes the music, add "Tales of Magic" from Instagram\'s music library.','"You voted 🎆" story frame: Claude is making it.'],
+ files:[F('paris-night-show-cover.jpg','Cover'),F('paris-night-show-1080p.mp4','Reel (1080p)','wide')],
  cap:`You voted, so here it is 🎆✨
 
 Disney Tales of Magic at Disneyland Paris. Lasers, drones, fountains and fireworks, all over Sleeping Beauty's castle. I got chills the whole time 🥹🏰
@@ -201,6 +201,19 @@ Planning Disney or Universal? My planning is free when you book a vacation packa
 {d:29,s:'you',t:'Newport Bay Club room tour',p:'Instagram Reel + TikTok · 7 PM',steps:['Record the voiceover and send it to Claude.']},
 {mo:1,d:5,s:'you',t:'"Dinner inside the Grand Californian" reel',p:'Instagram Reel + TikTok · 7 PM · suggested date',
  steps:['Record the voiceover (script is in our chat) and send it to Claude.','Claude adds your voiceover + soft music and sends the final video.','Caption may change slightly once the character clips are in.'],
+ vo:`0–3 s (carving, Donald waving)
+"Okay, you HAVE to eat dinner inside Disney's Grand Californian."
+
+3–10 s (desserts, chicken, salmon, Clarabelle)
+"This is Storytellers Cafe, a character buffet right inside the hotel… look at this spread."
+
+10–16 s (mac & cheese, Goofy, my plate, Daisy)
+"The characters come right to your table, and my plate was FULL."
+
+16–23 s (dining room, entrance, offer card)
+"And right now, Grand Californian rooms are up to 20% off this winter. Send me your dates and I'll check if they qualify!"
+
+Tips: quiet room (a closet works great), phone a hand's width from your mouth, 2–3 takes. Don't add prices or say "buffet at dinner every night".`,
  files:[F('grand-californian-dinner.mp4','Reel with characters (no sound yet)','vid')],
  cap:`Dinner inside Disney's Grand Californian Hotel 🍽️✨
 
@@ -285,6 +298,7 @@ function renderPanel(){
   h+=`<div class="post"><span class="chip c-${p.s}">${ST[p.s]}</span><h3>${esc(p.t)}</h3><p class="meta">${esc(p.p)}</p>`;
   if(p.files)h+=`<div class="strip">${p.files.map(f=>`<figure class="${f.kind==='wide'?'wide':''}"><div class="${/\.mp4$/.test(f.file)?'vid':''}"><img src="${th(f)}" alt="${esc(f.label)}" loading="lazy"></div><figcaption>${esc(f.label)}</figcaption></figure>`).join('')}</div>`;
   if(p.steps)h+=`<ol class="steps">${p.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`;
+  if(p.vo)h+=`<details class="cap" open><summary>🎙️ Voiceover script</summary><div class="captext">${esc(p.vo)}</div><div class="btns"><button class="btn alt" data-copyvo="${i}">Copy script</button></div></details>`;
   if(p.cap)h+=`<details class="cap" open><summary>Caption</summary><div class="captext">${esc(p.cap)}</div>${p.fb?`<div class="captext"><b>Facebook link:</b> ${esc(p.fb)}</div>`:''}<div class="btns"><button class="btn" data-copy="${i}">Copy caption</button>${p.fb?`<button class="btn alt" data-copyfb="${i}">Copy Facebook link</button>`:''}</div></details>`;
   if(p.files)h+=`<div class="dl">${p.files.map((f,j)=>`<button class="btn" data-dl="${i}:${j}"><span>⬇ ${esc(f.label)}</span><small>${esc(f.file)}</small></button>`).join('')}</div><p class="note" data-dlnote hidden>Downloads aren't available in this view. Open the calendar in a browser on claude.ai to save files.</p>`;
   if(p.s==='posted')h+='<p class="note">Already live.</p>';
@@ -292,7 +306,7 @@ function renderPanel(){
  const panel=PANEL;panel.innerHTML=h;
  const slot=document.getElementById('aslot');if(slot&&isList()){slot.appendChild(panel)}else if(panel.parentElement.id==='aslot'){MAIN.appendChild(panel)}
  const say=(i,m)=>{const t=panel.querySelector(`[data-toast="${i}"]`);if(t){t.textContent=m;setTimeout(()=>{if(t.textContent===m)t.textContent=''},3500)}};
- panel.querySelectorAll('[data-copy],[data-copyfb]').forEach(b=>b.addEventListener('click',async()=>{const i=+(b.dataset.copy??b.dataset.copyfb);const txt=b.dataset.copy!==undefined?ps[i].cap:ps[i].fb;
+ panel.querySelectorAll('[data-copy],[data-copyfb],[data-copyvo]').forEach(b=>b.addEventListener('click',async()=>{const i=+(b.dataset.copy??b.dataset.copyfb??b.dataset.copyvo);const txt=b.dataset.copy!==undefined?ps[i].cap:b.dataset.copyvo!==undefined?ps[i].vo:ps[i].fb;
   try{await navigator.clipboard.writeText(txt);say(i,'Copied ✓')}catch(e){say(i,'Copy didn\'t work here. Press and hold the text to copy it.')}}));
  panel.querySelectorAll('[data-dl]').forEach(b=>b.addEventListener('click',async()=>{const[i,j]=b.dataset.dl.split(':').map(Number);const f=ps[i].files[j];
   if(!dls){say(i,'Downloads aren\'t available in this view.');return}
