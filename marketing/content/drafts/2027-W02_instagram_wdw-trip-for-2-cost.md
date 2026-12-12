@@ -8,7 +8,7 @@ status: designed
 publish_on: [CONFIRM: suggest early Jan 2027]
 cta: DM dates or free-quote link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=wdw-cost-breakdown
-visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..6.jpg
+visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..7.jpg
 notes: >
   Numbers from Emilio's own sample quote in his agent portal (screenshot 12/12/2026):
   Disney's Lakeshore Lodge, Resort Studio - No Balcony, Sep 12-18 2027 (6 nights), 2 adults,
@@ -21,6 +21,9 @@ notes: >
   30 days before Sep 12 = Aug 13 (matches the portal's penalty-free date; Emilio said Aug 14,
   slides use Aug 13) [CONFIRM in portal].
   Lakeshore Lodge opens July 1, 2027 (Disney press release, disneyexperiences.com/dse-press/?p=4720).
+  Images: Disney-supplied agent renderings + Disney's Lakeshore Lodge logo, sent by Emilio 12/12
+  ("pictures Disney sent us that we can use"); ©Disney artist-rendering credit kept on every slide
+  that shows them; room rendering labeled "may differ from the room quoted".
   Re-price before posting if it goes up more than a few weeks after 12/12.
 ---
 
