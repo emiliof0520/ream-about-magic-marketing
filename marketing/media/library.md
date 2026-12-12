@@ -223,3 +223,13 @@ Seen so far:
 - Emilio selfies with Mickey ears D033; ride selfie with friends D034, Grizzly River Run lift hill D035 (confirmed).
 - Entrance plaza photos R039 (Mickey pumpkins, Halloween), R050/R069 (DCA entrance), Sailing Ship Columbia at night R080, R098 drink at a restaurant.
 - Batch 2 (12/11): Tiana's Bayou Adventure exterior + ride-through D037–D041; Haunted Mansion Holiday ride (Jack Skellington, Oogie Boogie, ballroom) D043–D055; Guardians tower lit purple at night D056; Pixar Pal-A-Round at night D057; selfie with friends D045.
+
+#### Batch 3 (12/12, retry; stopped again at Google's download limit from D078 on)
+Night shows, all vertical. Show names are my best guess from the footage — [CONFIRM with Emilio].
+- D059–D061 (7–10 s): Pixar Pier at night (Pal-A-Round lit up) → water show on Paradise Bay (likely World of Color).
+- D062, D064–D067 (7–23 s): fireworks over Disneyland park; D066 has the castle + Partners statue with fireworks (strong).
+- D069–D074 (2–36 s): water-screen show on the Rivers of America (likely Fantasmic!); D069 and D074 most colorful.
+- D075–D076 (8–33 s): lit-up sailing ship on the river at night (likely Sailing Ship Columbia in Fantasmic!).
+- D077 (106 s): show barge with characters on the river (likely Fantasmic!).
+- D082 (5 s): only metadata loaded, no frames.
+- Still missing: D078–D184 range not yet seen (~106 videos) and 87 of 92 photos.
