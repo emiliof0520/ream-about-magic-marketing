@@ -5,7 +5,7 @@ goal: lead
 persona: big families / multigenerational groups (see brand brief)
 offer: free quote
 status: designed
-publish_on: [CONFIRM with Emilio]
+publish_on: 2026-12-19
 cta: Send me your dates → free quote (link in bio / DM "QUOTE")
 utm: ?utm_source=tiktok&utm_medium=reel&utm_campaign=2026-W51_blt-villa-tour
 visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v1.mp4 (24.6 s, 1080x1920, silent; Emilio records VO (script below), soft background music only, no trending song under VO)
@@ -30,7 +30,7 @@ Prices are per person, subject to availability, and not final until your booking
 ## VO script (Emilio, 12/13). About 55 words, ~25 s; video will be re-timed to his recording
 | Shot | VO |
 |---|---|
-| 1 Balcony door | "Come with me to open the balcony door at Disney's Bay Lake Tower…" |
+| 1 Balcony door | "Come with me to stay at Disney's Bay Lake Tower!" |
 | 2 Bedroom → balcony | "This is a three-bedroom villa with a theme park view." |
 | 3 Living room | "Look at these two-story windows!" |
 | 4 Loft | "There's a loft upstairs…" |

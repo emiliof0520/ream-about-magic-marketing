@@ -12,7 +12,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Wed 12/16 | 🎅 "He sees you when…" Santa carousel (Disney planning carol), moved from 12/24 per Emilio 12/10 | engagement · trend | ✅ approved 12/10; Emilio posts |
 | Thu 12/17 7 PM | Sapphire Falls water-taxi reel | transport · Universal | to cut |
 | Fri 12/18 | 🐉 "Fun facts about Disneyland Paris you didn't know" carousel (cutting-mat background) — ties into the Paris reels | fun facts · Paris | to write + fact-check on disneylandparis.com |
-| Sat 12/19 | TBD: the deals post moved to 12/14 (no Universal promos in Emilio's portal 12/10); avoid 2 sales posts in one week | — | to decide |
+| Sat 12/19 (TikTok ~2 PM, IG Reel 7 PM) | 🏰 Bay Lake Tower 3-Bedroom Villa – Theme Park View room tour (Emilio VO: "Come with me to stay at Disney's Bay Lake Tower!"; soft music, no trending song) | room tour · Disney World | v1 cut ✅; waiting on Emilio's VO → re-time → approval |
 | Sun 12/20 | Kevin's review (swapped from 12/12) | client love · Disney | ✅ approved 12/10; Emilio posts (IG + FB) |
 | Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Mon 12/21 | 📝 BLOG (Magic Journal #2): packing list + gift ideas (moved from 12/14), website only; IG checklist carousel later | blog · Disney (+Universal) | needs Emilio's must-haves + Amazon product names |
