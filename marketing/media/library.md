@@ -250,3 +250,11 @@ Folder: marketing/media-inbox/bay-lake-tower/ (git-ignored). Duplicates (_2 copi
 | blt-06 | 47 s | upstairs bedroom, loft, luggage, mirror |
 | blt-07 | 24 s | loft view down + twin beds bedroom |
 Photos: marketing/photos/blt-balcony-view-mk-castle-*.jpg
+
+## Disneyland Paris clips (sent in chat 2026-12-13) — marketing/media-inbox/disneyland-paris/ (git-ignored)
+- IMG_4621.MOV 4.6s vertical HLG: walk up the path to Phantom Manor (a stranger's back in frame ~1s)
+- IMG_4622.MOV 2.4s vertical HLG: Phantom Manor exterior, slow pan
+- IMG_4623.MOV 4.4s vertical HLG: Phantom Manor exterior pan through trees
+- IMG_4624.MOV 1.4s: almost black, unusable
+- IMG_4625.MOV: Phantom Manor stretching room portrait (strangers' faces at the bottom, crop)
+- dragon-taniere-du-dragon.MP4 6.0s horizontal 4K: the dragon under the castle (dark, brighten with gamma 1.3). Still used on Paris carousel slide 3
