@@ -10,7 +10,7 @@ cta: Comment PARIS → Emilio DMs a free quote
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_paris-5-things
 visuals: marketing/content/carousels/2026-W51_paris-5-things/slide-1..8.jpg (source paris.html, render.js; preview.jpg)
 notes: |
-  Redesigned 12/13 in the new carousel style (brand/inspo/2026-12-13_thecreative-social-carousel-formula). Photos are Emilio's own (DP007, DP012, DP009, DP002, dragon still from his clip, Phantom Manor selfie).
+  Redesigned 12/13 in the new carousel style (brand/inspo/2026-12-13_thecreative-social-carousel-formula). Photos are Emilio's own (DP007, DP012, DP009, DP002, dragon still from his clip, Phantom Manor selfie; slide 7 Arendelle photo appears Disney-supplied, ©Disney credit on slide [CONFIRM source with Emilio]).
   Sources (checked 2026-12-13):
   - Dragon: disneylandparis.com/en-usd/attractions/disneyland-park/la-taniere-du-dragon
   - Gallery: disneylandparis.com/en-gb/attractions/disneyland-park/la-galerie-de-la-belle-au-bois-dormant
