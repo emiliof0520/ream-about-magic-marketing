@@ -46,3 +46,8 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - **Fix (same as Instagram):** people watch but don't visit the profile or follow (7 profile views). Add a spoken/on-screen ask in the video itself ("follow for Disney & Universal room tours") and a "comment QUOTE" call to action, and pin a "Meet Emilio / free quotes" video to the top of the profile.
 - **Fix:** "creators your viewers also watched" are generic (Taco Bell, TikTok Tips), so TikTok hasn't locked in a travel audience yet. Post more consistently in ONE lane (Disney/Universal rooms + POV rides) and use the same series names so TikTok learns who to show it to.
 - **Test:** post TikToks around midday–early afternoon (viewers most active ~10 AM–6 PM, peak Fri 2–3 PM) instead of 7 PM; compare first-24h views.
+
+## 2026-12-13 — Owner design preference (Paris carousel redesign)
+- Emilio loved the new carousel style: full-bleed real photos on every slide, dark moody gradients, big tight bold headline, handwritten body line, sparkle stars, polaroid + tape accents. "MUCH better! and i love the editing on these ones!!"
+- An emoji-only slide bothered him: every slide should have a real photo (his own first; Disney-supplied OK with ©Disney credit).
+- Use this as the default carousel style going forward (template: marketing/content/carousels/2026-W51_paris-5-things/paris.html).
