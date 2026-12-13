@@ -4,7 +4,7 @@ channel: instagram
 goal: lead
 persona: [CONFIRM persona name from brand brief — Universal first-timer family]
 offer: none
-status: designed
+status: approved
 publish_on: 2026-12-17
 cta: Send your dates for a free quote (link in bio)
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_sapphire-falls-water-taxi
