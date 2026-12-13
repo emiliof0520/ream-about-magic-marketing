@@ -237,3 +237,16 @@ Night shows, all vertical. Show names are my best guess from the footage — [CO
 ## Emilio uploads 12/12 (direct in chat)
 - Photos → marketing/photos/ (17 files, see library.csv rows added 12/12): Disney bus selfie, Art of Animation Little Mermaid room (6 + mirror selfie), MK castle w/ family (family, OK to post), Tangled wall, Tiana's Bayou PhotoPass (OK to post uncropped per Emilio 12/12), EPCOT Cosmic Rewind, Walt statue + Spaceship Earth (3), Spaceship Earth walkway (2).
 - Video: marketing/media/clips/mk-entrance-waving-emilio-IMG_3358.MOV — 4.5 s, 4K HEVC vertical (HDR likely → tone-map), 2024-07-22, Emilio waving & walking at Magic Kingdom entrance. Good reel opener / "Meet Emilio" / "come with me" hook. (Not in git: too big.)
+
+## Bay Lake Tower 3-bedroom villa (Emilio upload 12/13, filmed 2026-09-10)
+Folder: marketing/media-inbox/bay-lake-tower/ (git-ignored). Duplicates (_2 copies) skipped; 172301 original upload was corrupt, used the _2 copy.
+| Clip | Len | What |
+|---|---|---|
+| blt-01 | 12 s | living room w/ two-story window, loft railing, view down to parking/lake (family member at window) |
+| blt-02 | 10 s | bedroom → balcony → Space Mountain/Contemporary view |
+| blt-03 | 15 s | balcony door slide → big sky + Space Mountain view |
+| blt-04 | 34 s | living room, swivel chair, TV with WELCOME message showing a family name (don't show it / crop) |
+| blt-05 | 6 s | king bedroom w/ towel animals |
+| blt-06 | 47 s | upstairs bedroom, loft, luggage, mirror |
+| blt-07 | 24 s | loft view down + twin beds bedroom |
+Photos: marketing/photos/blt-balcony-view-mk-castle-*.jpg
