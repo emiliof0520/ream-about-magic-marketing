@@ -6,8 +6,8 @@
 | 3 | Wed 16 PM | ask me anything about 2027 trip | Questions |
 | 4 | Thu 17 AM | boat to Universal? | Poll yes / no way |
 | 5 | Thu 17 PM | yep! water taxi answer | — (share reel) |
-| 6 | Fri 18 AM | what's hiding under this castle? | Quiz: a dragon (correct) / a secret pool / a treasure chest |
-| 7 | Fri 18 PM | Paris castle or Disney World castle | Poll |
+| 6 | Fri 18 AM | what's hiding under this castle? | Quiz: a dragon (correct) / a secret pool / a treasure chest |  ✅ v2 (new style) approved 12/13
+| 7 | Fri 18 PM | Paris castle or Disney World castle | Poll |  ✅ v2 (new style) approved 12/13
 | 8 | Sat 19 | where are you going in 2027? | Poll Disney / Universal |
 | 9 | Sun 20 | throwback USH: where should I go next? | Questions |
 
