@@ -13,7 +13,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Thu 12/17 7 PM | 🛥️ Sapphire Falls water-taxi reel (hotel + free water taxi to CityWalk) | transport · Universal | ✅ approved 12/13; Emilio posts |
 | Fri 12/18 | 🇫🇷 "5 things Disney World doesn't have" Paris carousel (8 slides, new photo style) + quiz & this-or-that stories | engagement · Paris · CTA comment PARIS | ✅ approved 12/13 — post ~7 PM |
 | Sat 12/19 (TikTok ~2 PM, IG Reel 7 PM) | 🏰 Bay Lake Tower 3-Bedroom Villa – Theme Park View room tour (Emilio VO: "Come with me to stay at Disney's Bay Lake Tower!"; soft music, no trending song) | room tour · Disney World | v1 cut ✅; waiting on Emilio's VO → re-time → approval |
-| Sun 12/20 7 PM | 🎂 Disneyland Paris 35th anniversary news carousel (7 slides, official facts, Emilio's Paris photos) | news · Paris | designed 12/13; waiting on Emilio's OK |
+| Sun 12/20 7 PM | 🎂 Disneyland Paris 35th anniversary news carousel (7 slides, official facts, Emilio's Paris photos) | news · Paris | ✅ approved 12/13; Emilio posts |
 | Mon 12/21 7 PM | 🍪 Jack-Jack's Num Num Cookies recipe carousel (6 slides, Emilio's own bake + DCA photo; stencil step removed) | recipe · Disneyland · saves | ✅ approved 12/13 (moved to 12/21 so people can buy ingredients); Emilio posts |
 | Mon 12/21 | 📝 BLOG (Magic Journal #2): packing list + gift ideas (moved from 12/14), website only; IG checklist carousel later | blog · Disney (+Universal) | needs Emilio's must-haves + Amazon product names |
 | Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
