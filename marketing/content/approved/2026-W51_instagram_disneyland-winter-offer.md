@@ -8,7 +8,7 @@ status: approved
 publish_on: 2026-12-14 (Monday)
 cta: send your dates for a free quote (link in bio) / DM "DISNEYLAND"
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_disneyland-winter-offer
-visuals: content/carousels/2026-W51_disneyland-winter-offer/slide-1..4.jpg (1080x1350, pink checker tiles); source offer.html. Photos: dca-pixar-pier-selfie-emilio.jpg, mickey-sorcerer-meet-emilio.jpg
+visuals: content/carousels/2026-W51_disneyland-winter-offer/slide-1..4.jpg (1080x1350, new full-photo style v2, approved by Emilio 12/13; source offer-v2.html). Photos: dca-pixar-pier-selfie-emilio.jpg, pixarpier.jpg, Grand Californian Daisy dinner (daisy.jpg), mickey-sorcerer-meet-emilio.jpg
 notes: Offer verified 2026-12-10 on https://disneyland.disney.go.com/offers-discounts/winter-2027-room-offer/ ("Book now through February 17, 2027. Travel must be completed by February 26, 2027."; up to 20% off Standard, Premium and Concierge rooms at Grand Californian, Disneyland Hotel, Villas at Disneyland Hotel, Pixar Place Hotel; Sun–Thu nights Jan 4–Feb 25, 2027; excludes Signature/Premium suites and 2-/3-bedroom villas; not valid on previously booked rooms; limit 2 rooms; not combinable with other hotel discounts; separate park admission + park reservation required). Emilio chose this offer 12/10 (WDW package offer not visible in his portal; no Universal promos in his portal). [CONFIRM: planning fee for a room-only or room + ticket Disneyland booking. Caption only says "free quote".] [CONFIRM: the mickey-sorcerer photo's park; caption doesn't name it.] Approved by Emilio 12/10.
 ---
 
