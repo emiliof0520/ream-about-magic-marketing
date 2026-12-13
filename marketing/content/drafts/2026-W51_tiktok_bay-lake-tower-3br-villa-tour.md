@@ -8,7 +8,7 @@ status: designed
 publish_on: [CONFIRM with Emilio]
 cta: Send me your dates → free quote (link in bio / DM "QUOTE")
 utm: ?utm_source=tiktok&utm_medium=reel&utm_campaign=2026-W51_blt-villa-tour
-visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v1.mp4 (24.6 s, 1080x1920, silent — add a trending sound in-app; no VO)
+visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v1.mp4 (24.6 s, 1080x1920, silent; Emilio records VO (script below), soft background music only, no trending song under VO)
 notes: Emilio's own footage, 3-Bedroom Villa – Theme Park View (room type confirmed by Emilio 12/13) at Bay Lake Tower, 2026-09-10 fam trip. TV welcome screen (family name) and the clip with a person at the window were left out. No capacity/"sleeps X"/walking-time claims (couldn't verify on disneyworld.disney.go.com, page is JS-rendered). Emilio 12/13: villas are bookable but hard to get; e.g. for 9 adults Oct 3–9 only 2-bedroom villas were showing, so the copy says "hard to get, book early" and doesn't promise 3-bedroom availability.
 ---
 
@@ -26,3 +26,14 @@ A 3-Bedroom Villa – Theme Park View at Disney's Bay Lake Tower 🏰😮 This i
 💌 Send me your dates (link in bio, or DM me "QUOTE") and I'll check availability and send you a free quote.
 Prices are per person, subject to availability, and not final until your booking is confirmed.
 #baylaketower #disneyvillas #disneyworld #magickingdom #disneyroomtour #disneytravelagent
+
+## VO script (Emilio, 12/13). About 55 words, ~25 s; video will be re-timed to his recording
+| Shot | VO |
+|---|---|
+| 1 Balcony door | "Come with me to open the balcony door at Disney's Bay Lake Tower…" |
+| 2 Bedroom → balcony | "This is a three-bedroom villa with a theme park view." |
+| 3 Living room | "Look at these two-story windows!" |
+| 4 Loft | "There's a loft upstairs…" |
+| 5 King bedroom | "a king bedroom…" |
+| 6 Twin bedroom | "and more bedrooms for the whole crew." |
+| 7 Castle view + CTA | "And yes, that's Magic Kingdom right there. These villas are hard to get, so send me your dates and I'll check them for you. Free quote, link in bio!" |
