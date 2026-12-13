@@ -4,12 +4,13 @@ channel: instagram
 goal: engagement
 persona: see brand brief (Disney fans / first-time Paris)
 offer: none
-status: designed
+status: approved
 publish_on: 2026-12-18
 cta: Comment PARIS → Emilio DMs a free quote
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_paris-5-things
 visuals: marketing/content/carousels/2026-W51_paris-5-things/slide-1..8.jpg (source paris.html, render.js; preview.jpg)
 notes: |
+  Approved by Emilio in chat 2026-12-13 ("approved btw!"). Post Fri 12/18 ~7 PM.
   Redesigned 12/13 in the new carousel style (brand/inspo/2026-12-13_thecreative-social-carousel-formula). Photos are Emilio's own (DP007, DP012, DP009, DP002, dragon still from his clip, Phantom Manor selfie; slides 5 (Big Thunder) and 7 (Arendelle) photos appear Disney-supplied, ©Disney credit on slide [CONFIRM source with Emilio]).
   Sources (checked 2026-12-13):
   - Dragon: disneylandparis.com/en-usd/attractions/disneyland-park/la-taniere-du-dragon
