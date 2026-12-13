@@ -159,4 +159,4 @@ Editorial look, based on the BoardWalk Grand Villa reel (marketing/content/reels
 - Footage shot in Log (e.g. Apple Log) is flat/grey by design: convert to normal color (Rec.709) first, then grade bright.
 - No logo during the video; logo only on the deep-blue end card ("Want to stay here? *Let's plan it.*" + LINK IN BIO tag).
 - No music baked in: Emilio adds trending/soft audio in the app at ~10–15% volume.
-- Privacy: never show guest names on TVs, room numbers, key cards or close-up strangers.
+- Privacy: never show guest names on TVs, room numbers or key cards. People in the background of Emilio's photos and videos (strangers, friends, family) are OK to show as-is: no blurring (Emilio, 2026-12-13).
