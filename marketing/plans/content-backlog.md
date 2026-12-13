@@ -32,3 +32,7 @@ Build our own versions in our brand. Don't copy their designs, and don't use Gri
 - "Take home the tree" animated → a little plane ✈️ travels across a panoramic castle shot to "your next vacation" (seamless video carousel)
 - "Btw, it's not normal…" → "btw it's not normal to spend 40 hours planning a Disney trip. Let me do it."
 - Unwrap a surprise → gift a Disney trip for Christmas (needs the gift/deposit details confirmed)
+
+## Ideas Emilio liked that were never built (found 2026-12-13)
+- **Search-bar post (style #5):** "Things you're googling before your Disney trip (and the answers)", as a carousel + a short typing-animation video for TikTok. First one: "Disney or Universal first?". Check every changeable answer on official sites. Proposed 12/07.
+- **"BoardWalk vs. Bay Lake Tower: which Grand Villa would you pick?"** comparison post. Proposed 12/02; both room tours exist now (BLT posts 12/19), so it fits right after.
