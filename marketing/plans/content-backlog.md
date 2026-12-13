@@ -50,3 +50,22 @@ Ideas:
 - **Halloween only, save for Aug–Sep 2027:** Oogie Boogie Bash D157–D184 (Coco stage, villains parade), R106/R107 ticket, pumpkin Mickey R045/R046/R082/R083, Haul-O-Ween Cars Land photos.
 - **People:** Emilio + family/friends in many photos (R000–R035, R093–R113). Emilio confirmed 12/13: he's the one in the orange tie-dye Mickey tee + Mickey ears selfie (R109). Family/friends in his photos are OK to show (Emilio, 12/13).
 - **Strangers' faces:** D084, D094–D096, D102 (check before use).
+
+## Disneyland Paris 35th anniversary news post (Emilio asked 2026-12-13)
+Official sources:
+- https://news.disneylandparis.com/en/discover-what-awaits-guests-for-the-35th-anniversary-of-disneyland-paris/
+- https://news.disneylandparis.com/en/a-look-at-the-new-experiences-coming-later-this-year-and-in-2027/
+
+What the official site says (from search summary; re-read the pages before final copy):
+- The celebration starts April 12, 2027. The park opened April 12, 1992.
+- There will be a new castle pre-show before Disney Tales of Magic.
+- Mickey, Minnie and friends will appear.
+- Main Street gets anniversary decor, including 60 medallion banners.
+- Pass event "Back in Time Nights" on March 18–19, 2027.
+
+Fan sites (mickeyblog, disneytouristblog, chipandco) also report:
+- Moana canoe on Adventure Isle.
+- Up "Wilderness Explorers Sky Swings" at Disney Adventure World, spring 2027.
+- Railroad gets 7 new scenes, fall 2027.
+- Hyperspace Mountain closes at the end of 2027 to go back to the original Space Mountain.
+[CONFIRM each one on the official page before use.]
