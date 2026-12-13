@@ -24,7 +24,7 @@ Saving this for my holiday baking 🍪✨
 
 Jack-Jack's Num Num Cookies, the giant chocolate chip cookie I had at Pixar Pier in Disney California Adventure… and it turns out you can make them at home!
 
-I used the official Disney recipe and they came out SO good. Swipe for the ingredients + all 9 steps 👉
+I used the official Disney recipe and they came out SO good. Swipe for the ingredients + all the steps 👉
 
 📌 Save this for your next baking day
 🍪 Tag who you're making these with
