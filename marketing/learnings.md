@@ -51,3 +51,4 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - Emilio loved the new carousel style: full-bleed real photos on every slide, dark moody gradients, big tight bold headline, handwritten body line, sparkle stars, polaroid + tape accents. "MUCH better! and i love the editing on these ones!!"
 - An emoji-only slide bothered him: every slide should have a real photo (his own first; Disney-supplied OK with ©Disney credit).
 - Use this as the default carousel style going forward (template: marketing/content/carousels/2026-W51_paris-5-things/paris.html).
+- 2026-12-13 follow-up: "not everything has to have my face on it. I was just saying the style." → Apply the new STYLE (bold tight headline, handwritten accents, sparkles, paper/linen/deep-color textures, polaroids, cute stickers) — use photos where they fit the message, but don't force Emilio's face onto every slide. Text-led slides on textured backgrounds are fine.
