@@ -9,12 +9,12 @@ publish_on: [CONFIRM with Emilio]
 cta: Send me your dates → free quote (link in bio / DM "QUOTE")
 utm: ?utm_source=tiktok&utm_medium=reel&utm_campaign=2026-W51_blt-villa-tour
 visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v1.mp4 (24.6 s, 1080x1920, silent — add a trending sound in-app; no VO)
-notes: Emilio's own footage, 3-bedroom villa at Bay Lake Tower, 2026-09-10 fam trip. TV welcome screen (family name) and the clip with a person at the window were left out. No capacity/"sleeps X"/walking-time claims (couldn't verify on disneyworld.disney.go.com, page is JS-rendered). Emilio 12/13: villas are bookable but hard to get; e.g. for 9 adults Oct 3–9 only 2-bedroom villas were showing, so the copy says "hard to get, book early" and doesn't promise 3-bedroom availability.
+notes: Emilio's own footage, 3-Bedroom Villa – Theme Park View (room type confirmed by Emilio 12/13) at Bay Lake Tower, 2026-09-10 fam trip. TV welcome screen (family name) and the clip with a person at the window were left out. No capacity/"sleeps X"/walking-time claims (couldn't verify on disneyworld.disney.go.com, page is JS-rendered). Emilio 12/13: villas are bookable but hard to get; e.g. for 9 adults Oct 3–9 only 2-bedroom villas were showing, so the copy says "hard to get, book early" and doesn't promise 3-bedroom availability.
 ---
 
 ## Shots
 1. Balcony door slides open → sky + Space Mountain: "POV: you open the balcony door at Disney's Bay Lake Tower 🏰"
-2. Bedroom → balcony: "a 3-bedroom villa ✨"
+2. Bedroom → balcony: "a 3-bedroom villa with a theme park view ✨"
 3. Living room + two-story window: "two-story windows 😮"
 4. Loft overlooking the window: "a loft upstairs"
 5. King bedroom: "king bedroom 🛏️"
@@ -22,7 +22,7 @@ notes: Emilio's own footage, 3-bedroom villa at Bay Lake Tower, 2026-09-10 fam t
 7. Castle view photo (zoom out) → "and THIS view of Magic Kingdom 🏰" → CTA "want to stay here? send me your dates 💌 FREE QUOTE · LINK IN BIO"
 
 ## Caption (draft)
-A 3-bedroom villa at Disney's Bay Lake Tower with a view of Magic Kingdom 🏰😮 This is from my last trip, and these villas are hard to get, so if you want one for your family, the earlier we look, the better.
+A 3-Bedroom Villa – Theme Park View at Disney's Bay Lake Tower 🏰😮 This is from my last trip, and these villas are hard to get, so if you want one for your family, the earlier we look, the better.
 💌 Send me your dates (link in bio, or DM me "QUOTE") and I'll check availability and send you a free quote.
 Prices are per person, subject to availability, and not final until your booking is confirmed.
 #baylaketower #disneyvillas #disneyworld #magickingdom #disneyroomtour #disneytravelagent
