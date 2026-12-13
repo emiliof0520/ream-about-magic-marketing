@@ -258,3 +258,8 @@ Photos: marketing/photos/blt-balcony-view-mk-castle-*.jpg
 - IMG_4624.MOV 1.4s: almost black, unusable
 - IMG_4625.MOV: Phantom Manor stretching room portrait (strangers' faces at the bottom, crop)
 - dragon-taniere-du-dragon.MP4 6.0s horizontal 4K: the dragon under the castle (dark, brighten with gamma 1.3). Still used on Paris carousel slide 3
+
+## VIP Tour merch room (sent in chat 2026-12-13) — media-inbox/vip-tour/ (git-ignored)
+- vip-merch-room-1.mov: opening the "Disney VIP Tours" door → gold-framed shelves of VIP merch (720p vertical, Instagram story export)
+- vip-merch-room-2.mov: walking the VIP merch room (ears, backpacks, jackets, Emilio in mirror). Burned-in caption "Im banning myself from this store 😆" at the bottom (crop it out).
+- Emilio: the VIP merch room can only be accessed if you do a Disney VIP Tour. Future post idea: "the secret store only VIP Tour guests can shop" reel. [CONFIRM details on disneyworld.disney.go.com VIP Tours page before posting]
