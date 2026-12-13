@@ -17,6 +17,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Mon 12/21 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal | to write + fact-check on universalorlando.com |
 | Mon 12/21 | 📝 BLOG (Magic Journal #2): packing list + gift ideas (moved from 12/14), website only; IG checklist carousel later | blog · Disney (+Universal) | needs Emilio's must-haves + Amazon product names |
 | Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
+| Wed 12/23 7 PM | 🍪 Jack-Jack's Num Num Cookies recipe carousel (6 slides, Emilio's own bake + DCA photo; stencil step removed) | recipe · Disneyland · saves | designed 12/13; waiting on Emilio's OK |
 | Tue 12/29 7 PM | Newport Bay Club room tour (VO + Greetings cover), moved back: room tour got 0% in the 12/8 poll | room tour · Paris | waiting on VO |
 
 Thu 12/24: no feed post; a short "Merry Christmas" story only.

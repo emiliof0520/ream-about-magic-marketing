@@ -5,7 +5,7 @@ goal: awareness
 persona: [CONFIRM: Disney-loving family planner]
 offer: none
 status: designed
-publish_on: 2026-12-19
+publish_on: 2026-12-23
 cta: Save the recipe; send dates for a free quote (link in bio)
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_num-num-cookies
 visuals: marketing/content/carousels/2026-W51_num-num-cookies/slide-1..6.jpg (6-slide carousel, 1080x1350)
