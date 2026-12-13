@@ -42,11 +42,11 @@ All 124 videos are 1080p proxies in media-inbox/disneyland-resort/Dxxx.mp4 (giti
 
 Ideas:
 - **Nighttime spectaculars:** World of Color D069–D081, R076–R079; Fantasmic with Columbia/Mark Twain D075/D076/D080, R080/R081; fireworks D062–D067; Paint the Night D112–D154 (Mack, Slinky, Frozen).
-- **Character dining:** Donald/Daisy/Goofy D100–D106; Goofy/Pluto/Clarabelle R092–R105. [CONFIRM restaurant name with Emilio]
+- **Character dining:** Donald/Daisy/Goofy D100–D106; Goofy/Pluto/Clarabelle R092–R105. Confirmed by Emilio 12/13: Storytellers Café (Grand Californian). Use with the Jan 5 "Dinner inside the Grand Californian" reel.
 - **Disneyland Hotel:** monorail/sorcerer-hat sculpture R031–R033.
 - **Food:** Mickey beignet R047, R048; dinner plate R091; Beignets Expressed R036.
 - **Cars Land:** D107–D111, R012 (Cozy Cone). Many Cars Land photos have the Halloween "Haul-O-Ween" sign.
 - **Pixar Pier / Monsters Inc:** R056–R060, R084–R090, D088–D093 (Roz).
 - **Halloween only, save for Aug–Sep 2027:** Oogie Boogie Bash D157–D184 (Coco stage, villains parade), R106/R107 ticket, pumpkin Mickey R045/R046/R082/R083, Haul-O-Ween Cars Land photos.
-- **People:** Emilio + family/friends in many photos (R000–R035, R093–R113). Need to know which person is Emilio and who is OK to show.
+- **People:** Emilio + family/friends in many photos (R000–R035, R093–R113). Emilio confirmed 12/13: he's the one in the orange tie-dye Mickey tee + Mickey ears selfie (R109). Family/friends in his photos are OK to show (Emilio, 12/13).
 - **Strangers' faces:** D084, D094–D096, D102 (check before use).
