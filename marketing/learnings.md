@@ -60,3 +60,7 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
   - "Save this for your trip 📌" on the cover and in the caption for itinerary or tip posts. This one got 0 saves.
 - **Note:** nearly all views came from followers (feed 85%). Non-follower reach should come from reels, so check the 12/15, 12/17 and 12/19 reels for non-follower %.
 - Judge formats over 3–4 weeks, not one post.
+
+## 2026-12-14 — Voiceover reels (Emilio's feedback on water taxi v2)
+- Keep: Emilio's own voice on reels (new mic, clean audio).
+- Fix (now a rule in brand brief §12): cut takes tight with no lead-in silence/breaths, no clipped word ends; add simple sans-serif captions on every video. Water taxi went from 27s to 22s just from tightening.
