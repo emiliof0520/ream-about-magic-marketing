@@ -1,0 +1,9 @@
+# Water taxi reel: voiceover script (about 20s, relaxed pace)
+1. (boat pulling up) Did you know your ride to Universal can be a boat?
+2. (hotel and waterfall) This is Loews Sapphire Falls…
+3. (pool and beach) …gorgeous pool, and even a little sand beach.
+4. (the sign) When it's park time, just follow the water taxi signs…
+5. (boarding) …hop on at the dock, and it's free for hotel guests…
+6. (the ride) …and you cruise right over to CityWalk.
+7. (CityWalk) From there, you walk into both parks!
+8. (end card) Want to stay here? Send me your dates for a free quote!
