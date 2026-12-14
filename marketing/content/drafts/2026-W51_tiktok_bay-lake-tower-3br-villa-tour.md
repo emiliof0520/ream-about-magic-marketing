@@ -35,5 +35,5 @@ Prices are per person, subject to availability, and not final until your booking
 | 3 Living room | "Look at these two-story windows!" |
 | 4 Loft | "There's a loft upstairs…" |
 | 5 King bedroom | "a king bedroom…" |
-| 6 Twin bedroom | "and more bedrooms for the whole crew." |
-| 7 Castle view + CTA | "And yes, that's Magic Kingdom right there. These villas are hard to get, so send me your dates and I'll check them for you. Free quote, link in bio!" |
+| 6 Twin bedroom | "plus more bedrooms for the whole crew." |
+| 7 Castle view + CTA | "Yes, that's Magic Kingdom right there! These villas are hard to get, so send me your dates and I'll check them for you. Free quote, link in bio!" |

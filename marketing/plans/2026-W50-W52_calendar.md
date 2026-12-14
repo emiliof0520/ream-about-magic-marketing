@@ -10,7 +10,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Mon 12/14 | 💰 Disneyland winter offer carousel ("Disneyland hotels up to 20% off this winter", book by Feb 17) + stories with poll and link sticker | sell · Disneyland | ✅ approved 12/10; Emilio posts |
 | Tue 12/15 7 PM | 🎆 Disneyland Paris NIGHTTIME SHOW reel (poll winner, 75%) | show · Paris | ✅ approved 12/9 (v2 horizontal 4K, Tales of Magic music); Emilio posts + story "PS: Tales of Magic gets a new 35th pre-show" (story-tue.jpg) |
 | Wed 12/16 | 🎅 "He sees you when…" Santa carousel (Disney planning carol), moved from 12/24 per Emilio 12/10 | engagement · trend | ✅ approved 12/10; Emilio posts |
-| Thu 12/17 7 PM | 🛥️ Sapphire Falls water-taxi reel (hotel + free water taxi to CityWalk) | transport · Universal | ✅ approved 12/13; Emilio posts |
+| Thu 12/17 7 PM | 🛥️ Sapphire Falls water-taxi reel (hotel + free water taxi to CityWalk) | transport · Universal | ✅ final v3.2 approved 12/14 (his VO + captions); Emilio posts |
 | Fri 12/18 | 🇫🇷 "5 things Disney World doesn't have" Paris carousel (8 slides, new photo style) + quiz & this-or-that stories | engagement · Paris · CTA comment PARIS | ✅ approved 12/13 — post ~7 PM |
 | Sat 12/19 (TikTok ~2 PM, IG Reel 7 PM) | 🏰 Bay Lake Tower 3-Bedroom Villa – Theme Park View room tour (Emilio VO: "Come with me to stay at Disney's Bay Lake Tower!"; soft music, no trending song) | room tour · Disney World | v1 cut ✅; waiting on Emilio's VO → re-time → approval |
 | Sun 12/20 7 PM | 🎂 Disneyland Paris 35th anniversary news carousel (7 slides, official facts, Emilio's Paris photos) | news · Paris | ✅ approved 12/13; Emilio posts |

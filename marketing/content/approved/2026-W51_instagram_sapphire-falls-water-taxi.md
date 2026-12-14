@@ -8,7 +8,7 @@ status: approved
 publish_on: 2026-12-17
 cta: Send your dates for a free quote (link in bio)
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_sapphire-falls-water-taxi
-visuals: content/reels/2026-W51_sapphire-falls-water-taxi/sapphire-falls-water-taxi-v1.mp4 (22s, 9:16, silent track — add soft music in IG, no trending song) · cover.jpg
+visuals: content/reels/2026-W51_sapphire-falls-water-taxi/water-taxi-reel.mp4 (v3.2 FINAL, approved by Emilio 2026-12-14: 22s, 9:16, his voiceover cut tight + burned-in captions; add soft music in IG at ~10–15%, no trending song) · cover.jpg
 notes: >
   Facts checked 2026-12-13 on the official page
   https://www.universalorlando.com/web/en/us/places-to-stay/loews-sapphire-falls-resort —
