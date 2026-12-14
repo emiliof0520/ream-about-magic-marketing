@@ -24,13 +24,13 @@ open('seg3/list.txt','w').write(''.join(f"file '{os.path.basename(s)}'\n" for s 
 subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','seg3/list.txt','-c','copy','seg3/joined.mp4'],check=True)
 # captions: on screen from first word until the next chunk starts; placed clear of each shot's title
 def ypos(t):
-    if cuts[4]<=t<cuts[5]: return 960   # "follow the water taxi signs" title sits low on this shot
+    if cuts[4]<=t<cuts[5]: return 1010   # "follow the water taxi signs" title sits low on this shot
     if t>=cuts[8]: return 640           # end card: above the "want to stay here?" block
     return 1330
 caps=[]
 for k,(text,a,b) in enumerate(C):
     t0=max(W[a][1]-0.04,0); t1=(W[C[k+1][1]][1]-0.04) if k+1<len(C) else vo_end+0.25
-    caps.append({'text':text,'t0':round(t0,3),'t1':round(t1,3),'y':ypos(t0+0.01)})
+    caps.append({'text':text,'t0':round(t0,3),'t1':round(t1,3),'y':ypos((t0+t1)/2)})
 json.dump(caps,open('seg3/caps.json','w'),indent=0)
 subprocess.run(['node','render-captions.js','seg3/caps.json','seg3/caps'],check=True)
 inp=['-i','seg3/joined.mp4','-i','vo_tight.wav']; fc=[]; last='[0:v]'

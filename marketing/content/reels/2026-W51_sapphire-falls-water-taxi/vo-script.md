@@ -4,7 +4,7 @@
 3. (pool and beach) …gorgeous pool, and even a little sand beach.
 4. (the sign) When it's park time, just follow the water taxi signs…
 5. (boarding) …hop on at the dock, and it's free for hotel guests…
-6. (the ride) …and you cruise right over to CityWalk.
+6. (the ride) You get to cruise right over to CityWalk.
 7. (CityWalk) From there, you walk into both parks!
 8. (end card) Want to stay here? Send me your dates for a free quote!
 

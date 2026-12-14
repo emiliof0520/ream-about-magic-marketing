@@ -13,7 +13,7 @@ hf=20*np.log10(np.sqrt(np.convolve(hp**2,np.ones(H)/H,'same')[::H])+1e-9)
 GAP=0.05; ON=25; OFF=32; TOL=15; SQUEEZE=25; KEEP=12  # dB below peak / frames
 pieces=[]; report=[]
 for tk in takes:
-    s,e=tk[0],tk[1]; hard=tk[2] if len(tk)>2 else None  # optional hard end (stop before the next word in a run-on take)
+    s,e=tk[0],tk[1]; hard=tk[2] if len(tk)>2 else None; hstart=tk[3] if len(tk)>3 else None  # hard start: drop a leading filler word ("And...")  # optional hard end (stop before the next word in a run-on take)
     w0,w1=int((s-0.5)*100),int((e+0.5)*100); pk=db[w0:w1].max()
     # onset: first frame loud enough and sustained (3 of next 5) -> skips breaths/clicks
     i=w0
@@ -23,6 +23,7 @@ for tk in takes:
     for b in range(i-15,i):  # consonant burst up to 150 ms before the voiced onset ("J"ust, "T"his)
         if hf[b]>hfl+20: on=b; break
     on=max(on-2,0)
+    if hstart: on=int(round(hstart*100))
     # offset: from last loud frame near the end, walk forward allowing short closures (plosive t/k)
     j=int((e-0.3)*100)
     while j<w1 and db[j]>pk-OFF*1.5: j+=1  # make sure we start inside speech region
