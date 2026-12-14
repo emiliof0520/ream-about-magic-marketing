@@ -18,12 +18,12 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Mon 12/21 | 📝 BLOG (Magic Journal #2): packing list + gift ideas (moved from 12/14), website only; IG checklist carousel later | blog · Disney (+Universal) | needs Emilio's must-haves + Amazon product names |
 | Tue 12/22 7 PM | Bistrot Chez Rémy reel ("dinner inside Ratatouille") (poll #2, 25%) | food · Paris | to cut (DJI DV113–DV127 + PV077–PV089) |
 | Wed 12/23 | 💡 "5 Universal Orlando tips first-timers miss" carousel (fun background: pool mosaic tiles) | tips · Universal (moved from 12/21 per Emilio) | to write + fact-check on universalorlando.com |
-| Fri 12/25 | 🎄 Merry Christmas post (blue castle night photo + thank-you caption, no sales) | engagement · brand | designed 12/14; waiting on Emilio's OK |
+| Fri 12/25 | 🎄 Merry Christmas post (blue castle night photo + thank-you caption, no sales) | engagement · brand | ✅ approved 12/14; Emilio posts |
 | Sat 12/26 7 PM | ✨ "My 2026 in trips" photo dump → "where should I take you in 2027? 👇" | engagement · recap | Emilio liked it 12/14; needs his list of 2026 trips (Paris was March 2025, so not included) |
 | Sun 12/27 | Kevin's review (moved from 12/20 for the DLP 35th news post) | client love · Disney | ✅ approved 12/10; Emilio posts (IG + FB) |
 | Tue 12/29 7 PM | Newport Bay Club room tour (VO + Greetings cover), moved back: room tour got 0% in the 12/8 poll | room tour · Paris | waiting on VO |
 
-Thu 12/24: no feed post; Christmas Eve story only (content/posts/2026-W52_christmas/christmas-eve-story.jpg + Questions sticker "my 2027 wish list is…"), designed 12/14, waiting on OK.
+Thu 12/24: no feed post; Christmas Eve story only (content/posts/2026-W52_christmas/christmas-eve-story.jpg + Questions sticker "my 2027 wish list is…"), ✅ approved 12/14.
 
 ## Blog (Magic Journal): every 2 weeks, Mondays, alternating Disney / Universal
 - 11/30 ✅ "Are Disney travel agents free?" (Disney)

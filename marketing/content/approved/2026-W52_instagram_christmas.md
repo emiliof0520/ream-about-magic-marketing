@@ -4,12 +4,12 @@ channel: instagram (+ facebook)
 goal: engagement
 persona: all
 offer: none
-status: draft
+status: approved
 publish_on: 2026-12-25 (story 2026-12-24)
 cta: none (warm thank-you); story asks "what's on your 2027 travel wish list?"
 utm: none
 visuals: content/posts/2026-W52_christmas/christmas-post.jpg (1080x1350, photo mk-main-street-castle-night-emilio.jpg) · christmas-eve-story.jpg (1080x1920, boardwalk-sunset-view.jpg)
-notes: Emilio has no holiday photos (12/14), so the post uses his blue-castle night photo. That photo is from Mickey's Not-So-Scary Halloween Party: small orange lantern lights are visible on Main Street at the edges. Told Emilio; swap to another photo if he prefers. No prices, no offers.
+notes: Approved by Emilio 2026-12-14 (design + caption, lantern note accepted). Emilio has no holiday photos (12/14), so the post uses his blue-castle night photo. That photo is from Mickey's Not-So-Scary Halloween Party: small orange lantern lights are visible on Main Street at the edges. Told Emilio; swap to another photo if he prefers. No prices, no offers.
 ---
 
 ## Christmas Day post caption
