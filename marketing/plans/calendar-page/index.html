@@ -61,6 +61,7 @@ details.cap summary{cursor:pointer;font-weight:600}
 .btn.alt{background:var(--bluebg);color:var(--blue)}
 .btn:hover{filter:brightness(1.06)}.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}.btn[disabled]{opacity:.5;cursor:default}
 .dl{display:grid;gap:6px;margin-top:8px}
+.allbox{margin:4px 0 14px}.allbox .btn{width:100%;justify-content:center;flex-wrap:wrap;font-size:15px}.allbox .btn small{font-weight:500;opacity:.9}.allbox .btn[disabled]{opacity:.6;cursor:progress}
 .dl .btn{justify-content:space-between;background:var(--bg);color:var(--ink);border:1.5px solid var(--line)}
 .dl .btn small{color:var(--soft);font-weight:500}
 .note{font-size:13px;color:var(--soft);margin-top:8px}
@@ -361,6 +362,8 @@ function renderPanel(){
  const ps=byDay[sel]||[];const dt=new Date(M().y,M().m,sel);
  let h=`<h2>${dt.toLocaleDateString('en-US',{weekday:'long'})}, ${M().sh} ${sel}</h2>`;
  if(!ps.length)h+='<p class="empty">Nothing planned this day.</p>';
+ const nf=ps.reduce((a,p)=>a+(p.files?p.files.length:0),0);
+ if(nf>1)h+=`<div class="allbox"><button class="btn" id="dlall">⬇ Download everything for this day <small>(${nf} files${ps.some(p=>p.cap||p.vo)?' + caption':''})</small></button><div class="toast" id="dlallmsg"></div></div>`;
  ps.forEach((p,i)=>{
   h+=`<div class="post"><span class="chip c-${p.s}">${ST[p.s]}</span><h3>${esc(p.t)}</h3><p class="meta">${esc(p.p)}</p>`;
   if(p.files)h+=`<div class="strip">${p.files.map(f=>`<figure class="${f.kind==='wide'?'wide':''}"><div class="${/\.mp4$/.test(f.file)?'vid':''}"><img src="${th(f)}" alt="${esc(f.label)}" loading="lazy"></div><figcaption>${esc(f.label)}</figcaption></figure>`).join('')}</div>`;
@@ -381,8 +384,25 @@ function renderPanel(){
   try{const r=await fetch('f/'+f.file);if(!r.ok)throw{code:'fetch'};const blob=await r.blob();await dls.save({filename:f.file,data:blob});say(i,'Saved ✓')}
   catch(e){const c=e&&e.code;say(i,c==='declined'?'Download cancelled.':c==='rate_limited'?'One download at a time. Try again in a moment.':c==='host_unavailable'?'This app can\'t save files. Open the calendar in a browser.':'That download didn\'t work. Try again.')}
   b.disabled=false}));
+ const ab=panel.querySelector('#dlall');
+ if(ab)ab.addEventListener('click',async()=>{const m=panel.querySelector('#dlallmsg');const tell=t=>{m.textContent=t};
+  if(!dls){tell('Downloads aren\'t available in this view. Open the calendar in a browser on claude.ai.');return}
+  ab.disabled=true;
+  try{
+   tell('Getting the zip tool ready…');const JSZip=await loadZip();const zip=new JSZip();
+   const all=[];ps.forEach(p=>(p.files||[]).forEach(f=>all.push(f)));
+   let n=0;for(const f of all){n++;tell(`Packing ${n} of ${all.length}: ${f.label}…`);const r=await fetch('f/'+f.file);if(!r.ok)throw{code:'fetch'};zip.file(f.file,await r.blob())}
+   ps.forEach((p,i)=>{const pre=ps.length>1?(i+1)+'-':'';if(p.cap)zip.file(pre+'caption.txt',p.cap+(p.fb?'\n\nFacebook link: '+p.fb:''));if(p.vo)zip.file(pre+'voiceover-script.txt',p.vo);if(p.steps)zip.file(pre+'steps.txt',p.t+'\n\n'+p.steps.map((x,k)=>(k+1)+'. '+x).join('\n'))});
+   tell('Making the zip…');const blob=await zip.generateAsync({type:'blob',compression:'STORE'});
+   const d=new Date(M().y,M().m,sel);const name=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(sel).padStart(2,'0')}_${slug(ps[0].t)}.zip`;
+   tell('Saving…');await dls.save({filename:name,data:blob});tell('Saved ✓ Open the zip to get all the files.')
+  }catch(e){const c=e&&e.code;tell(c==='declined'?'Download cancelled.':c==='rate_limited'?'Another download is open. Try again in a moment.':c==='host_unavailable'?'This app can\'t save files. Open the calendar in a browser.':c==='zip'?'Couldn\'t load the zip tool. Check your connection and try again.':'That didn\'t work. Try again, or use the single-file buttons below.')}
+  ab.disabled=false});
  if(dlsChecked&&!dls)panel.querySelectorAll('[data-dlnote]').forEach(n=>n.hidden=false);
 }
+function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'posts'}
+let zipP=null;
+function loadZip(){if(window.JSZip)return Promise.resolve(window.JSZip);if(!zipP)zipP=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';sc.onload=()=>window.JSZip?res(window.JSZip):rej({code:'zip'});sc.onerror=()=>{zipP=null;rej({code:'zip'})};document.head.appendChild(sc)});return zipP}
 let dls=null,dlsChecked=false;
 function setMode(m){mode=m;try{localStorage.setItem('calview',m)}catch(e){}document.body.classList.toggle('list',m==='list');document.querySelectorAll('#vt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===m));renderGrid();renderPanel()}
 document.querySelectorAll('#vt button').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.v)));
