@@ -33,5 +33,5 @@ Same caption, plus the quote link: https://www.dreamaboutmagicvacations.com/?utm
 
 ## Stories (same day)
 1. Share the post + poll "Would you go to Disneyland in winter? ❄️ / yes! 🙋 / maybe 👀"
-2. Link sticker to the quote form: "Check if your dates qualify"
+2. Link story frame (content/stories/2026-W51_disneyland-link/disneyland-link-story.jpg, made 12/14 at Emilio's request) + Link sticker to the quote form in the space under "tap the link"
 3. Anyone who answers "yes" or "maybe": reply with a DM (not a sales pitch, just "want me to check some dates for you?"). Log every reply in sales/pipeline.csv.
