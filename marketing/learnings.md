@@ -52,3 +52,11 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - An emoji-only slide bothered him: every slide should have a real photo (his own first; Disney-supplied OK with ©Disney credit).
 - Use this as the default carousel style going forward (template: marketing/content/carousels/2026-W51_paris-5-things/paris.html).
 - 2026-12-13 follow-up: "not everything has to have my face on it. I was just saying the style." → Apply the new STYLE (bold tight headline, handwritten accents, sparkles, paper/linen/deep-color textures, polaroids, cute stickers) — use photos where they fit the message, but don't force Emilio's face onto every slide. Text-led slides on textured backgrounds are fine.
+
+### 2026-12-14 · Universal timestamps carousel (first data point, n=1)
+- **Keep:** the collage cover style. It got likes and 2 reposts.
+- **Test:**
+  - One slide per moment (5–7 slides) instead of all four packed onto slide 1. That gives people a reason to swipe, and Instagram re-shows carousels with unseen slides.
+  - "Save this for your trip 📌" on the cover and in the caption for itinerary or tip posts. This one got 0 saves.
+- **Note:** nearly all views came from followers (feed 85%). Non-follower reach should come from reels, so check the 12/15, 12/17 and 12/19 reels for non-follower %.
+- Judge formats over 3–4 weeks, not one post.
