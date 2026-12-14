@@ -12,7 +12,8 @@ hp=np.frombuffer(_b,dtype=np.float32)
 hf=20*np.log10(np.sqrt(np.convolve(hp**2,np.ones(H)/H,'same')[::H])+1e-9)
 GAP=0.05; ON=25; OFF=32; TOL=15; SQUEEZE=25; KEEP=12  # dB below peak / frames
 pieces=[]; report=[]
-for s,e in takes:
+for tk in takes:
+    s,e=tk[0],tk[1]; hard=tk[2] if len(tk)>2 else None  # optional hard end (stop before the next word in a run-on take)
     w0,w1=int((s-0.5)*100),int((e+0.5)*100); pk=db[w0:w1].max()
     # onset: first frame loud enough and sustained (3 of next 5) -> skips breaths/clicks
     i=w0
@@ -35,6 +36,7 @@ for s,e in takes:
         if hf[k]>hfl+13: m=k
         k+=1
     off=max(last,m)+4  # +40 ms tail
+    if hard: off=min(off,int(hard*100))
     # squeeze internal silences longer than SQUEEZE frames down to KEEP frames
     keep=[]; run=0; start=on
     quiet=db[on:off]<pk-30

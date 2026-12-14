@@ -5,7 +5,7 @@ os.chdir(D); os.makedirs('seg3',exist_ok=True)
 G="eq=brightness=0.02:saturation=1.25:gamma=1.04,unsharp=5:5:0.4"
 info=json.load(open('vo_tight.wav.json')); W=json.load(open('vo_tight_words.json')); C=json.load(open('captions.json'))
 st=info['starts']; vo_end=st[-1]+info['durs'][-1]; HOLD=0.8; total=round(vo_end+HOLD,3)
-split3=W[22][1]-0.03  # pool shot -> beach shot on "and even a little sand beach"
+split3=next(w for i,w in enumerate(W) if w[0].lower()=='and' and W[i-1][0].lower().startswith('pool'))[1]-0.03  # pool shot -> beach shot on "and even a little sand beach"
 cuts=[0,st[1]-0.025,st[2]-0.025,split3,st[3]-0.025,st[4]-0.025,st[5]-0.025,st[6]-0.025,st[7]-0.025,total]
 dur=[round(cuts[i+1]-cuts[i],3) for i in range(9)]
 S=[('M042_IMG_0603.MOV',0.5),('M044_IMG_0605.MOV',0.4),('SF0409_DJI_20260909141355_0409_D.MP4',0.3),('SF0421_DJI_20260909142159_0421_D.MP4',0.5),
