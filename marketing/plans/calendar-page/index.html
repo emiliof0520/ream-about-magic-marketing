@@ -247,7 +247,23 @@ Craving the real thing at the park? Send me your dates for a free quote, link in
 {d:21,s:'you',t:'Blog: packing list + gift ideas',p:'Website (Magic Journal)',steps:['Send Claude your packing must-haves and the names of the 7 Amazon products.']},
 {d:23,s:'making',t:'"5 Universal tips first-timers miss" carousel',p:'Instagram carousel'},
 {d:22,s:'making',t:'Bistrot Chez Rémy reel',p:'Instagram Reel + TikTok · 7 PM'},
-{d:24,s:'open',t:'Christmas Eve: "Merry Christmas" story only',p:'Instagram story'},
+{d:24,s:'you',t:'Christmas Eve: "Merry Christmas" story only',p:'Instagram story',
+ steps:['Post the Christmas Eve story below.','Add a Questions sticker on the card: "my 2027 wish list is…". Save the answers: they are trip ideas and warm leads for January.','Tell Claude if you like it (waiting on your OK).'],
+ files:[F('christmas-eve-story.jpg','Story: Christmas Eve')]},
+{d:25,s:'you',t:'Merry Christmas post',p:'Instagram + Facebook',
+ steps:['Waiting on your OK for the design + caption.','Post the image with the caption below (no sales today).','Story: share the post to your story.'],
+ files:[F('christmas-post.jpg','Post')],
+ cap:`Merry Christmas from me to you 🎄✨
+
+Thank you for being here this year, for every like, comment, share and DM, and for every family that trusted me with their trip. It means the world 💛
+
+I hope today is full of magic, wherever you are 🏰
+
+— Emilio
+
+#merrychristmas #disneyworld #magickingdom #disneytravelagent #dreamaboutmagic`},
+{d:26,s:'you',t:'"My 2026 in trips" photo dump',p:'Instagram carousel · 7 PM',
+ steps:['Send Claude your list of 2026 trips (which parks/hotels, which month). Only 2026 trips go in: the Paris footage is from March 2025.','Claude builds the carousel in the new style; it ends with "where should I take you in 2027? 👇".']},
 {d:28,s:'making',t:'Blog: Epic Universe first-timer guide',p:'Website (Magic Journal)'},
 {d:29,s:'you',t:'Newport Bay Club room tour',p:'Instagram Reel + TikTok · 7 PM',steps:['Record the voiceover and send it to Claude.']},
 {mo:1,d:5,s:'you',t:'"Dinner inside the Grand Californian" reel',p:'Instagram Reel + TikTok · 7 PM · suggested date',
@@ -300,7 +316,7 @@ Want me to price YOUR dates? Send me a DM or grab a free quote at the link in bi
 
 #DisneyWorld #LakeshoreLodge #DisneyTravelAgent #DisneyOnABudget #HoustonTravelAgent #DisneyPlanning #DreamAboutMagic`}
 ];
-const SH={'BoardWalk Grand Villa reel':'BoardWalk reel','Blog share: "Are Disney travel agents free?"':'Blog share','JonasCon at Sea carousel':'JonasCon','Chris P. review + 30-day transfer':'Chris review','Universal photo dump + Flight of Passage POV':'Photo dump','Pinned "Meet Emilio" + Flight of Passage reel':'Meet Emilio','Cabana Bay Family Suite room tour':'Cabana Bay','"All I want for Christmas" plane carousel':'Plane ✈️','Universal timestamps carousel':'Timestamps','Disneyland winter offer: up to 20% off hotels':'Disneyland offer','Disneyland Paris night show reel':'Night show 🎆','Santa "planning carol" carousel':'Santa 🎅','Sapphire Falls water taxi reel':'Water taxi','"5 things Disney World doesn\'t have" Paris carousel':'Paris 5 things 🇫🇷','Open: a fun or tips post (not another sale)':'Open','Bay Lake Tower 3-bedroom villa room tour':'Bay Lake Tower 🏰','Open (plane carousel moved to tonight, 12/10)':'Open','"5 Universal tips first-timers miss" carousel':'Universal tips','Blog: packing list + gift ideas':'Packing blog','Bistrot Chez Rémy reel':'Chez Rémy','Christmas Eve: "Merry Christmas" story only':'Story only','Blog: Epic Universe first-timer guide':'Epic blog','Newport Bay Club room tour':'Newport Bay'};
+const SH={'Merry Christmas post':'Christmas 🎄','"My 2026 in trips" photo dump':'2026 dump ✨','BoardWalk Grand Villa reel':'BoardWalk reel','Blog share: "Are Disney travel agents free?"':'Blog share','JonasCon at Sea carousel':'JonasCon','Chris P. review + 30-day transfer':'Chris review','Universal photo dump + Flight of Passage POV':'Photo dump','Pinned "Meet Emilio" + Flight of Passage reel':'Meet Emilio','Cabana Bay Family Suite room tour':'Cabana Bay','"All I want for Christmas" plane carousel':'Plane ✈️','Universal timestamps carousel':'Timestamps','Disneyland winter offer: up to 20% off hotels':'Disneyland offer','Disneyland Paris night show reel':'Night show 🎆','Santa "planning carol" carousel':'Santa 🎅','Sapphire Falls water taxi reel':'Water taxi','"5 things Disney World doesn\'t have" Paris carousel':'Paris 5 things 🇫🇷','Open: a fun or tips post (not another sale)':'Open','Bay Lake Tower 3-bedroom villa room tour':'Bay Lake Tower 🏰','Open (plane carousel moved to tonight, 12/10)':'Open','"5 Universal tips first-timers miss" carousel':'Universal tips','Blog: packing list + gift ideas':'Packing blog','Bistrot Chez Rémy reel':'Chez Rémy','Christmas Eve: "Merry Christmas" story only':'Story only','Blog: Epic Universe first-timer guide':'Epic blog','Newport Bay Club room tour':'Newport Bay'};
 Object.assign(SH,{'"Dinner inside the Grand Californian" reel':'GC dinner','"What a Disney World trip for 2 actually costs" carousel':'Trip cost'});
 const sh=p=>SH[p.t]||p.t;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
