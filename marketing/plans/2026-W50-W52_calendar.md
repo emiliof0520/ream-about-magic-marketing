@@ -7,7 +7,7 @@ Rules (Emilio 12/9): **mix in tips / fun facts between my own trip content** so 
 | Wed 12/9 7 PM | Cabana Bay Family Suite (VO, tight cut, Greetings cover) | room tour · Universal | ✅ posted by Emilio (+ story) |
 | Sat 12/12 7 PM | ✈️ "All I want for Christmas issss…" animated plane carousel (pink cutting mat, polaroids at the end) — moved up 12/10 so it isn't right on Christmas | engagement · trend | ✅ scheduled by Emilio (Sat 7 PM) |
 | Sun 12/13 | Universal timestamps carousel | itinerary · Universal | ✅ posted by Emilio 12/13 (+ story) |
-| Mon 12/14 | 💰 Disneyland winter offer carousel ("Disneyland hotels up to 20% off this winter", book by Feb 17) + stories with poll and link sticker | sell · Disneyland | ✅ approved 12/10; Emilio posts |
+| Mon 12/14 | 💰 Disneyland winter offer carousel ("Disneyland hotels up to 20% off this winter", book by Feb 17) + stories with poll and link sticker | sell · Disneyland | ✅ posted 12/14 + stories (poll, link frame with UTM utm_source=instagram&utm_medium=story) |
 | Tue 12/15 7 PM | 🎆 Disneyland Paris NIGHTTIME SHOW reel (poll winner, 75%) | show · Paris | ✅ approved 12/9 (v2 horizontal 4K, Tales of Magic music); Emilio posts + story "PS: Tales of Magic gets a new 35th pre-show" (story-tue.jpg) |
 | Wed 12/16 | 🎅 "He sees you when…" Santa carousel (Disney planning carol), moved from 12/24 per Emilio 12/10 | engagement · trend | ✅ approved 12/10; Emilio posts |
 | Thu 12/17 7 PM | 🛥️ Sapphire Falls water-taxi reel (hotel + free water taxi to CityWalk) | transport · Universal | ✅ final v3.2 approved 12/14 (his VO + captions); Emilio posts |
