@@ -6,7 +6,7 @@ persona: big families / multigenerational groups (see brand brief)
 offer: free quote
 status: designed
 publish_on: 2026-12-19
-cta: Send me your dates → free quote (link in bio / DM "QUOTE")
+cta: Comment QUOTE → Emilio DMs them for dates → free quote; follow for more room tours
 utm: ?utm_source=tiktok&utm_medium=reel&utm_campaign=2026-W51_blt-villa-tour
 visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v2.mp4 (new house style 12/14; 24.4 s, 1080x1920, silent; Emilio records VO (script below), soft background music only, no trending song under VO)
 notes: Emilio's own footage, 3-Bedroom Villa – Theme Park View (room type confirmed by Emilio 12/13) at Bay Lake Tower, 2026-09-10 fam trip. TV welcome screen (family name) and the clip with a person at the window were left out. No capacity/"sleeps X"/walking-time claims (couldn't verify on disneyworld.disney.go.com, page is JS-rendered). Emilio 12/13: villas are bookable but hard to get; e.g. for 9 adults Oct 3–9 only 2-bedroom villas were showing, so the copy says "hard to get, book early" and doesn't promise 3-bedroom availability.
@@ -19,11 +19,11 @@ notes: Emilio's own footage, 3-Bedroom Villa – Theme Park View (room type conf
 4. Loft overlooking the window: "a loft upstairs"
 5. King bedroom: "king bedroom 🛏️"
 6. Twin-bed bedroom: "+ more bedrooms for the whole crew"
-7. Castle view photo (zoom out) → "the best part? THIS view of Magic Kingdom 🏰" → paper end card → CTA "want to stay here? send me your dates 💌 FREE QUOTE · LINK IN BIO"
+7. Castle view photo (zoom out) → "the best part? THIS view of Magic Kingdom 🏰" → paper end card → CTA "want to stay here? comment QUOTE 💌 FREE QUOTE · FOLLOW FOR MORE"
 
 ## Caption (draft)
 A 3-Bedroom Villa – Theme Park View at Disney's Bay Lake Tower 🏰😮 This is from my last trip, and these villas are hard to get, so if you want one for your family, the earlier we look, the better.
-💌 Send me your dates (link in bio, or DM me "QUOTE") and I'll check availability and send you a free quote.
+💌 Comment QUOTE and I'll message you to check your dates, free! Follow for more Disney room tours 🏰
 Prices are per person, subject to availability, and not final until your booking is confirmed.
 #baylaketower #disneyvillas #disneyworld #magickingdom #disneyroomtour #disneytravelagent
 
@@ -37,4 +37,5 @@ Prices are per person, subject to availability, and not final until your booking
 | 5 King bedroom | "a king bedroom…" |
 | 6 Twin bedroom | "plus more bedrooms for the whole crew." |
 | 7 Castle view | "The best part? Magic Kingdom, right there!" |
-| 8 End card | "These villas are hard to get, so send me your dates and I'll check them for you. Free quote, link in bio!" |
+| 8 End card | "These villas are hard to get, so comment QUOTE and I'll check your dates for free!" |
+| 9 End card | "Follow for more Disney room tours!" |

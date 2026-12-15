@@ -7,4 +7,5 @@ Record 2–3 takes of each line, with a short pause between takes. No line start
 5. (king bedroom) …a king bedroom…
 6. (twin bedroom) …plus more bedrooms for the whole crew.
 7. (Magic Kingdom view) The best part? Magic Kingdom, right there!
-8. (end card) These villas are hard to get, so send me your dates and I'll check them for you. Free quote, link in bio!
+8. (end card) These villas are hard to get, so comment QUOTE and I'll check your dates for free!
+9. (end card) Follow for more Disney room tours!

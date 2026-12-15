@@ -11,7 +11,8 @@ Record each line 2–3 times, with a short pause between takes. No need to be pe
 | 5 | EV029 cocktails | We started with cocktails, the Northern Lights and the Fountain of Youth. |
 | 6 | EV030 burger + fries | Then burgers and fries. So good! |
 | 7 | End card | It's table service, so make a reservation before your day. |
-| 8 | End card | Planning Epic Universe? Send me your dates for a free quote! |
+| 8 | End card | Planning Epic Universe? Comment QUOTE for a free quote! |
+| 9 | End card | Follow for more Disney and Universal tips! |
 
 Facts (official page, checked 12/15/2026: universalorlando.com/web/en/us/things-to-do/dining/atlantic):
 Celestial Park, full service, reservations accepted, seafood and steaks, Aquaria Bar, views of Celestial Park.
