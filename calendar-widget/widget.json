@@ -1,1 +1,32 @@
-{"skill": "c088a724.442a1e44", "harness": "1.1", "name": "Content Calendar", "prompt": "a widget for my phone Home Screen where I can see the content calendar: what to post today and the next posts", "look": {"level": 3, "style": "Boarding pass", "idea": "What to post today, then the next posts", "hero": "Today's post title on a ticket stub with the date", "archetype": "color-coded list", "palette": "deep pink ground, white ink, peach stub for today, plum stubs after", "type": "default, hero bold, rows semibold over regular"}, "hosts": [], "location": false, "settings": [], "connector": null, "feed": true, "updates": [{"kind": "chat", "origin": "inferred", "words": "Claude updates the calendar in chat"}, {"kind": "clock", "origin": "inferred", "every": 1440}]}
+{
+ "skill": "c088a724.c1c9b2f4",
+ "harness": "1.1",
+ "name": "Content Calendar",
+ "prompt": "a widget for my phone Home Screen where I can see the content calendar: what to post today and the next posts; make it prettier, matching my brand (cream paper, soft pink, plum)",
+ "look": {
+  "level": 4,
+  "style": "Planner page",
+  "idea": "What to post today, then the next posts",
+  "hero": "Today's post on a pink date tag",
+  "archetype": "color-coded list",
+  "palette": "cream paper, plum ink, soft pink tags, rose accent; plum ground in dark mode",
+  "type": "rounded, titles semibold, header bold rose"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "inferred",
+   "words": "Claude updates the calendar in chat"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

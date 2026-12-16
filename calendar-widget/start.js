@@ -51,6 +51,15 @@ const weekdayLabels = (locale, firstWeekday = 0, width = "narrow") => daysFrom(3
 const streak = (markOf, today) => { if (markOf(today) === false) return 0; let n = 0; for (let day = markOf(today) ? today : today - 1; markOf(day) && n < 3660; day--) n++; return n; };
 const bestStreak = (markOf, first, today) => { let best = 0, run = 0; for (let day = first; day <= today; day++) { run = markOf(day) ? run + 1 : 0; best = Math.max(best, run); } return best; };
 const share = (part, whole) => (!(whole > 0) || !(part > 0) ? 0 : part >= whole ? 100 : Math.min(Math.max(Math.round(part / whole * 100), 1), 99));   // the % for the words, rounded. 100 only when all is done, 0 only when nothing is. The bar takes part / whole
+// burst: the d of a star burst with n uneven spikes. inner: where the valleys lie, 0.05...0.45 of the box. The number goes wholly inside the valleys: a font of about inner x the box's size.
+const burst = (n = 13, inner = 0.34, seed = 4) => { const r = dice(seed), d = [], m = Math.max(3, Math.min(48, Math.round(n))), k = Math.max(0.05, Math.min(0.45, inner));
+  for (let i = 0; i < m * 2; i++) { const a = Math.PI * (i + (i % 2 ? 0 : (r() - 0.5) * 0.5)) / m - Math.PI / 2, q = i % 2 ? k * (0.92 + r() * 0.16) : 0.5 - r() * 0.09; d.push([i ? "L" : "M", 0.5 + Math.cos(a) * q, 0.5 + Math.sin(a) * q]); }
+  return [...d, ["Z"]]; };
+// torn: the d of a sheet that fills its box and has 1 torn side with n jags. side: bottom | top | leading | trailing. depth: how deep the tear goes, as a share of the box. Keep words out of that share.
+const torn = (n = 14, seed = 5, side = "bottom", depth = 0.2) => { const r = dice(seed), m = Math.max(2, Math.min(90, Math.round(n))), p = Array.from({ length: m + 1 }, (_, i) => [(i + (i && i < m ? (r() - 0.5) * 0.6 : 0)) / m, 1 - r() * depth]).reverse();
+  const turn = { bottom: ([u, v]) => [u, v], top: ([u, v]) => [u, 1 - v], trailing: ([u, v]) => [v, u], leading: ([u, v]) => [1 - v, u] }[side] || (q => q); return [...[[0, 0], [1, 0], ...p].map(turn).map(([a, b], i) => [i ? "L" : "M", a, b]), ["Z"]]; };
+// sheet: a layer of cut paper in the form d, with a soft shadow of 3 pale dark copies. depth: how far it floats (2 to 8). A negative depth throws the shadow up, for a sheet that rises from the bottom edge.
+const sheet = (d, w, h, fill, depth = 5) => [[1, 0.66, 0.33].map(k => Path({ d, width: w, height: h, fill: "#1A0E08", opacity: 0.1, offset: { x: 0, y: depth * k } })), Path({ d, width: w, height: h, fill })];
 
 // 2. THE EXAMPLE for your build. Take its build and its finish (type, gaps, parts, calm), not its colors. For the very same subject keep its motif too.
 // EXAMPLE, level 2. Build: dates to come: a calendar leaf holds the next date, date chips lead the rows. The request: "i'd like a widget. show the next US public holidays and how many days until each"

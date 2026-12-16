@@ -21,8 +21,8 @@ const dayOf = (when, zone) => {
 const sayDay = (day, locale, options = { weekday: "short", month: "short", day: "numeric" }) => formatOf(locale, { ...options, timeZone: "UTC" }).format(new Date(day * DAY));
 
 const P = (light, dark) => ({ light, dark }), LEFT = { maxWidth: "infinity", frameAlign: "leading" };
-const PEACH = "#FED2A0", PLUM = "#4A0230";
-const { t, second, pair, round, well, gray, root: base } = system({ ground: P("#930660", "#61073F"), well: P("#79014E", "#49022E"), ink: "#FFFFFF", gray: P("#FFFFFFC7", "#FFFFFFB8"), accent: PEACH, muted: P("#FFFFFFBF", "#FFFFFF9E") });
+const PINK = P("#F7A8C8", "#F07BB0"), PLUM = "#2A1A22", ROSE = P("#B8336F", "#F7A8C8"), INK = P("#2A1A22", "#F6F0E4");
+const { t, second, pair, round, well, gray, root: base } = system({ ground: P("#F6F0E4", "#2A1A22"), well: P("#ECE0CC", "#3D2731"), ink: INK, gray: P("#2A1A22B3", "#F6F0E4B8"), accent: ROSE, muted: P("#2A1A229E", "#F6F0E49E") });
 const CAL = "https://claude.ai/artifact/GugshxKcr18ognbakf3qwA";
 const WORD = { posted: "Posted", ready: "Ready", you: "Needs you", making: "Making", open: "Open" };
 
@@ -60,30 +60,30 @@ function plan(ctx) {
 
 function view(ctx) {
   const f = ctx.family, W = ctx.width, H = ctx.height, { today, all, lead, week } = plan(ctx), link = ctx.state.link || CAL;
-  const root = { ...base, spacing: 0, align: "leading" };
+  const root = { ...base, design: "rounded", spacing: 0, align: "leading" };
   const dd = day => (day === today ? "Today" : sayDay(day, ctx.locale, { weekday: "short" })), nn = day => sayDay(day, ctx.locale, { day: "numeric" });
   const isToday = p => p.day === today, posts = lead ? [lead, ...all.filter(p => p !== lead)].slice(0, 10) : [];
   const line = p => (WORD[p.status] || "Open") + " · " + p.where;
   const toGo = week.length + (week.length === 1 ? " post" : " posts") + " to go";
   // The motif: a ticket stub. The date sits on the stub, peach for today, plum for the days after.
   const stub = (p, font) => font > 13
-    ? VStack({ spacing: 8, width: 72, height: 52, background: isToday(p) ? PEACH : well, cornerRadius: 10 }, t(dd(p.day), 15, "semibold", { color: isToday(p) ? PLUM : gray }), t(nn(p.day), 15, "bold", { color: isToday(p) ? PLUM : "#FFFFFF" }))
-    : t(isToday(p) ? "Today" : dd(p.day) + " " + nn(p.day), 13, "semibold", { color: isToday(p) ? PLUM : "#FFFFFF", width: 64, height: 28, background: isToday(p) ? PEACH : well, cornerRadius: 8 });
-  const row = (p, h) => Link(link, HStack({ spacing: 12, height: h, maxWidth: "infinity" }, stub(p, 13), VStack({ align: "leading", spacing: 4, ...LEFT }, t(p.short || p.title, 13, "semibold"), second(line(p), 13))));
+    ? VStack({ spacing: 8, width: 72, height: 52, background: isToday(p) ? PINK : well, cornerRadius: 10 }, t(dd(p.day), 15, "semibold", { color: isToday(p) ? PLUM : gray }), t(nn(p.day), 15, "bold", { color: isToday(p) ? PLUM : INK }))
+    : t(isToday(p) ? "Today" : dd(p.day) + " " + nn(p.day), 13, "semibold", { color: isToday(p) ? PLUM : INK, width: 64, height: 28, background: isToday(p) ? PINK : well, cornerRadius: 14 });
+  const row = (p, h) => Link(link, HStack({ spacing: 12, height: h, maxWidth: "infinity" }, stub(p, 13), VStack({ align: "leading", spacing: 4, ...LEFT }, t(p.short || p.title, 13, "semibold"), HStack({ spacing: 0 }, t(WORD[p.status] || "Open", 13, "semibold", { color: p.status === "you" ? ROSE : gray, fixedSize: true }), second(" · " + p.where, 13)))));
   const list = (title, font, rh) => ZStack({ align: "topTrailing", ...FULL },
-    List({ id: "posts", spacing: 0 }, Header({ height: 32, padding: { trailing: 36 } }, t(title, font, "semibold", { ...LEFT, minScale: 0.8 })), posts.map(p => row(p, rh))),
+    List({ id: "posts", spacing: 0 }, Header({ height: 32, padding: { trailing: 36 } }, t(title, font, "bold", { ...LEFT, minScale: 0.8, color: ROSE })), posts.map(p => row(p, rh))),
     round("arrow-clockwise", "Refresh", "refresh", {}, { frameAlign: "trailing" }));
-  if (!lead) return VStack({ ...root, spacing: 6, justify: "center" }, Icon("calendar-check", { font: 28, style: "duotone", color: "#FFFFFF", fill: PEACH, label: "Calendar" }), t("All caught up", 15, "semibold"), second("Ask Claude for the next plan", 13, { lineLimit: 2 }), Spacer());
+  if (!lead) return VStack({ ...root, spacing: 6, justify: "center" }, Icon("calendar-check", { font: 28, style: "duotone", color: INK, fill: PINK, label: "Calendar" }), t("All caught up", 15, "semibold"), second("Ask Claude for the next plan", 13, { lineLimit: 2 }), Spacer());
   if (f === "small") {   // 1 post a page: today first
     const card = p => VStack({ align: "leading", spacing: 4, height: H - 76, maxWidth: "infinity", frameAlign: "topLeading" },
-      t(isToday(p) ? "Today" : dd(p.day) + " " + nn(p.day), 13, "semibold", { color: isToday(p) ? PEACH : gray }),
-      t(p.short || p.title, 15, "bold", { lineLimit: 3, accentable: true, maxWidth: "infinity", frameAlign: "leading" }), Spacer({ minLength: 0 }), second(WORD[p.status] || "Open", 13, { opacity: 0.9 }));
-    return VStack(root, List({ id: "posts", spacing: 0 }, Header({ height: 32 }, t("To post", 15, "semibold", LEFT)), posts.map(card)));
+      t(isToday(p) ? "Today" : dd(p.day) + " " + nn(p.day), 13, "semibold", { color: isToday(p) ? ROSE : gray }),
+      t(p.short || p.title, 15, "bold", { lineLimit: 3, accentable: true, maxWidth: "infinity", frameAlign: "leading" }), Spacer({ minLength: 0 }), t(WORD[p.status] || "Open", 13, "semibold", { color: p.status === "you" ? ROSE : gray }));
+    return VStack(root, List({ id: "posts", spacing: 0 }, Header({ height: 32 }, t("To post", 15, "bold", { ...LEFT, color: ROSE })), posts.map(card)));
   }
   if (f === "medium") return VStack(root, list(toGo, 13, (H - 72) / 2));
   const counts = ["ready", "you", "making"].map(s => [s, all.filter(p => p.status === s).length]);
   const tiles = HStack({ spacing: 8, height: 76, maxWidth: "infinity", margin: { horizontal: -4 } }, counts.map(([s, n]) =>
-    VStack({ align: "leading", spacing: 2, padding: 12, background: well, cornerRadius: 12, ...FULL }, t(String(n), 28, "bold", { color: s === "you" ? PEACH : "#FFFFFF", contentTransition: "numericText" }), second(WORD[s], 13))));
+    VStack({ align: "leading", spacing: 2, padding: 12, background: well, cornerRadius: 12, ...FULL }, t(String(n), 28, "bold", { color: s === "you" ? ROSE : INK, contentTransition: "numericText" }), second(WORD[s], 13))));
   const pitch = room => room / Math.max(1, Math.floor(room / 48));
   if (f === "extraWide") {
     const col = (W - 40 - 32) / 2;
