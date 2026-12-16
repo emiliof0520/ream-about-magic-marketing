@@ -1,0 +1,8 @@
+{"level": 3, "use": "office", "core": "what to post today (title, platform, time, status), then the next days' posts in order, each with its date; open the full calendar", "asked": "", "theme": false, "build": "holidays",
+"things": ["park ticket stub", "luggage tag", "boarding pass", "story frame", "castle silhouette", "calendar page"],
+"ideas": [
+ {"name": "Ticket stub today", "body": "a pink ticket stub with a notched edge holds today's day number; rows of next posts beside and below it", "holds": "stub = today's date and status word; rows = date, title, platform", "detail": "no castle art, no sparkles", "own": false, "ground": "#F6F0E4 #2A1A22 #D9548E #F7A8C8, dark #1F161A", "type": "rounded", "rows": "date column (weekday over day) then title over platform", "fit": 5, "calm": false},
+ {"name": "Boarding pass", "body": "a dark plum band with TODAY as a gate code, a dashed tear line, then rows", "holds": "band = today's post title and time", "detail": "no barcode", "own": false, "ground": "#2A1A22 #F6F0E4 #F07BB0, dark #2A1A22", "type": "default", "rows": "date, title, platform", "fit": 4, "calm": false},
+ {"name": "Luggage tag", "body": "a tag shape with a hole at the left holds the next post", "holds": "tag = today's post; list under", "detail": "no string", "own": false, "ground": "#FFE9A8 #2A1A22 #D9548E, dark #241B10", "type": "rounded", "rows": "date then title", "fit": 3, "calm": false},
+ {"name": "Plain day list", "body": "white card, ink text, pink date numbers", "holds": "first row = today, bold", "detail": "no shapes", "own": false, "ground": "#FFFFFF #1C1C1E #D9548E, dark #1C1C1E", "type": "default", "rows": "date, title, platform", "fit": 4, "calm": true}
+]}
