@@ -14,3 +14,12 @@
 - Budget: $7/day × 5 days = $35 · Enhancements: asked Emilio to turn off · Review up to 24h, so it ends ~12/19–12/20
 - Results: [pending: reach, impressions, messages started, cost per message, DMs → quote requests]
 - Next: same settings for 5 days with the Universal-only story (ad-story-universal.jpg), add Harry Potter + Super Nintendo World interests. Keep whichever brings more quote requests.
+
+## 2026-W51 Tue 12/15 · Disneyland Paris night show reel (IG, 33s), checked 12/16 7:31 PM-ish screenshot (~14h after posting)
+| Views | Viewers | Likes | Comments | Reposts | Shares | Saves | Follows | Profile visits | Avg watch |
+|---|---|---|---|---|---|---|---|---|---|
+| 241 | 206 | 19 | 0 | 5 | 0 | 0 | 1 | 1 | 5s of 33s |
+- Above his typical-reel line and still climbing at ~14h (typical flattens ~150).
+- **93.5% non-followers**; sources Reels tab 75%, Explore 11%, Feed 10%, Stories 3.5%. Ages 25–34 = 46.5%.
+- Skip rate 64.7% ("Lower" than his usual = good); like rate 8.7% and repost rate 2.3% "Higher".
+- Retention: ~50% gone by ~2s, ~20% by ~6s; most likes in the first 2s.

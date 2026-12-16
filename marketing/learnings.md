@@ -64,3 +64,8 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 ## 2026-12-14 — Voiceover reels (Emilio's feedback on water taxi v2)
 - Keep: Emilio's own voice on reels (new mic, clean audio).
 - Fix (now a rule in brand brief §12): cut takes tight with no lead-in silence/breaths, no clipped word ends; add simple sans-serif captions on every video. Water taxi went from 27s to 22s just from tightening.
+
+## 2026-12-16 — Paris night show reel (first 14h)
+- **Keep:** the audience-vote reel. Best reel reach since we started tracking (241 views, 93.5% non-followers, 5 reposts, first follow from a reel). Letting followers vote on the topic + a big visual payoff (castle, fireworks) works.
+- **Fix:** a 33s reel loses half of viewers by 2s and averages 5s watched. Put the biggest moment in second 1 and keep show/scenic reels ~10–15s. Voiceover reels (water taxi 22s) can run longer only if every line has a new shot.
+- **Note:** 0 comments, 0 shares. The new "comment QUOTE" ending + an on-screen question should help.
