@@ -12,7 +12,8 @@
 - Creative: content/stories/ad-story/ad-story.jpg (boosted from Instagram stories)
 - Goal: Message you (Send message button) · Audience: saved "Disney & Universal", United States, 25+ (Advantage+ on, suggested 25–45)
 - Budget: $7/day × 5 days = $35 · Enhancements: asked Emilio to turn off · Review up to 24h, so it ends ~12/19–12/20
-- Results: [pending: reach, impressions, messages started, cost per message, DMs → quote requests]
+- Results: [pending: reach, impressions, cost per message]
+- 12/16 (day 3): **1 message** from the ad (@islandpride2026, Orlando parks: Hollywood Studios, maybe Epcot, + Universal). Logged as lead L-20261216-01, replied same night.
 - Next: same settings for 5 days with the Universal-only story (ad-story-universal.jpg), add Harry Potter + Super Nintendo World interests. Keep whichever brings more quote requests.
 
 ## 2026-W51 Tue 12/15 · Disneyland Paris night show reel (IG, 33s), checked 12/16 7:31 PM-ish screenshot (~14h after posting)
