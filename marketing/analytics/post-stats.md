@@ -25,3 +25,10 @@
 - **93.5% non-followers**; sources Reels tab 75%, Explore 11%, Feed 10%, Stories 3.5%. Ages 25–34 = 46.5%.
 - Skip rate 64.7% ("Lower" than his usual = good); like rate 8.7% and repost rate 2.3% "Higher".
 - Retention: ~50% gone by ~2s, ~20% by ~6s; most likes in the first 2s.
+
+### Paris night show reel: update 12/17 (~2.5 days after posting, reach has flattened)
+- Views 915 (up from 241 on 12/15) · viewers 817 · likes 76 · reposts 7 · shares 6 · saves 5 · comments 0 · follows 3 · profile visits 1
+- Average watch time 6s of 33s · skip rate 61.5% (IG: lower than typical) · share 0.7%, like 9.2%, save 0.6% (all higher than typical) · repost 0.8% (lower) · comments 0.0%
+- 97% non-followers · ages 25–34 43.6%, 35–44 23.3%, 18–24 21.3%
+- About 5× his typical reel (typical line is ~180 views). The big jump came late on 12/16, then flattened on 12/17.
+- Retention: about 45% still watching at roughly 3s and about 15% at 10s. Most people leave in the first 3 seconds.

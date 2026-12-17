@@ -69,3 +69,8 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - **Keep:** the audience-vote reel. Best reel reach since we started tracking (241 views, 93.5% non-followers, 5 reposts, first follow from a reel). Letting followers vote on the topic + a big visual payoff (castle, fireworks) works.
 - **Fix:** a 33s reel loses half of viewers by 2s and averages 5s watched. Put the biggest moment in second 1 and keep show/scenic reels ~10–15s. Voiceover reels (water taxi 22s) can run longer only if every line has a new shot.
 - **Note:** 0 comments, 0 shares. The new "comment QUOTE" ending + an on-screen question should help.
+
+## 2026-12-17: Paris night show reel final read
+- **Keep:** night show / castle footage with the audience-vote hook. It is our best reel so far (915 views, ~5× typical, 97% non-followers). Likes, shares and saves all beat our average.
+- **Fix:** about half of viewers leave by second 3, and only ~15% are left at 10s, but the reel is 33s. Cut show reels to 10–15s with the wow shot in the first second.
+- **Fix:** 0 comments and 1 profile visit from 915 views. People like it but don't act. Every reel needs the spoken + on-screen "Comment QUOTE" CTA (rule added 12/15; this reel was posted before the rule).
