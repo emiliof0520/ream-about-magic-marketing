@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Poppins,178,&H00B07BF0,&H00FFFFFF,&H00221A2A,&H96000000,1,0,0,0,100,100,2,0,1,11,8,5,50,50,0,1
+Style: CTA,Poppins,60,&H00FFFFFF,&H00FFFFFF,&H00221A2A,&H96000000,1,0,0,0,100,100,4,0,1,5,3,2,50,50,470,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.30,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\kf38}I {\kf34}WILL {\kf54}BEAT\N{\kf78}THE {\kf102}ODDS
+Dialogue: 0,0:00:03.32,0:00:05.95,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k18}{\kf48}I {\kf24}CAN {\kf60}GO\N{\kf24}THE {\kf52}DISTANCE
+Dialogue: 0,0:00:05.95,0:00:08.90,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k13}{\kf26}I {\kf18}WILL {\kf48}FACE\N{\kf46}THE {\kf70}WORLD
+Dialogue: 0,0:00:08.92,0:00:11.45,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k18}{\kf90}FEARLESS,\N{\kf32}PROUD {\kf34}AND\N{\kf42}STRONG
+Dialogue: 0,0:00:11.45,0:00:14.55,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k17}{\kf24}I {\kf18}WILL {\kf52}PLEASE\N{\kf46}THE {\kf88}GODS
+Dialogue: 0,0:00:14.55,0:00:17.10,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k15}{\kf46}I {\kf36}CAN {\kf40}GO\N{\kf26}THE {\kf56}DISTANCE
+Dialogue: 0,0:00:17.10,0:00:20.40,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k12}{\kf16}TILL {\kf68}I {\kf42}FIND\N{\kf46}MY {\kf90}HERO'S\N{\kf22}WELCOME
+Dialogue: 0,0:00:20.40,0:00:30.75,Lyric,,0,0,0,,{\pos(540,860)\fad(120,120)\fscx90\fscy90\t(0,160,\fscx100\fscy100)}{\k10}{\kf100}RIGHT {\kf150}WHERE\N{\kf200}I {\kf160}BELONG
+Dialogue: 1,0:00:27.40,0:00:30.75,CTA,,0,0,0,,{\fad(400,0)}COMMENT "QUOTE" FOR A FREE TRIP QUOTE
