@@ -7,3 +7,9 @@ marketing/media-inbox/
 *.mov
 *.mp4
 marketing/media/clips/*.MOV
+
+# reel build intermediates
+marketing/content/reels/*/kin*/
+marketing/content/reels/*/seg*/
+marketing/content/reels/*/*.raw
+marketing/content/reels/*/vo_tight.wav
