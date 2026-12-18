@@ -4,11 +4,11 @@ channel: tiktok | instagram
 goal: lead
 persona: big families / multigenerational groups (see brand brief)
 offer: free quote
-status: designed
+status: approved
 publish_on: 2026-12-19
 cta: Comment QUOTE → Emilio DMs them for dates → free quote; follow for more room tours
 utm: ?utm_source=tiktok&utm_medium=reel&utm_campaign=2026-W51_blt-villa-tour
-visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v2.mp4 (new house style 12/14; 24.4 s, 1080x1920, silent; Emilio records VO (script below), soft background music only, no trending song under VO)
+visuals: marketing/content/reels/2026-W51_bay-lake-tower-villa/blt-villa-tour-v3.mp4 (final 12/18; 25.2 s, 1080x1920, Emilio VO + kinetic captions; approved by Emilio 12/18 for Sat 12/19)
 notes: Emilio's own footage, 3-Bedroom Villa – Theme Park View (room type confirmed by Emilio 12/13) at Bay Lake Tower, 2026-09-10 fam trip. TV welcome screen (family name) and the clip with a person at the window were left out. No capacity/"sleeps X"/walking-time claims (couldn't verify on disneyworld.disney.go.com, page is JS-rendered). Emilio 12/13: villas are bookable but hard to get; e.g. for 9 adults Oct 3–9 only 2-bedroom villas were showing, so the copy says "hard to get, book early" and doesn't promise 3-bedroom availability.
 ---
 
