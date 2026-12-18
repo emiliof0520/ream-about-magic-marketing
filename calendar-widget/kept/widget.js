@@ -68,7 +68,7 @@ function view(ctx) {
   // The motif: a ticket stub. The date sits on the stub, peach for today, plum for the days after.
   const stub = (p, font) => font > 13
     ? VStack({ spacing: 8, width: 72, height: 52, background: isToday(p) ? PINK : well, cornerRadius: 10 }, t(dd(p.day), 15, "semibold", { color: isToday(p) ? PLUM : gray }), t(nn(p.day), 15, "bold", { color: isToday(p) ? PLUM : INK }))
-    : t(isToday(p) ? "Today" : dd(p.day) + " " + nn(p.day), 13, "semibold", { color: isToday(p) ? PLUM : INK, width: 64, height: 28, background: isToday(p) ? PINK : well, cornerRadius: 14 });
+    : t(isToday(p) ? "Today" : dd(p.day) + " " + nn(p.day), 13, "semibold", { color: isToday(p) ? PLUM : INK, width: 74, height: 28, background: isToday(p) ? PINK : well, cornerRadius: 14 });
   const row = (p, h) => Link(link, HStack({ spacing: 12, height: h, maxWidth: "infinity" }, stub(p, 13), VStack({ align: "leading", spacing: 4, ...LEFT }, t(p.short || p.title, 13, "semibold"), HStack({ spacing: 0 }, t(WORD[p.status] || "Open", 13, "semibold", { color: p.status === "you" ? ROSE : gray, fixedSize: true }), second(" · " + p.where, 13)))));
   const list = (title, font, rh) => ZStack({ align: "topTrailing", ...FULL },
     List({ id: "posts", spacing: 0 }, Header({ height: 32, padding: { trailing: 36 } }, t(title, font, "bold", { ...LEFT, minScale: 0.8, color: ROSE })), posts.map(p => row(p, rh))),
