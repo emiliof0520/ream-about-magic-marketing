@@ -1,11 +1,15 @@
-# Bay Lake Tower villa reel: voiceover script (v2 shots, ~25s, warm + excited)
-Record 2–3 takes of each line, with a short pause between takes. No line starts with "and".
-1. (balcony door) Come with me to stay at Disney's Bay Lake Tower!
-2. (bedroom → balcony) This is a three-bedroom villa with a theme park view.
-3. (living room) Look at these two-story windows!
-4. (loft) There's a loft upstairs…
-5. (king bedroom) …a king bedroom…
-6. (twin bedroom) …plus more bedrooms for the whole crew.
-7. (Magic Kingdom view) The best part? Magic Kingdom, right there!
-8. (end card) These villas are hard to get, so comment QUOTE and I'll check your dates for free!
-9. (end card) Follow for more Disney room tours!
+# Bay Lake Tower villa reel: VO script (as recorded 12/18, v3)
+1. Come with me to stay at the Disney's Bay Lake Tower.
+2. This is a three-bedroom villa with a theme park view.
+3. Look at these floor-to-ceiling windows.
+4. A king bedroom,
+5. plus a couple more bedrooms for the whole crew.
+6. (NEW) Guess what? This type of room comes with a full kitchen and a washer and dryer as well.
+7. The best part, you may ask? Magic Kingdom is right there.
+8. These villas are hard to get, so comment QUOTE down below and I'll check your days for free.
+9. Like the video and follow me for more Disney room tours.
+10. (NEW) Have a magical day!
+
+Takes used: takes.json -> vo_tight.wav (tight_vo.py). Leading "And" trimmed on lines 6 and 7.
+Build: build_v3.sh (footage) + blocks.py/kinetic.js (captions) + compose_v3.py -> blt-villa-tour-v3.mp4 (25.2 s).
+Note: no washer/dryer footage; the kitchen shot (blt-04 0-1.4 s, half speed) covers line 6. No loft line was recorded.
