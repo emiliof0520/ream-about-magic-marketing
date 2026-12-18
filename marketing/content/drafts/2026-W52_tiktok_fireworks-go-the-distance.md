@@ -20,4 +20,6 @@ Comment QUOTE and I'll plan your Disney trip for free 💌 Follow for more Disne
 #DisneylandParis #DisneyFireworks #GoTheDistance #Hercules #DisneyTalesOfMagic #DisneyTravelAgent #DreamAboutMagicVacations #DisneyParks
 
 ## Edit
+v2 (12/18, Emilio asked for a caption style like his reference TikTok): kinetic lyrics. Each word pops in as sung, small lowercase Poppins + one huge bold CAPS word + glowing gold italic Fraunces word, block upper-left. compose_kinetic.py + kinetic.js/html + blocks.py.
+
 19 cuts on sung word starts, fireworks only; big finale burst on "belong". Lyrics Poppins Bold, white then brand pink fill as each word is sung. Logo + "COMMENT QUOTE" line from 27.4s.
