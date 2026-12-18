@@ -4,18 +4,18 @@ channel: tiktok
 goal: awareness
 persona: TODO (Disney fans 25-34)
 offer: none
-status: designed
-publish_on: [CONFIRM date with Emilio]
+status: approved
+publish_on: 2026-12-21
 cta: Comment QUOTE for a free trip quote; follow for more
 utm: none (TikTok)
-visuals: marketing/content/reels/2026-W52_fireworks-go-the-distance/ (build.py, make_ass.py, lyrics.ass); render in media-inbox/fireworks-lyric/
+visuals: media-inbox/fireworks-lyric/fireworks-go-the-distance-v2.mp4 (+ _NO-SOUND); build files in marketing/content/reels/2026-W52_fireworks-go-the-distance/. Approved by Emilio 12/18 for Mon 12/21.
 notes: Emilio asked 12/17 for a TikTok with the "Go the Distance" sound he sent, fireworks only, big bold lyrics that fill with color as sung. Footage = his own Disney Tales of Magic clips, Disneyland Paris (DV061, DV062, DV059, PV058, PV101, PV105). Song audio taken from the TikTok he sent (sound by @izimms08 video). Lyrics timed with word timestamps; song cut at 30.75s before the TikTok outro sound. Safer to post the NO-SOUND version and add the sound in TikTok so the music is licensed by TikTok.
 ---
 
 ## Caption
 Right where I belong 🎆🏰 Disney Tales of Magic at Disneyland Paris gives me chills every single time ✨
 
-Comment QUOTE and I'll plan your Disney trip for free 💌 Follow for more Disney magic!
+Comment QUOTE for a free trip quote 💌 Follow for more Disney magic!
 
 #DisneylandParis #DisneyFireworks #GoTheDistance #Hercules #DisneyTalesOfMagic #DisneyTravelAgent #DreamAboutMagicVacations #DisneyParks
 
