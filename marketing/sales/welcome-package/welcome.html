@@ -1,0 +1,321 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Caveat:wght@600;700&family=Patrick+Hand&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:8.5in 11in;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--pink:#F7A8C8;--rose:#B8336F;--plum:#2A1A22;--cream:#F6F0E4;--teal:#0E8C93;--butter:#FBE7A1;--mint:#DDEEE6}
+body{font-family:Poppins;color:var(--plum);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:816px;height:1056px;position:relative;overflow:hidden;background:var(--cream);page-break-after:always;padding:64px 70px}
+.pg:last-child{page-break-after:auto}
+.brush{font-family:'Caveat Brush';font-weight:400;line-height:.95}
+.hand{font-family:Caveat;font-weight:700}
+.ph{font-family:'Patrick Hand'}
+h1.big{font-family:'Caveat Brush';font-size:84px;color:var(--plum);text-shadow:4px 4px 0 var(--pink);transform:rotate(-3deg);transform-origin:left;line-height:.95}
+h2.kick{font-family:Caveat;font-weight:700;font-size:30px;color:var(--rose)}
+p{font-size:14px;line-height:1.6}
+.blob{display:inline-block;background:rgba(247,168,200,.55);border-radius:40% 55% 45% 60%/60% 45% 55% 40%;padding:2px 14px}
+.spark{position:absolute;color:#E9B53C;font-size:28px}
+.foot{position:absolute;left:70px;right:70px;bottom:34px;display:flex;justify-content:space-between;font-size:11px;color:#7a6470;letter-spacing:.3px}
+.fld{display:inline-block;border-bottom:2px dotted #b99aa8;height:26px;vertical-align:bottom}
+.cb{display:inline-block;width:18px;height:18px;border:2px solid var(--rose);border-radius:5px;background:#fff;flex:none;margin-top:2px}
+.card{background:#fff;border-radius:18px;box-shadow:0 8px 22px rgba(42,26,34,.08);padding:24px 28px}
+.tape{position:absolute;width:120px;height:30px;background:rgba(247,168,200,.75);transform:rotate(-6deg)}
+/* cover */
+.cover{padding:0;background-color:#F9F5F4;background-image:linear-gradient(45deg,#F7C3D6 25%,transparent 25%,transparent 75%,#F7C3D6 75%),linear-gradient(45deg,#F7C3D6 25%,transparent 25%,transparent 75%,#F7C3D6 75%);background-size:72px 72px;background-position:0 0,36px 36px}
+.cover .panel{position:absolute;left:56px;right:56px;top:56px;bottom:56px;background:var(--cream);border-radius:26px;box-shadow:0 12px 30px rgba(42,26,34,.15);padding:54px 56px}
+.polaroid{position:absolute;background:#fff;padding:12px 12px 46px;box-shadow:0 10px 24px rgba(42,26,34,.2)}
+.polaroid img{display:block;width:100%;height:100%;object-fit:cover}
+.polaroid .cap{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-family:Caveat;font-weight:700;font-size:21px;color:var(--plum);white-space:nowrap}
+.row{display:flex;align-items:flex-end;gap:12px;margin:0 0 14px}
+.row label{font-family:'Patrick Hand';font-size:18px;color:var(--rose);white-space:nowrap}
+.row .fld{flex:1}
+/* glance */
+.gl .row{margin-bottom:11px}
+.gl .row label{width:215px;font-size:17px}
+/* help */
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:26px}
+.col h3{font-family:'Caveat Brush';font-weight:400;font-size:34px;color:var(--rose);margin-bottom:8px}
+.col ul{list-style:none}
+.col li{font-size:13.5px;line-height:1.5;margin-bottom:10px;padding-left:20px;position:relative}
+.col li:before{content:"✦";position:absolute;left:0;color:#E9B53C}
+/* checklist */
+.sec{margin-top:14px}
+.sec h3{font-family:Caveat;font-weight:700;font-size:26px;color:var(--plum);margin-bottom:4px;display:flex;align-items:flex-end;gap:10px}
+.sec h3 .when{background:var(--teal);color:#fff;font-family:Poppins;font-weight:600;font-size:11px;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:6px}
+.it{display:flex;gap:12px;align-items:flex-start;font-size:13px;line-height:1.45;margin:5px 0}
+.it .t{flex:1}
+.it .d{width:120px;flex:none;font-family:'Patrick Hand';font-size:14px;color:#9a7f8b;display:flex;align-items:flex-end;gap:6px}
+.it .d .fld{flex:1;height:20px}
+/* tips */
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin-top:22px}
+.tip{background:#fff;border-radius:16px;padding:16px 18px 14px 64px;position:relative;box-shadow:0 6px 16px rgba(42,26,34,.07)}
+.tip .n{position:absolute;left:14px;top:8px;font-family:'Caveat Brush';font-size:46px;color:var(--rose)}
+.tip b{display:block;font-size:15px;margin-bottom:3px}
+.tip span{font-size:12.5px;line-height:1.5;display:block}
+/* packing */
+.pack{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;margin-top:20px}
+.pack h3{font-family:Caveat;font-weight:700;font-size:28px;color:var(--rose);border-bottom:2px dashed var(--pink);margin-bottom:6px}
+.pack .it{margin:6px 0;font-size:13px}
+.pack .it .fld{flex:1;height:20px}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="pg cover">
+ <div class="panel">
+  <img src="img/logo.png" style="width:150px;display:block">
+  <div class="hand" style="font-size:28px;color:var(--rose);margin-top:26px">your vacation welcome package</div>
+  <h1 class="big" style="font-size:104px;margin-top:6px">Welcome<br>to the magic!</h1>
+  <div style="margin-top:56px;width:300px">
+   <div class="row"><label>Prepared for</label><span class="fld" data-f="cover_name"></span></div>
+   <div class="row"><label>Destination</label><span class="fld" data-f="cover_destination"></span></div>
+   <div class="row"><label>Travel dates</label><span class="fld" data-f="cover_dates"></span></div>
+  </div>
+  <div class="polaroid" style="right:40px;top:450px;width:250px;height:340px;transform:rotate(5deg)"><img src="img/blt-balcony-view-mk-castle-tall.jpg"><div class="cap">the countdown starts now ✨</div></div>
+  <div class="tape" style="right:112px;top:438px;transform:rotate(-8deg)"></div>
+  <div class="brush" style="position:absolute;left:56px;bottom:54px;font-size:40px;color:var(--plum)">You dream it.<br><span style="color:var(--rose)">I plan every sparkle.</span></div>
+  <span class="spark" style="left:410px;top:150px">✦</span><span class="spark" style="left:470px;top:210px;font-size:18px">✦</span><span class="spark" style="right:60px;bottom:110px;font-size:36px">✦</span>
+ </div>
+</section>
+
+<!-- 2 LETTER -->
+<section class="pg">
+ <h2 class="kick">a little note from your planner</h2>
+ <div style="display:flex;align-items:flex-end;gap:14px;margin-top:6px">
+  <h1 class="big" style="font-size:76px">Hi,</h1><span class="fld" data-f="letter_name" style="width:330px;height:40px;margin-bottom:10px"></span><span class="brush" style="font-size:60px;margin-bottom:4px">!</span>
+ </div>
+ <div style="display:flex;gap:40px;margin-top:30px">
+  <div style="flex:1">
+   <p>Thank you so much for trusting me with your vacation! I'm Emilio, and from today until you're back home, I'm your planner, your reminder system and your biggest cheerleader.</p><br>
+   <p>This little guide keeps everything in one place: your trip details, what to do and when, my favorite first-timer tips and a packing list. Keep it handy (or saved on your phone) and check things off as you go.</p><br>
+   <p><b>You don't have to remember every booking window or app setting. That's my job.</b> I'll message you before every important date, and I'm just a text away during your trip too.</p><br>
+   <p>I can't wait to hear all about it. Let the countdown begin!</p>
+   <div class="hand" style="font-size:44px;color:var(--rose);margin-top:22px;line-height:1">With magic,<br>Emilio ✨</div>
+   <div style="font-size:12px;color:#7a6470;margin-top:8px">Emilio Fuller · Dream About Magic Vacations</div>
+  </div>
+  <div style="width:250px;position:relative">
+   <div class="polaroid" style="position:relative;width:250px;height:320px;transform:rotate(-4deg)"><img src="img/mk-castle-working-laptop-emilio.jpg" style="object-position:50% 30%"><div class="cap">your planner at work 💻</div></div>
+   <div class="tape" style="left:62px;top:-14px;transform:rotate(4deg)"></div>
+   <div style="background:var(--butter);margin-top:40px;padding:18px 18px;transform:rotate(2deg);box-shadow:0 8px 18px rgba(42,26,34,.12)">
+    <div class="hand" style="font-size:26px;line-height:1.1">Hablo español!</div>
+    <div style="font-size:12.5px;line-height:1.5;margin-top:6px">Happy to plan in English or Spanish, whatever feels easiest for your family.</div>
+   </div>
+  </div>
+ </div>
+ <span class="spark" style="right:90px;top:70px">✦</span><span class="spark" style="right:130px;top:110px;font-size:18px">✦</span>
+ <div class="foot"><span>dreamaboutmagicvacations.com</span><span>@dreamaboutmagic05</span></div>
+</section>
+
+<!-- 3 TRIP AT A GLANCE -->
+<section class="pg gl">
+ <h2 class="kick">everything in one place</h2>
+ <h1 class="big" style="font-size:72px">Your trip at a glance</h1>
+ <div class="card" style="margin-top:30px">
+  <div class="row"><label>Travelers</label><span class="fld" data-f="trip_travelers"></span></div>
+  <div class="row"><label>Destination</label><span class="fld" data-f="trip_destination"></span></div>
+  <div class="row"><label>Resort / hotel</label><span class="fld" data-f="trip_resort"></span></div>
+  <div class="row"><label>Room type</label><span class="fld" data-f="trip_room"></span></div>
+  <div class="row"><label>Check-in / check-out</label><span class="fld" data-f="trip_checkin"></span></div>
+  <div class="row"><label>Park tickets</label><span class="fld" data-f="trip_tickets"></span></div>
+  <div class="row"><label>Confirmation number(s)</label><span class="fld" data-f="trip_confirmation"></span></div>
+  <div class="row"><label>Deposit paid on</label><span class="fld" data-f="trip_deposit"></span></div>
+  <div class="row"><label>Final payment due</label><span class="fld" data-f="trip_final_payment"></span></div>
+  <div class="row"><label>Dining reservations open</label><span class="fld" data-f="trip_dining_opens"></span></div>
+  <div class="row"><label>Flights / transportation</label><span class="fld" data-f="trip_flights"></span></div>
+  <div class="row"><label>Celebrating anything?</label><span class="fld" data-f="trip_celebration"></span></div>
+  <div class="row" style="margin-bottom:0"><label>Notes</label><span class="fld" data-f="trip_notes" data-multi="1" style="height:52px"></span></div>
+ </div>
+ <div style="display:flex;gap:20px;margin-top:22px;align-items:stretch">
+  <div style="flex:1;background:var(--plum);color:#fff;border-radius:18px;padding:20px 24px">
+   <div class="hand" style="font-size:30px;color:var(--pink)">your planner</div>
+   <div style="font-weight:600;font-size:16px">Emilio Fuller</div>
+   <div class="row" style="margin:10px 0 6px"><label style="color:#fff;font-size:16px">Text / call</label><span class="fld" data-f="planner_phone" style="border-color:#c9a7b6;height:22px" data-light="1"></span></div>
+   <div class="row" style="margin:0 0 6px"><label style="color:#fff;font-size:16px">Email</label><span class="fld" data-f="planner_email" style="border-color:#c9a7b6;height:22px" data-light="1"></span></div>
+   <div style="font-size:12.5px;opacity:.9;margin-top:6px">Instagram @dreamaboutmagic05 · dreamaboutmagicvacations.com</div>
+  </div>
+  <div style="width:230px;background:var(--mint);border-radius:18px;padding:18px 20px;transform:rotate(1.5deg)">
+   <div class="hand" style="font-size:26px;line-height:1.05">psst! 🤫</div>
+   <div style="font-size:12.5px;line-height:1.5;margin-top:6px">Booking windows and policies can change. I always double-check the latest details for your dates, so just ask!</div>
+  </div>
+ </div>
+ <div class="foot"><span>Dream About Magic Vacations</span><span>3</span></div>
+</section>
+
+<!-- 4 HOW I HELP -->
+<section class="pg">
+ <h2 class="kick">you're never on your own</h2>
+ <h1 class="big" style="font-size:72px">How I'll take care of you</h1>
+ <div class="cols">
+  <div class="col card"><h3>before</h3><ul>
+   <li>Reminders before every payment date and booking window</li>
+   <li>Help setting up the park app and linking your reservation</li>
+   <li>Dining and ride strategy built around your must-dos</li>
+   <li>Answers to every question, big or small</li></ul></div>
+  <div class="col card" style="background:#FDEAF2"><h3>during</h3><ul>
+   <li>Real-time help while you're in the parks</li>
+   <li>Ride and dining reservations made for you during your trip</li>
+   <li>Daily check-ins to see how it's going</li>
+   <li>A plan B when it rains or a ride goes down</li></ul></div>
+  <div class="col card"><h3>after</h3><ul>
+   <li>I want to hear everything (and see your photos!)</li>
+   <li>Help with anything that came up on your trip</li>
+   <li>A head start on planning your next one</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:22px;display:flex;gap:26px;align-items:center">
+  <div style="flex:1">
+   <div class="brush" style="font-size:40px;color:var(--plum)">How to reach me</div>
+   <p style="margin-top:8px"><b>Text me first, it's the fastest.</b> You can also DM me on Instagram @dreamaboutmagic05. During your trip, messages from you jump to the top of my list.</p>
+   <div class="row" style="margin-top:14px;margin-bottom:0"><label>Best hours to reach me</label><span class="fld" data-f="planner_hours"></span></div>
+  </div>
+  <div class="polaroid" style="position:relative;width:170px;height:200px;transform:rotate(4deg);flex:none"><img src="img/ioa-hogwarts-castle-emilio.jpg"><div class="cap">I plan both ✨</div></div>
+ </div>
+ <div style="margin-top:20px;background:var(--butter);border-radius:16px;padding:14px 22px;display:flex;gap:14px;align-items:center;transform:rotate(-.6deg)">
+  <span class="brush" style="font-size:40px;color:var(--rose)">!</span>
+  <p style="font-size:13px"><b>Please keep me in the loop.</b> If you change anything directly with Disney or Universal (dates, room, tickets), let me know so I can keep your plans and reminders up to date.</p>
+ </div>
+ <div class="foot"><span>Dream About Magic Vacations</span><span>4</span></div>
+</section>
+
+<!-- 5 COUNTDOWN -->
+<section class="pg" style="padding-top:54px">
+ <h2 class="kick">check it off as you go</h2>
+ <h1 class="big" style="font-size:68px">Your countdown checklist</h1>
+ <div style="font-size:12px;color:#7a6470;margin-top:8px">Write the dates in the boxes on the right. I'll remind you before each one.</div>
+ <div class="sec"><h3>Right after booking <span class="when">now</span></h3>
+  <div class="it"><span class="cb" data-c="c1"></span><span class="t">Download your park's official app (My Disney Experience, the Disneyland app or the Universal app) and create your account</span></div>
+  <div class="it"><span class="cb" data-c="c2"></span><span class="t">Link your reservation in the app with your confirmation number (I'll walk you through it)</span></div>
+  <div class="it"><span class="cb" data-c="c3"></span><span class="t">Save my number in your phone</span></div>
+  <div class="it"><span class="cb" data-c="c4"></span><span class="t">Tell me about celebrations, allergies or mobility needs so I can plan around them</span></div>
+ </div>
+ <div class="sec"><h3>Before your final payment <span class="when">months out</span></h3>
+  <div class="it"><span class="cb" data-c="c5"></span><span class="t">Make your final payment</span><span class="d">by <span class="fld" data-f="d_final"></span></span></div>
+  <div class="it"><span class="cb" data-c="c6"></span><span class="t">Ask me about travel protection options</span></div>
+  <div class="it"><span class="cb" data-c="c7"></span><span class="t">Book flights or transportation (not included unless it's on your confirmation)</span><span class="d">by <span class="fld" data-f="d_flights"></span></span></div>
+ </div>
+ <div class="sec"><h3>When booking windows open <span class="when">I'll text you</span></h3>
+  <div class="it"><span class="cb" data-c="c8"></span><span class="t">Dining reservations: let's pick your must-dos before they open</span><span class="d">on <span class="fld" data-f="d_dining"></span></span></div>
+  <div class="it"><span class="cb" data-c="c9"></span><span class="t">Ride extras (like Lightning Lane or Express Pass), if they're part of your plan</span><span class="d">on <span class="fld" data-f="d_rides"></span></span></div>
+  <div class="it"><span class="cb" data-c="c10"></span><span class="t">Special extras: character dining, tours, celebration add-ons</span><span class="d">on <span class="fld" data-f="d_extras"></span></span></div>
+ </div>
+ <div class="sec"><h3>1 to 2 weeks before <span class="when">almost there</span></h3>
+  <div class="it"><span class="cb" data-c="c11"></span><span class="t">Do online check-in in the app when it opens</span><span class="d">on <span class="fld" data-f="d_checkin"></span></span></div>
+  <div class="it"><span class="cb" data-c="c12"></span><span class="t">Make sure everyone's park tickets show up in the app</span></div>
+  <div class="it"><span class="cb" data-c="c13"></span><span class="t">Check the weather and park hours for your dates</span></div>
+  <div class="it"><span class="cb" data-c="c14"></span><span class="t">Start packing (use my packing list on page 7!)</span></div>
+ </div>
+ <div class="sec"><h3>The night before <span class="when">it's happening!</span></h3>
+  <div class="it"><span class="cb" data-c="c15"></span><span class="t">Charge your phones and portable chargers</span></div>
+  <div class="it"><span class="cb" data-c="c16"></span><span class="t">Plan your first morning: what time you're leaving and your first ride</span></div>
+  <div class="it"><span class="cb" data-c="c17"></span><span class="t">Get some sleep. Big day tomorrow! 💤</span></div>
+ </div>
+ <div class="foot"><span>Dream About Magic Vacations</span><span>5</span></div>
+</section>
+
+<!-- 6 TIPS -->
+<section class="pg">
+ <h2 class="kick">from someone who's done it a lot</h2>
+ <h1 class="big" style="font-size:72px">My first-timer tips</h1>
+ <div class="tips">
+  <div class="tip"><span class="n">1</span><b>Get there early</b><span>Arrive before the park opens. The first hour has the shortest lines of the day.</span></div>
+  <div class="tip"><span class="n">2</span><b>Take a midday break</b><span>Head back for a swim or a nap in the afternoon, then come back for the nighttime magic.</span></div>
+  <div class="tip"><span class="n">3</span><b>Order food in the app</b><span>Mobile ordering saves you from waiting in long lines at lunch.</span></div>
+  <div class="tip"><span class="n">4</span><b>Stay hydrated</b><span>Bring a refillable water bottle and drink often, even when it doesn't feel hot.</span></div>
+  <div class="tip"><span class="n">5</span><b>Wear broken-in shoes</b><span>You'll walk miles every day. Vacation is not the time for new shoes!</span></div>
+  <div class="tip"><span class="n">6</span><b>Little ones too short to ride?</b><span>Ask a cast or team member about Rider Switch (Disney) or Child Swap (Universal) so the grown-ups can take turns.</span></div>
+  <div class="tip"><span class="n">7</span><b>Don't try to do it all</b><span>Pick 3 must-dos per day. Everything else is a bonus.</span></div>
+  <div class="tip"><span class="n">8</span><b>Text me!</b><span>Long wait, ride down, change of plans? I'm here to help you pivot in real time.</span></div>
+ </div>
+ <div style="margin-top:26px;display:flex;gap:20px;align-items:center">
+  <div class="card" style="flex:1;background:var(--plum);color:#fff">
+   <div class="brush" style="font-size:38px;color:var(--pink)">My favorite tip?</div>
+   <p style="margin-top:6px;color:#fff">Slow down and look around. Some of the best moments are the little details you'd miss if you're rushing to the next ride.</p>
+  </div>
+ </div>
+ <span class="spark" style="right:80px;top:76px">✦</span>
+ <div class="foot"><span>Dream About Magic Vacations</span><span>6</span></div>
+</section>
+
+<!-- 7 PACKING -->
+<section class="pg" style="padding-top:56px">
+ <h2 class="kick">don't forget...</h2>
+ <h1 class="big" style="font-size:72px">Packing list</h1>
+ <div class="pack">
+  <div><h3>park bag</h3>
+   <div class="it"><span class="cb" data-c="p1"></span>Phone + portable charger + cable</div>
+   <div class="it"><span class="cb" data-c="p2"></span>Refillable water bottle</div>
+   <div class="it"><span class="cb" data-c="p3"></span>Sunscreen, sunglasses and a hat</div>
+   <div class="it"><span class="cb" data-c="p4"></span>Poncho (rain happens!)</div>
+   <div class="it"><span class="cb" data-c="p5"></span>Band-aids and pain reliever</div>
+   <div class="it"><span class="cb" data-c="p6"></span>Hand sanitizer and wipes</div>
+   <div class="it"><span class="cb" data-c="p7"></span>Snacks</div>
+   <div class="it"><span class="cb" data-c="p8"></span>Zip bags for phones on water rides</div>
+   <div class="it"><span class="cb" data-c="p9"></span>ID and payment card</div>
+  </div>
+  <div><h3>clothes</h3>
+   <div class="it"><span class="cb" data-c="p10"></span>2 pairs of comfy, broken-in shoes</div>
+   <div class="it"><span class="cb" data-c="p11"></span>Light, breathable outfits</div>
+   <div class="it"><span class="cb" data-c="p12"></span>A sweater or light jacket for evenings</div>
+   <div class="it"><span class="cb" data-c="p13"></span>Swimsuit</div>
+   <div class="it"><span class="cb" data-c="p14"></span>Extra socks</div>
+   <div class="it"><span class="cb" data-c="p15"></span>Pajamas</div>
+   <div class="it"><span class="cb" data-c="p16"></span>An outfit for a special dinner or photos</div>
+   <div class="it"><span class="cb" data-c="p17"></span>Ears and park spirit wear ✨</div>
+  </div>
+  <div><h3>for the kids</h3>
+   <div class="it"><span class="cb" data-c="p18"></span>Stroller (or plan to rent one)</div>
+   <div class="it"><span class="cb" data-c="p19"></span>A change of clothes in the park bag</div>
+   <div class="it"><span class="cb" data-c="p20"></span>Autograph book and a fat pen</div>
+   <div class="it"><span class="cb" data-c="p21"></span>Glow toys from home for night shows</div>
+   <div class="it"><span class="cb" data-c="p22"></span>Favorite snacks and comfort item</div>
+  </div>
+  <div><h3>before you leave home</h3>
+   <div class="it"><span class="cb" data-c="p23"></span>Logged in to the park app</div>
+   <div class="it"><span class="cb" data-c="p24"></span>Confirmation numbers saved</div>
+   <div class="it"><span class="cb" data-c="p25"></span>Medications</div>
+   <div class="it"><span class="cb" data-c="p26"></span>IDs (passports for international trips)</div>
+   <div class="it"><span class="cb" data-c="p27"></span>Chargers for everything</div>
+  </div>
+ </div>
+ <div style="margin-top:22px"><h3 class="hand" style="font-size:28px;color:var(--rose);border-bottom:2px dashed var(--pink);margin-bottom:6px">my extras</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 26px">
+   <div class="it"><span class="cb" data-c="x1"></span><span class="fld" data-f="extra1" style="flex:1;height:20px"></span></div>
+   <div class="it"><span class="cb" data-c="x2"></span><span class="fld" data-f="extra2" style="flex:1;height:20px"></span></div>
+   <div class="it"><span class="cb" data-c="x3"></span><span class="fld" data-f="extra3" style="flex:1;height:20px"></span></div>
+   <div class="it"><span class="cb" data-c="x4"></span><span class="fld" data-f="extra4" style="flex:1;height:20px"></span></div>
+  </div>
+ </div>
+ <div class="foot"><span>Dream About Magic Vacations</span><span>7</span></div>
+</section>
+
+<!-- 8 SHARE + REFER -->
+<section class="pg">
+ <h2 class="kick">one last thing...</h2>
+ <h1 class="big" style="font-size:72px">Share the magic</h1>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px">
+  <div class="card">
+   <div class="brush" style="font-size:34px;color:var(--rose)">📸 Tag me!</div>
+   <p style="margin-top:6px">I love seeing my families in the parks. Tag <b>@dreamaboutmagic05</b> in your stories and posts so I can cheer you on.</p>
+  </div>
+  <div class="card">
+   <div class="brush" style="font-size:34px;color:var(--rose)">⭐ Leave a review</div>
+   <p style="margin-top:6px">When you're home, a quick review on my Facebook page means the world to a small business like mine. It helps other families find me.</p>
+  </div>
+ </div>
+ <div style="margin-top:28px;background:var(--plum);border-radius:24px;padding:30px 34px;display:flex;gap:30px;align-items:center;color:#fff;position:relative">
+  <div style="flex:1">
+   <div class="hand" style="font-size:28px;color:var(--pink)">know someone dreaming of a trip?</div>
+   <div class="brush" style="font-size:50px;line-height:1;margin-top:4px">Send them my way!</div>
+   <p style="color:#fff;margin-top:12px">Friends and family pay the same as booking direct with Disney or Universal, and I'll take care of every detail. They can scan the code for a free quote. Ask them to write your name in the notes so I know who sent them! 💌</p>
+  </div>
+  <div style="background:#fff;border-radius:16px;padding:12px;flex:none;text-align:center">
+   <img src="img/qr.png" style="width:150px;display:block">
+   <div style="color:var(--plum);font-size:11px;font-weight:600;margin-top:6px">scan for a free quote</div>
+  </div>
+ </div>
+ <div style="text-align:center;margin-top:44px">
+  <h1 class="big" style="font-size:88px;display:inline-block;transform:rotate(-3deg)">Have a magical trip!</h1>
+  <img src="img/logo.png" style="width:130px;display:block;margin:20px auto 0">
+ </div>
+ <span class="spark" style="left:110px;bottom:170px">✦</span><span class="spark" style="right:110px;bottom:210px;font-size:20px">✦</span>
+ <div class="foot"><span>dreamaboutmagicvacations.com</span><span>@dreamaboutmagic05</span></div>
+</section>
+</body></html>
