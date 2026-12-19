@@ -11,4 +11,4 @@ fill the client's blanks, Save As "<client> Welcome Package.pdf" and email it. C
 
 Notes: no prices (so no disclaimer needed). Booking-window timing left as blanks on purpose (windows change; Emilio fills real dates).
 Referral section has no reward (reward still [CONFIRM] with Easy Mouse Trips; see 2026-12_client-growth-kit.md). Rider Switch (Disney)
-and Child Swap (Universal) are the official names. Photos: Emilio's own (BLT balcony, MK laptop, Hogwarts).
+and Child Swap (Universal) are the official names. Photos: Emilio's own (cover: sunny Cinderella Castle cropped from mk-castle-fantasmic-shirt, swapped 12/19; MK laptop; Hogwarts).

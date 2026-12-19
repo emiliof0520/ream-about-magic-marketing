@@ -5,7 +5,7 @@ The strategist pulls from here when planning. Newest first.
 ## Emilio's "keep for future posts" picks (re-sent 2026-12-19) — all already in the library
 - photos/mk-keys-to-the-kingdom-tour-emilio.jpg (story export, caption burned in: "This was such a beautiful experience 🥺 I really am the luckiest person in the world that I get to call this my job.") → "why I love my job" / behind-the-scenes post; Keys to the Kingdom tour explainer [CONFIRM tour details on disneyworld.disney.go.com].
 - photos/hs-mickey-waffles-vip-backpack-breakfast.jpg → VIP tour day "timestamps" carousel (style #3) or "best Disney breakfast" tip; crop the stranger at right.
-- photos/hs-rock-n-roller-coaster-guitar-night.jpg → Hollywood Studios night / Muppets coaster post; cover photo for a HS tips carousel.
+- photos/hs-rock-n-roller-coaster-guitar-night.jpg → SIMPLE single-photo post, no carousel (Emilio 12/19). Just the photo + a short caption.
 - photos/epcot-moonlight-magic-2026-ticket-spaceship-earth.jpg → DVC Moonlight Magic recap (with the Atta & Flik photo); "perks of DVC" angle [CONFIRM].
 - media-inbox/vip-tour/vip-merch-room-1.mov + -2.mov → "the secret store only VIP Tour guests can shop" reel (crop the burned-in caption on -2).
 - Combo idea: "a day on a Disney VIP Tour" reel/carousel = waffles breakfast → merch room → Keys to the Kingdom → RnRC at night.
