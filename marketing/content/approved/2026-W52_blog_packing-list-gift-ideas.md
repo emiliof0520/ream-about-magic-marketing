@@ -11,9 +11,9 @@ utm: ?utm_source=blog&utm_medium=organic&utm_campaign=2026w52-park-bag&utm_conte
 visuals: No product photos (Emilio 12/21: no time). Header = Emilio's own photo marketing/photos/hs-mickey-waffles-vip-backpack-breakfast.jpg (crop the stranger on the right). Products shown as text cards with a pink "Shop on Amazon" button. Never use Amazon/brand product photos (Associates terms).
 notes: |
   Links are Emilio's Amazon Associates links (tag=dreamaboutmag-20), used exactly as he sent them (12/21). Product names from Emilio; Amazon pages can't be read automatically (captcha), so no specs/prices beyond the product names.
-  Disclosure line required at the top. [CONFIRM Emilio's Associates account is approved before publishing.]
+  Disclosure line required at the top. Associates account active (Emilio confirmed 12/21).
   Park rules checked 12/21 on disneyworld.disney.go.com/park-rules/ and disneyland.disney.go.com/park-rules/: bags/backpacks/coolers larger than 24" x 15" x 18" are not allowed in the theme parks; FULL READ 12/21: folding chairs NOT allowed in any Disney theme park/water park/Disney Springs/Downtown Disney (folding stool DROPPED per Emilio 12/21). 'What NOT to bring' list taken only from those two pages (Prohibited Items + Attire sections); balloons/straws = Animal Kingdom only. Universal park-rules pages could not be read (JS-only / redirect loop) so no Universal list; [CONFIRM Universal rules if Emilio wants them added]. Universal: loose items not allowed on some rides (Stardust Racers, VelociCoaster, Hulk; checked 12/18 on universalorlando.com), lockers provided.
-  [CONFIRM] FuelRod unlimited swaps at Disney kiosks = Emilio's own experience; check fuelrod.com before publishing.
+  FuelRod swaps narrowed to Walt Disney World (Emilio 12/21; WDWNT Oct 2025).
   Brand-editor re-check 12/21: both Disney park-rules pages re-read; every list item matches. See "Brand-editor QA (2026-12-21)" at the bottom.
 qa: pass (brand-editor 2026-12-21; owner-approved content; [CONFIRM] items below are non-blocking except the Associates account)
 ---
@@ -50,7 +50,7 @@ These also make great gifts for anyone with a trip coming up. 🎁
 ## The 9 things in my park bag
 
 ### 1. FuelRod One USB-C Portable Charger Kit
-Your phone is your ticket, your map, your ride reservations and your camera, so a dead battery is a real problem. This is the one thing I never go to the parks without. The best part: **at the Disney parks, I just swap it at a FuelRod kiosk for a fully charged one, as many times as I want!** It comes with extra cables and adaptors, so it works with pretty much any phone.
+Your phone is your ticket, your map, your ride reservations and your camera, so a dead battery is a real problem. This is the one thing I never go to the parks without. The best part: **at Walt Disney World, I just swap it at a FuelRod kiosk for a fully charged one, as many times as I want!** It comes with extra cables and adaptors, so it works with pretty much any phone.
 **[Shop on Amazon](https://www.amazon.com/dp/B0D5RD7NNK?coliid=I238IBYUTLR7JF&colid=29LAFAYYZG975&th=1&linkCode=ll2&tag=dreamaboutmag-20&linkId=b118f4d2586c8ecd6222c75e50feef3d&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl)**
 
 ### 2. 2-Pack Portable Charger Power Bank (10000mAh, built-in cables)
@@ -189,6 +189,6 @@ Packing is the fun part. Let me handle the rest! I plan Disney and Universal vac
 4. Universal park rules list: not added because the pages couldn't be read. Add it only if Emilio wants it, once it has been checked on universalorlando.com / universalstudioshollywood.com.
 
 ## Owner to confirm
-- Associates account is approved and active (needed before publishing 12/23).
-- FuelRod free unlimited swaps: OK as "at the Disney parks", or narrow it to "at Walt Disney World"?
+- (Resolved 12/21) Associates account active, per Emilio.
+- (Resolved 12/21) FuelRod line narrowed to "at Walt Disney World", per Emilio.
 - FuelRod cables/adaptors and fan "rechargeable" match the products you linked.
