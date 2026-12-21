@@ -12,10 +12,13 @@
 - Creative: content/stories/ad-story/ad-story.jpg (boosted from Instagram stories)
 - Goal: Message you (Send message button) · Audience: saved "Disney & Universal", United States, 25+ (Advantage+ on, suggested 25–45)
 - Budget: $7/day × 5 days = $35 · Enhancements: asked Emilio to turn off · Review up to 24h, so it ends ~12/19–12/20
-- Results: [pending: reach, impressions, cost per message]
+- **Final results (screenshot 12/21, status Completed):** spend **$34.77** of $35 · 5 days · views 1,248 (1,236 from ad) · reach 900 (889 from ad) · **5 messaging conversations started · $6.95 per conversation** · profile visits 8 (6 from ad) · follows 1 · exits 4. Audience 85% women / 14.8% men; ages mostly 25–34 and 35–44 (45+ small).
+- The 5 conversations match the 5 leads logged 12/16–12/17: L-20261216-01 (@islandpride2026, WDW + Universal), L-20261216-02 (WDW Dec 26–30, quoted $2,485.14 All-Star Music), L-20261217-03 (military question), L-20261217-04 (FB "Ad Inquiry", Paris), L-20261217-05 (FB "Ad Inquiry", DLP April 2028, party of 4). So the boost ran on Facebook too.
+- Real quote requests: 3 with a destination + dates/party (02, 04, 05); 2 still qualifying (01, 03). Bookings: 0 so far (02 is over budget; 05 is 2028).
+- Verdict: **keep testing.** ~$7 per lead is cheap for a travel agency; one booked package pays for many tests. The audience the ad found (women 25–44) matches the First-Timer Family persona.
 - 12/16 (day 3): **1 message** from the ad (@islandpride2026, Orlando parks: Hollywood Studios, maybe Epcot, + Universal). Logged as lead L-20261216-01, replied same night.
 - 12/16: **2nd message**, a story reply "Interested" (lead L-20261216-02).
-- Next: same settings for 5 days with the Universal-only story (ad-story-universal.jpg), add Harry Potter + Super Nintendo World interests. Keep whichever brings more quote requests.
+- Next: same settings for 5 days with the Universal-only story (ad-story-universal.jpg), add Harry Potter + Super Nintendo World interests. Keep whichever brings more quote requests. Compare on cost per conversation ($6.95 to beat) and real quote requests (3 to beat). Suggested start Sat 12/26 (after Christmas, into the January booking rush).
 
 ## 2026-W51 Tue 12/15 · Disneyland Paris night show reel (IG, 33s), checked 12/16 7:31 PM-ish screenshot (~14h after posting)
 | Views | Viewers | Likes | Comments | Reposts | Shares | Saves | Follows | Profile visits | Avg watch |

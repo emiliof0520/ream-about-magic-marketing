@@ -74,3 +74,9 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - **Keep:** night show / castle footage with the audience-vote hook. It is our best reel so far (915 views, ~5× typical, 97% non-followers). Likes, shares and saves all beat our average.
 - **Fix:** about half of viewers leave by second 3, and only ~15% are left at 10s, but the reel is 33s. Cut show reels to 10–15s with the wow shot in the first second.
 - **Fix:** 0 comments and 1 profile visit from 915 views. People like it but don't act. Every reel needs the spoken + on-screen "Comment QUOTE" CTA (rule added 12/15; this reel was posted before the rule).
+
+## 2026-12-21 · Paid story ad test #1 (Disney + Universal promo story)
+- KEEP: Boosting the promo story with the "Send message" goal works: $34.77 → 5 conversations ($6.95 each) → 5 logged leads, 3 real quote requests in 5 days. The boost also ran on Facebook ("Ad Inquiry" label).
+- LEARN: The ad reached mostly women 25–44 (85% women), the First-Timer Family persona. Write ad creatives and replies for moms planning family trips.
+- LEARN: Lead quality varies: last-minute budget trips (Dec 26–30, under $2k) and trips 2 years out. Qualify fast (dates, party, budget) in the first reply.
+- TEST next: Universal-only story, same settings, start 12/26. Compare cost per conversation + real quote requests.
