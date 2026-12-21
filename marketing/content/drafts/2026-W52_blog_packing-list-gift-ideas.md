@@ -15,7 +15,7 @@ notes: Emilio is sending 7 Amazon products (his Associates links, tag=dreamabout
 ## Products from Emilio (Amazon Associates links)
 1. **FuelRod One USB-C Portable Charger Kit** (extra cables & adaptors; you can swap it for a charged rod at FuelRod kiosks)
    Link: https://www.amazon.com/dp/B0D5RD7NNK?coliid=I238IBYUTLR7JF&colid=29LAFAYYZG975&th=1&linkCode=ll2&tag=dreamaboutmag-20&linkId=b118f4d2586c8ecd6222c75e50feef3d&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl
-   Why Emilio loves it: [ask Emilio]
+   Why Emilio loves it (his words, 12/21): he uses it himself; at the Disney parks you can swap it at FuelRod kiosks as many times as you want for a fully charged one. [CONFIRM swap policy on fuelrod.com or a Disney page before publishing; keep it in his first-person voice.]
 2. 
 3. 
 4. 
