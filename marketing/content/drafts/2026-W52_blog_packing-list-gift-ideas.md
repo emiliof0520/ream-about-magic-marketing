@@ -8,7 +8,7 @@ status: draft
 publish_on: [CONFIRM with Emilio; was Mon 12/21]
 cta: Free quote form; save the packing list
 utm: ?utm_source=blog&utm_medium=organic&utm_campaign=2026w52-packing
-visuals: TBD
+visuals: No product photos (Emilio 12/21: no time). Header = one of his park photos from the library; products shown as text cards with a "Shop on Amazon" button. Never use Amazon/brand product photos (Associates terms).
 notes: Emilio is sending 7 Amazon products (his Associates links, tag=dreamaboutmag-20) + his packing must-haves. Use his links exactly as sent. Disclosure required at top: "As an Amazon Associate I earn from qualifying purchases." [CONFIRM Associates account is approved before publishing]. Amazon product pages can't be read automatically (captcha), so product names/details come from Emilio only; no prices.
 ---
 
