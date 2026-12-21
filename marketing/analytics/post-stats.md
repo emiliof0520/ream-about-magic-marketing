@@ -18,7 +18,7 @@
 - Verdict: **keep testing.** ~$7 per lead is cheap for a travel agency; one booked package pays for many tests. The audience the ad found (women 25–44) matches the First-Timer Family persona.
 - 12/16 (day 3): **1 message** from the ad (@islandpride2026, Orlando parks: Hollywood Studios, maybe Epcot, + Universal). Logged as lead L-20261216-01, replied same night.
 - 12/16: **2nd message**, a story reply "Interested" (lead L-20261216-02).
-- Next: same settings for 5 days with the Universal-only story (ad-story-universal.jpg), add Harry Potter + Super Nintendo World interests. Keep whichever brings more quote requests. Compare on cost per conversation ($6.95 to beat) and real quote requests (3 to beat). Suggested start Sat 12/26 (after Christmas, into the January booking rush).
+- Next: same settings for 5 days with the Universal-only story (ad-story-universal.jpg), add Harry Potter + Super Nintendo World interests. Keep whichever brings more quote requests. Compare on cost per conversation ($6.95 to beat) and real quote requests (3 to beat). Start Sat 12/26 (approved by Emilio 12/21; reminder set for 12/26 10 AM ET).
 
 ## 2026-W51 Tue 12/15 · Disneyland Paris night show reel (IG, 33s), checked 12/16 7:31 PM-ish screenshot (~14h after posting)
 | Views | Viewers | Likes | Comments | Reposts | Shares | Saves | Follows | Profile visits | Avg watch |
