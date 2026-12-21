@@ -12,7 +12,7 @@ visuals: No product photos (Emilio 12/21: no time). Header = Emilio's own photo 
 notes: |
   Links are Emilio's Amazon Associates links (tag=dreamaboutmag-20), used exactly as he sent them (12/21). Product names from Emilio; Amazon pages can't be read automatically (captcha), so no specs/prices beyond the product names.
   Disclosure line required at the top. [CONFIRM Emilio's Associates account is approved before publishing.]
-  Park rules checked 12/21 on disneyworld.disney.go.com/park-rules/ and disneyland.disney.go.com/park-rules/: bags/backpacks/coolers larger than 24" x 15" x 18" are not allowed in the theme parks; FULL READ 12/21: folding chairs NOT allowed in any Disney theme park/water park/Disney Springs/Downtown Disney (stool copy reframed for outside the parks). 'What NOT to bring' list taken only from those two pages (Prohibited Items + Attire sections); balloons/straws = Animal Kingdom only. Universal park-rules pages could not be read (JS-only / redirect loop) so no Universal list; [CONFIRM Universal rules if Emilio wants them added]. Universal: loose items not allowed on some rides (Stardust Racers, VelociCoaster, Hulk; checked 12/18 on universalorlando.com), lockers provided.
+  Park rules checked 12/21 on disneyworld.disney.go.com/park-rules/ and disneyland.disney.go.com/park-rules/: bags/backpacks/coolers larger than 24" x 15" x 18" are not allowed in the theme parks; FULL READ 12/21: folding chairs NOT allowed in any Disney theme park/water park/Disney Springs/Downtown Disney (folding stool DROPPED per Emilio 12/21). 'What NOT to bring' list taken only from those two pages (Prohibited Items + Attire sections); balloons/straws = Animal Kingdom only. Universal park-rules pages could not be read (JS-only / redirect loop) so no Universal list; [CONFIRM Universal rules if Emilio wants them added]. Universal: loose items not allowed on some rides (Stardust Racers, VelociCoaster, Hulk; checked 12/18 on universalorlando.com), lockers provided.
   [CONFIRM] FuelRod unlimited swaps at Disney kiosks = Emilio's own experience; check fuelrod.com before publishing.
 ---
 
@@ -20,7 +20,7 @@ notes: |
 
 *As an Amazon Associate I earn from qualifying purchases.*
 
-After a lot of park days at Disney and Universal, I've learned that a great day isn't about packing *everything*. It's about packing the **right** things. Here are the 10 things I actually use, and the one rule I tell every family I plan for:
+After a lot of park days at Disney and Universal, I've learned that a great day isn't about packing *everything*. It's about packing the **right** things. Here are the 9 things I actually use, and the one rule I tell every family I plan for:
 
 > **Don't carry a super heavy bag all day.** You'll walk miles. A light bag means happier shoulders, faster security lines and more energy for the fireworks. ✨
 
@@ -60,12 +60,7 @@ Long outdoor lines in the summer heat? This little fan is a lifesaver. It's rech
 Staying hydrated is the #1 way to keep your energy up all day. I love these because they **squish down flat when they're empty**, so they don't take up space or add weight like a big bottle does. Refill them throughout the day and roll them up when you're done.
 **[Shop on Amazon](https://www.amazon.com/SWIFTER-Collapsible-Handheld-Leakproof-Hydration/dp/B0D63MZQ97?crid=1NEV645PTFUKR&dib=eyJ2IjoiMSJ9.hHUKijss7Iba30ZyBIgndU07FqL8LdQlQdpkCY91pTgdUa95zThoGbGZlzuA1T_yef5PsDvwoyHhcgKDQbHGyhKXjLto_V8anmc1ASmiQRT2P86HZOIEB1C8JxvbLeVS7u-dhEZRHGFYVpAMBzNUYf9BcgeO0AaXbilpB-ttoTre9TwAjsxAqH31vLLwc1SiQ8Pv_5ciT_AFDA88WHAPF9-SnVpYKNe8amrVNQFIBm3jXwPO1xqcd5WsbCmA537UZujZOKYGuvvJHkAHmB9siIUXkSSzG8CqzYieyRgH49c.aAgatfS75FiwmexBqy8liOMKPUYS7MT-rg1CJEPsdoo&dib_tag=se&keywords=water%2Bbottle%2Bfor%2Btheme%2Bparks&qid=1797878540&s=sporting-goods&sprefix=water%2Bbottle%2Bfor%2Btheme%2Bpark%2Csporting%2C188&sr=1-8&th=1&linkCode=ll2&tag=dreamaboutmag-20&linkId=958f7ffefa4a11a6573707870fc1e7fe&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl)**
 
-## 🪑 9. Lightweight Folding Stool [CONFIRM with Emilio: keep, reframe or drop]
-<!-- Disney park rules (checked 12/21) say folding chairs are not allowed in any Disney theme park, water park, Disney Springs or Downtown Disney. A folding stool could be treated the same at bag check, so this copy does NOT suggest bringing it into the Disney parks. -->
-This one is for the waiting that happens *outside* the parks: long airport lines, cruise check-in, outdoor events and the hotel bus stop after a long day. It's sturdy, folds flat, and your legs will thank you. Heads up: Disney doesn't allow folding chairs in its theme parks, so leave this one at the hotel on park days.
-**[Shop on Amazon](https://www.amazon.com/dp/B083945P76?coliid=I1CJXLBM35RG3B&colid=DAKCH5GGT0WF&th=1&linkCode=ll2&tag=dreamaboutmag-20&linkId=c4147ecbd1dbc4eb6fb2b34ed5ae4666&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl)**
-
-## 🎒 10. Loungefly Minnie Mouse Checkered Mini Backpack
+## 🎒 9. Loungefly Minnie Mouse Checkered Mini Backpack
 This is the cute one! 🖤🤍 Just so you know, it's a **mini** backpack, so it holds the essentials, not the whole list above. You're more than welcome to use any backpack you love. The important thing is that it's **light and comfortable**, so you're not carrying a super heavy bag all day long. Tip: at Universal, some rides don't allow loose items and you'll use a locker, so a small bag makes that a lot easier.
 **[Shop on Amazon](https://www.amazon.com/Loungefly-Minnie-Checkered-Texture-Backpack/dp/B0D5SFNZL3?crid=3RLSO7CD72U2Y&dib=eyJ2IjoiMSJ9.tc42zSmTvvOc1RvnoUuwCQ5a6C2fICVuT9sSxGR9C9kgfQvrlro_Y-B9kBcL3-UsRndYCSmxo3UzgUFhu48335XD3_Ir53WZD0RuDH87B0360J_xPLyxYGpEVtuwTRhomH2A3dOmWBPoDJKDJxhhm_T4WBfiOQS-IphosP8CWQANN5gp1mxRr-eoqT9NxKm4diSMGkxx_zZY1jXym2-f17zuon2ZZRyMc-L3sIpr3w262iq5SDQHYULYl2hxWiBl5COLfBIoFiO2i40czf7DtyiifLvm57TcptRbcXp87ms.KRFjiKSxNnOgT_PUeGxzpw9dKrWE3HW2zQZLISXBm8M&dib_tag=se&keywords=disney+backpack&qid=1797878625&s=sporting-goods&sprefix=disney+backpack%2Csporting%2C222&sr=1-7&linkCode=ll2&tag=dreamaboutmag-20&linkId=b57095395e0c3764b2e9d55052e2afe4&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl)**
 
