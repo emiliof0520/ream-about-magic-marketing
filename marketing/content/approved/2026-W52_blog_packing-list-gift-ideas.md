@@ -15,7 +15,7 @@ notes: |
   Park rules checked 12/21 on disneyworld.disney.go.com/park-rules/ and disneyland.disney.go.com/park-rules/: bags/backpacks/coolers larger than 24" x 15" x 18" are not allowed in the theme parks; FULL READ 12/21: folding chairs NOT allowed in any Disney theme park/water park/Disney Springs/Downtown Disney (folding stool DROPPED per Emilio 12/21). 'What NOT to bring' list taken only from those two pages (Prohibited Items + Attire sections); balloons/straws = Animal Kingdom only. Universal park-rules pages could not be read (JS-only / redirect loop) so no Universal list; [CONFIRM Universal rules if Emilio wants them added]. Universal: loose items not allowed on some rides (Stardust Racers, VelociCoaster, Hulk; checked 12/18 on universalorlando.com), lockers provided.
   FuelRod swaps narrowed to Walt Disney World (Emilio 12/21; WDWNT Oct 2025).
   Brand-editor re-check 12/21: both Disney park-rules pages re-read; every list item matches.
-  Publisher 12/21: Wix Blog DRAFT created (id 6b1efd1a-c876-430d-b0a0-972a386fd9bc, slug disney-universal-park-bag-essentials, SEO title/meta + FAQPage JSON-LD set, 9 Amazon links verified byte-for-byte, open in new tab, rel nofollow+sponsored). NOT scheduled: Wix Blog API has no schedule call (scheduledPublishDate is read-only). Header image NOT attached yet: upload host blocked from this session; cropped files ready at marketing/photos/hs-mickey-waffles-vip-backpack-breakfast_blog-header-1600x900.jpg (and _blog-share-1200x630.jpg). Go live Wed 2026-12-23 ~10:00 ET. See "Brand-editor QA (2026-12-21)" at the bottom.
+  Publisher 12/21: Wix Blog DRAFT created (id 6b1efd1a-c876-430d-b0a0-972a386fd9bc, slug disney-universal-park-bag-essentials, SEO title/meta + FAQPage JSON-LD set, 9 Amazon links verified byte-for-byte, open in new tab, rel nofollow+sponsored). NOT scheduled: Wix Blog API has no schedule call (scheduledPublishDate is read-only). Cover set 12/21 to the owner-approved designed header (marketing/content/posts/2026-W52_blog-park-bag-header/blog-header-1600x900.jpg; Wix media ae51ac_1e23a2265ede4322b6bf8130abde7c13~mv2.jpg; alt "What's in my park bag: Mickey waffles and my Loungefly mini backpack at Disney's Hollywood Studios"). Go live Wed 2026-12-23 ~10:00 ET. See "Brand-editor QA (2026-12-21)" at the bottom.
 qa: pass (brand-editor 2026-12-21; owner-approved content; [CONFIRM] items below are non-blocking except the Associates account)
 ---
 
@@ -186,10 +186,10 @@ Packing is the fun part. Let me handle the rest! I plan Disney and Universal vac
 **Still [CONFIRM]**
 1. **Amazon Associates account approved (blocking for publish).** Brief §9 has the Store ID. Confirm the account is active before 12/23.
 2. **FuelRod "swap as many times as I want at the Disney parks"** is Emilio's own experience. The latest coverage (WDWNT, Oct 2025) supports free swaps at Walt Disney World. Disneyland is unverified, and so is anything in 2026. Check fuelrod.com or kiosk signage, or change it to "at Walt Disney World".
-3. Product details not in the product names, unverified because Amazon pages can't be read: FuelRod "comes with extra cables and adaptors… works with pretty much any phone"; fan "rechargeable". Emilio to confirm they match his items.
+3. (Resolved 12/21) FuelRod cables/adaptors and fan "rechargeable" are in the full product names Emilio sent ("…with an Extra Set of Cables & Adaptors, Compatible with All Tablets, Smart Phones…"; "…4000mAh Rechargeable Mini Personal Hand Fan").
 4. Universal park rules list: not added because the pages couldn't be read. Add it only if Emilio wants it, once it has been checked on universalorlando.com / universalstudioshollywood.com.
 
 ## Owner to confirm
 - (Resolved 12/21) Associates account active, per Emilio.
 - (Resolved 12/21) FuelRod line narrowed to "at Walt Disney World", per Emilio.
-- FuelRod cables/adaptors and fan "rechargeable" match the products you linked.
+- (Resolved 12/21) FuelRod cables/adaptors and fan "rechargeable": both are in the product names Emilio sent.
