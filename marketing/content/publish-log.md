@@ -24,3 +24,4 @@
 | 2026-12-20 | 2026-W49_instagram_kevin-review | Instagram + Facebook (review graphic, Kevin's photo) | approved 12/10; Emilio posts; heads-up to Kevin, tag only if he agrees | approved | Emilio |
 | 2026-12-14 | 2026-W51_instagram_disneyland-winter-offer | Instagram carousel (4 slides) + Facebook + 3 stories (poll, link sticker) | approved 12/10; Emilio posts; DM yes/maybe voters, log leads | approved | Emilio |
 | 2027-W02_instagram_wdw-trip-for-2-cost | instagram | early Jan 2027 [date TBD] | approved 12/12 | taxes CONFIRM |
+| 2026-12-21 | 2026-W52_blog_packing-list-gift-ideas | Wix Blog (Magic Journal) | Wix draft id 6b1efd1a-c876-430d-b0a0-972a386fd9bc; goes live at https://www.dreamaboutmagicvacations.com/post.html?slug=disney-universal-park-bag-essentials on Wed 2026-12-23 ~10:00 ET (manual publish; header photo still to attach) | draft | Emilio |

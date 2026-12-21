@@ -14,7 +14,8 @@ notes: |
   Disclosure line required at the top. Associates account active (Emilio confirmed 12/21).
   Park rules checked 12/21 on disneyworld.disney.go.com/park-rules/ and disneyland.disney.go.com/park-rules/: bags/backpacks/coolers larger than 24" x 15" x 18" are not allowed in the theme parks; FULL READ 12/21: folding chairs NOT allowed in any Disney theme park/water park/Disney Springs/Downtown Disney (folding stool DROPPED per Emilio 12/21). 'What NOT to bring' list taken only from those two pages (Prohibited Items + Attire sections); balloons/straws = Animal Kingdom only. Universal park-rules pages could not be read (JS-only / redirect loop) so no Universal list; [CONFIRM Universal rules if Emilio wants them added]. Universal: loose items not allowed on some rides (Stardust Racers, VelociCoaster, Hulk; checked 12/18 on universalorlando.com), lockers provided.
   FuelRod swaps narrowed to Walt Disney World (Emilio 12/21; WDWNT Oct 2025).
-  Brand-editor re-check 12/21: both Disney park-rules pages re-read; every list item matches. See "Brand-editor QA (2026-12-21)" at the bottom.
+  Brand-editor re-check 12/21: both Disney park-rules pages re-read; every list item matches.
+  Publisher 12/21: Wix Blog DRAFT created (id 6b1efd1a-c876-430d-b0a0-972a386fd9bc, slug disney-universal-park-bag-essentials, SEO title/meta + FAQPage JSON-LD set, 9 Amazon links verified byte-for-byte, open in new tab, rel nofollow+sponsored). NOT scheduled: Wix Blog API has no schedule call (scheduledPublishDate is read-only). Header image NOT attached yet: upload host blocked from this session; cropped files ready at marketing/photos/hs-mickey-waffles-vip-backpack-breakfast_blog-header-1600x900.jpg (and _blog-share-1200x630.jpg). Go live Wed 2026-12-23 ~10:00 ET. See "Brand-editor QA (2026-12-21)" at the bottom.
 qa: pass (brand-editor 2026-12-21; owner-approved content; [CONFIRM] items below are non-blocking except the Associates account)
 ---
 
