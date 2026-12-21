@@ -31,13 +31,6 @@
    "short": "Water taxi reel"
   },
   {
-   "date": "2026-12-19",
-   "status": "ready",
-   "title": "Bay Lake Tower 3-bedroom villa room tour",
-   "where": "TikTok + IG",
-   "short": "BLT villa tour"
-  },
-  {
    "date": "2026-12-20",
    "status": "posted",
    "title": "Disneyland Paris turns 35! news carousel",
@@ -53,10 +46,10 @@
   },
   {
    "date": "2026-12-22",
-   "status": "making",
-   "title": "Bistrot Chez Rémy reel",
-   "where": "IG Reel + TikTok",
-   "short": "Chez Rémy reel"
+   "status": "ready",
+   "title": "Bay Lake Tower 3-bedroom villa room tour",
+   "where": "TikTok + IG",
+   "short": "BLT villa tour"
   },
   {
    "date": "2026-12-23",
@@ -106,6 +99,13 @@
    "title": "Newport Bay Club room tour",
    "where": "IG Reel + TikTok",
    "short": "Newport Bay room tour"
+  },
+  {
+   "date": "2026-12-30",
+   "status": "you",
+   "title": "Bistrot Chez Rémy reel",
+   "where": "IG Reel + TikTok",
+   "short": "Chez Rémy reel"
   }
  ]
 }
