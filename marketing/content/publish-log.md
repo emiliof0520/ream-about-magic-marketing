@@ -25,3 +25,5 @@
 | 2026-12-14 | 2026-W51_instagram_disneyland-winter-offer | Instagram carousel (4 slides) + Facebook + 3 stories (poll, link sticker) | approved 12/10; Emilio posts; DM yes/maybe voters, log leads | approved | Emilio |
 | 2027-W02_instagram_wdw-trip-for-2-cost | instagram | early Jan 2027 [date TBD] | approved 12/12 | taxes CONFIRM |
 | 2026-12-21 | 2026-W52_blog_packing-list-gift-ideas | Wix Blog (Magic Journal) | Wix draft id 6b1efd1a-c876-430d-b0a0-972a386fd9bc; goes live at https://www.dreamaboutmagicvacations.com/post.html?slug=disney-universal-park-bag-essentials on Wed 2026-12-23 ~10:00 ET (manual publish; cover = designed header marketing/content/posts/2026-W52_blog-park-bag-header/blog-header-1600x900.jpg, Wix media ae51ac_bfb516492394475f970999b89d8ccc13~mv2.jpg, revised v2 with full backpack, set 12/21) | draft | Emilio |
+| 2026-12-21 | 2026-W52_tiktok_fireworks-go-the-distance | TikTok (kinetic lyrics, cover v2), 6 PM | posted by Emilio | published | Emilio |
+| 2026-12-21 | Jack-Jack's Num Num Cookies carousel | Instagram carousel (6 slides), 7 PM | posted by Emilio | published | Emilio |

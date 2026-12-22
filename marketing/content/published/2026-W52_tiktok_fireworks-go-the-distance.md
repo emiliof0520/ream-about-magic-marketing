@@ -4,7 +4,7 @@ channel: tiktok
 goal: awareness
 persona: TODO (Disney fans 25-34)
 offer: none
-status: approved
+status: published
 publish_on: 2026-12-21
 cta: Comment QUOTE for a free trip quote; follow for more
 utm: none (TikTok)

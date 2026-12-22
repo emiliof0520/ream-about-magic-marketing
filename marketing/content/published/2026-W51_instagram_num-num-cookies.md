@@ -4,7 +4,7 @@ channel: instagram
 goal: awareness
 persona: [CONFIRM: Disney-loving family planner]
 offer: none
-status: approved
+status: published
 publish_on: 2026-12-21
 cta: Save the recipe; send dates for a free quote (link in bio)
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=2026-W51_num-num-cookies
