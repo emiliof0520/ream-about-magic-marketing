@@ -150,6 +150,9 @@ Rules: never two sales posts back to back; never repeat the same message or same
 - Universal-specific rules to keep accurate: **Universal bookings cannot be transferred** to Emilio; Emilio is a Universal Authorized Retailer. Check hours, events and dates on universalorlando.com / universalstudioshollywood.com and cite them.
 - The growth analyst tracks Disney vs Universal reach, quotes and bookings separately each week.
 
+## 11b. Carousel length (Emilio, 2026-12-22)
+- **Max 4–5 slides per carousel.** "People stop swiping after 3–4." Cover + 2–3 content slides + CTA slide. If a topic has more, split it into a Part 1 / Part 2 or move the extras to the caption or stories.
+
 ## 12. Reel house style (approved by Emilio 2026-11-28)
 Editorial look, based on the BoardWalk Grand Villa reel (marketing/content/reels/boardwalk-build-editorial.py):
 - Opening title: bold white Poppins line + pink Fraunces italic line, top-left.
