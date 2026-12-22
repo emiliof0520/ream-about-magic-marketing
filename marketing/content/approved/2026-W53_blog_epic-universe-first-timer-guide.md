@@ -5,6 +5,7 @@ goal: lead
 persona: Disney + Universal combo families / Thrill Seeker
 offer: Universal Orlando vacation package (free quote)
 status: approved
+qa: pass (brand-editor 2026-12-22)
 publish_on: 2026-12-28
 cta: Get a free Universal quote (quote form on the site)
 utm: ?utm_source=blog&utm_medium=organic&utm_campaign=2026w53-epic-guide&utm_content=blog-epic-cta
@@ -16,6 +17,8 @@ notes: |
   Names checked: land "The Wizarding World of Harry Potter – Ministry of Magic", ride "Harry Potter and the Battle at the Ministry" (universalorlando.com page title; Comcast press release https://corporate.comcast.com/press/releases/universal-orlando-resort-first-look-harry-potter-and-the-battle-at-the-ministry-universal-epic-universe). Show "The Untrainable Dragon", ~20 min (universalorlando.com/web/en/us/things-to-do/shows/the-untrainable-dragon). Opening date May 22, 2025.
   Tickets: 3+ day park-to-park tickets include Epic (FOX 35: https://www.fox35orlando.com/news/universal-orlando-rolls-out-new-multi-day-options-epic-universe; Undercover Tourist guide: https://www.undercovertourist.com/blog/guide-universal-epic-universe-tickets/). Shorter tickets give Epic as one separate day. universalorlando.com is JS-only and could not be read here. [CONFIRM Emilio: ticket wording matches what you see in your booking system for 2027.] No prices quoted on purpose.
   Hotels: Helios Grand = the hotel inside Epic Universe with its own entrance; Stella Nova + Terra Luna = nearby value hotels. [CONFIRM Emilio: OK to describe them this way.]
+  WIX DRAFT (publisher 2026-12-22): draft id fe9f004c-c621-4d11-ac9b-f7d6a6c12cc2, status UNPUBLISHED (not published). Slug epic-universe-first-timer-guide, SEO title + meta description set, excerpt = meta description, no blog category (site has none). Goes live Mon 2026-12-28, manual publish after owner OK.
+  Wix media ids: cover blog-header-1600x900.jpg (re-rendered 12/22 13:45 version) = ae51ac_f64c8396080446bb86107970b8a5ea05~mv2.jpg · intro portal-toothless-shirt.jpg (replaces EP013 per owner) = ae51ac_849b39ced17d4530839e699cb7044d72~mv2.jpg · EP163 Paris night = ae51ac_e7c0e7a0cfa04001af7bcf2742a0528a~mv2.jpg · EP077 Hiccup + Toothless = ae51ac_d8a99e1160ea4f3b8098b5f67ff0ef84~mv2.jpg · EP168 Helios Grand night = ae51ac_af08724beb8c49d69d2323d046f5e855~mv2.jpg · EP025 Stella Nova = ae51ac_8ffd690d3a7c4beea2a50403acedb0c0~mv2.jpg
 ---
 
 # Epic Universe for First-Timers: How Many Days, Which Tickets & My Tips From Inside
@@ -83,3 +86,4 @@ Whether it's your first Universal trip or you're adding Epic to a Disney vacatio
 
 ---
 *Prices are per person, subject to availability, and not final until your booking is confirmed.*
+*Booking through Easy Mouse Trips. Disney and Universal names are trademarks of their respective owners.*
