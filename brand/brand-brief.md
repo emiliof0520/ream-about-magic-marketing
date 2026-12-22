@@ -9,7 +9,7 @@
 - **Planner / owner:** Emilio Fuller (one-person brand, written in first person: "I plan…")
 - **Website:** https://www.dreamaboutmagicvacations.com (custom-coded site hosted on Wix, Premium plan; Wix Blog, Wix Forms, Invoices, Payments installed)
 - **Based in / sells to:** US-based home business, no public address (site set to America/New_York). Sells to US travellers nationwide. TODO: home state (for Seller of Travel rules)
-- **Languages we market in:** English. Target market is **American customers**. Emilio speaks Spanish (offer it as a service, e.g. "Hablo español" on the site, but don't target Spanish-language campaigns for now).
+- **Languages we market in:** English. Target market is **American customers**. **Why (Emilio, 12/22/2026):** Emilio *can* book clients from other countries, but the agency keeps that to a minimum. If most of an agency's market is outside the US, Disney can classify it as an "international" agency, which means higher prices. Keeping a US market keeps the same prices as booking with Disney directly. So: all ads target the US only, content is written for US families, and we never chase non-US followers (no follow-for-follow, no Spanish-language campaigns). Emilio speaks Spanish (offer it as a service, e.g. "Hablo español" on the site, but don't target Spanish-language campaigns for now).
 - **Type:** Disney & Universal specialist travel advisor, booking through host agency **Easy Mouse Trips**
 - **Tagline:** "You dream it. I plan every sparkle."
 - **What makes us different (USPs):**
