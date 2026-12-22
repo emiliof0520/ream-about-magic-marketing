@@ -4,12 +4,12 @@ channel: instagram
 goal: engagement
 persona: First-Timer Family
 offer: none
-status: designed
+status: approved
 publish_on: 2027-01-07
 cta: Comment QUOTE for a free quote
 utm: none (Instagram comment CTA)
 visuals: marketing/content/carousels/2027-W01_swipe-to-defrost/slide-1.jpg, slide-2.jpg, slide-3.jpg (3 slides, 4:5). Emilio's own photo photos/mk-castle-fantasmic-shirt-emilio.jpg (Emilio on slide 3 only). House title style.
-notes: Trend format "swipe to defrost" from Emilio's 12/9 inspo; Emilio picked it for Jan 7 on 12/22. No prices, no claims.
+notes: APPROVED by Emilio 12/22. Trend format "swipe to defrost" from Emilio's 12/9 inspo; Emilio picked it for Jan 7 on 12/22. No prices, no claims.
 ---
 
 ## Slides
