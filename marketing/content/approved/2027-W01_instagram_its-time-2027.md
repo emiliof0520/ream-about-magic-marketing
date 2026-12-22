@@ -4,12 +4,12 @@ channel: instagram
 goal: lead
 persona: First-Timer Family
 offer: none
-status: designed
+status: approved
 publish_on: 2027-01-01
 cta: Comment QUOTE for a free quote
 utm: none (Instagram comment CTA)
 visuals: marketing/content/carousels/2027-W01_its-time-2027/slide-1..5.jpg (5-slide seamless panorama, 4:5, pink cutting mat). Photos: Emilio's own (MK castle crop from welcome package, Hogwarts, Tree of Life, Epic Universe entrance). Disney 3 / Universal 2 polaroid split incl. Epic + Hogwarts.
-notes: Trend format "It's tiiiime" from Emilio's 12/9 inspo (Jan 1–5 booking season). Plan approved 12/22. No prices, no deals claimed.
+notes: APPROVED by Emilio 12/22. Trend format "It's tiiiime" from Emilio's 12/9 inspo (Jan 1–5 booking season). Plan approved 12/22. No prices, no deals claimed.
 ---
 
 ## Slides (one long panorama)
