@@ -4,12 +4,12 @@ channel: instagram
 goal: engagement
 persona: First-Timer Family
 offer: none
-status: designed
+status: approved
 publish_on: 2027-01-03
 cta: Comment QUOTE for a free quote
 utm: none
-visuals: marketing/content/posts/2027-W01_rnrc-night/rnrc-designed.jpg (light design, recommended) or rnrc-plain.jpg (photo only). Emilio's own photo photos/hs-rock-n-roller-coaster-guitar-night.jpg, 4:5. Single photo, no carousel (Emilio 12/19).
-notes: The photo shows the older "Starring Aerosmith" sign; the ride has been re-themed to The Muppets, so the caption doesn't name the band or claim what the ride is like today. No ride-status claims.
+visuals: marketing/content/posts/2027-W01_rnrc-night/rnrc-designed.jpg (light design; Emilio picked it 12/22). Emilio's own photo photos/hs-rock-n-roller-coaster-guitar-night.jpg, 4:5. Single photo, no carousel.
+notes: APPROVED by Emilio 12/22 (designed version). The photo shows the older "Starring Aerosmith" sign; the ride has been re-themed to The Muppets, so the caption doesn't name the band or claim what the ride is like today. No ride-status claims.
 ---
 
 ## Caption
