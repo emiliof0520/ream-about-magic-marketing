@@ -23,3 +23,13 @@
 - City of the wedding in Italy.
 - Is the WDW reservation a package (hotel + tickets)? Which hotel and room?
 - Does he do Paris AND the cruise + WDW, or are these alternatives?
+
+## Disneyland Paris packages Emilio found (12/22)
+All are hotel + park tickets, **4 nights + 5-day / 2-park tickets**, breakfast not included, free Wi-Fi, taxes & fees included. Each offers a "pay a deposit today, the rest in up to 5 instalments, no fees, by 17 Sep 2027" option.
+Assumed dates: Mon 9/27 – Fri 10/1/2027. Party size for these prices is unknown. [CONFIRM with Emilio]
+
+| Hotel | Stars | Distance to parks | Theme | Total from | Deposit today |
+|---|---|---|---|---|---|
+| Disney Hotel Santa Fe | 2★ | 20 min walk / free shuttle | American Southwest (Cars) | US$1,251.67 | US$185.47 |
+| Disney Newport Bay Club | 4★ | 15 min walk / free shuttle | Nautical, meet Mickey or friends. **Pool temporarily closed** (per the site, 12/22) | US$1,830.89 | US$268.71 |
+| Disneyland Hotel | 5★ | At the entrance to Disneyland Park | Disney Royal Stories, Royal Disney encounters | US$4,477.98 | US$663.49 |
