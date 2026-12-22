@@ -5,7 +5,7 @@ goal: lead
 persona: Disney couple / first-time WDW planner
 offer: none (standard price, real quote)
 status: approved
-publish_on: [CONFIRM: suggest early Jan 2027]
+publish_on: 2027-01-02
 cta: DM dates or free-quote link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=wdw-cost-breakdown
 visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..7.jpg

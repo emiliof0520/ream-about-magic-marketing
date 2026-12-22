@@ -5,7 +5,7 @@ goal: lead
 persona: Disney family planner
 offer: Disneyland winter room offer (up to 20% off, book by Feb 17, 2027)
 status: designed
-publish_on: [CONFIRM: date — suggest early Jan 2027, while the offer is live]
+publish_on: 2027-01-05
 cta: DM or free-quote link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=dlr-winter-offer
 visuals: marketing/content/reels/2027-W01_grand-californian-dinner/2027-W01_grand-californian-dinner.mp4 (1080x1920, 23 s, no audio, v2 with characters)

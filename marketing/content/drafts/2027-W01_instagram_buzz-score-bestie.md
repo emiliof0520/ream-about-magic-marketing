@@ -5,7 +5,7 @@ goal: engagement → lead
 persona: Disney families / friend groups (see brand brief)
 offer: free quote
 status: draft
-publish_on: [CONFIRM: after the 12/19 Bay Lake Tower reel; suggest early Jan]
+publish_on: 2027-01-04
 cta: Comment QUOTE and I'll DM you / tag the friend who always wins
 utm: n/a (comment keyword)
 visuals: marketing/photos/mk-buzz-lightyear-score-photopass-emilio.jpg (©Disney/Pixar credit kept). New inspo style: brand/inspo/2026-12-13_thecreative-social-carousel-formula/
