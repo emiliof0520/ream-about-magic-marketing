@@ -4,12 +4,13 @@ channel: blog
 goal: lead
 persona: Disney + Universal combo families / Thrill Seeker
 offer: Universal Orlando vacation package (free quote)
-status: draft
+status: approved
 publish_on: 2026-12-28
 cta: Get a free Universal quote (quote form on the site)
 utm: ?utm_source=blog&utm_medium=organic&utm_campaign=2026w53-epic-guide&utm_content=blog-epic-cta
-visuals: Header TBD (house style, like the park-bag blog). Body photos from Emilio's Epic folder (research/epic-universe-footage-catalog.md): Chronos portal EP011–016 · Hiccup + Toothless EP067–080 · Paris night EP155–166 · Helios Grand night EP168–171 · Stella Nova EP025–030 · Dark Universe EP031–034. Final picks at design step.
+visuals: Header marketing/content/posts/2026-W53_blog-epic-header/blog-header-1600x900.jpg (teal mat, portal + Toothless polaroids). Body photos in the same folder: EP013 (Chronos portal, intro), EP077 (Hiccup + Toothless, Isle of Berk section), EP163 (Paris at night, worlds/Ministry), EP168 (Helios Grand at night, where to stay), EP025 (Stella Nova, where to stay). Body photos from Emilio's Epic folder (research/epic-universe-footage-catalog.md): Chronos portal EP011–016 · Hiccup + Toothless EP067–080 · Paris night EP155–166 · Helios Grand night EP168–171 · Stella Nova EP025–030 · Dark Universe EP031–034. Final picks at design step.
 notes: |
+  TEXT APPROVED by Emilio 12/22 ("Approve Epic blog text"); the two CONFIRM items (ticket wording, Stella Nova/Terra Luna wording) were shown to him with the draft and he approved as written.
   Emilio's own tips (12/22): favorite world = Isle of Berk (beauty, unique, the show, Hiccup + Toothless photo); go to the Ministry of Magic first, queue is amazing; 1 day OK, 2 recommended to relax.
   Trips: invited preview Apr 26, 2025 (before May 22, 2025 opening, confirmed by Emilio 12/15) + regular visit Mar 7, 2026.
   Names checked: land "The Wizarding World of Harry Potter – Ministry of Magic", ride "Harry Potter and the Battle at the Ministry" (universalorlando.com page title; Comcast press release https://corporate.comcast.com/press/releases/universal-orlando-resort-first-look-harry-potter-and-the-battle-at-the-ministry-universal-epic-universe). Show "The Untrainable Dragon", ~20 min (universalorlando.com/web/en/us/things-to-do/shows/the-untrainable-dragon). Opening date May 22, 2025.
