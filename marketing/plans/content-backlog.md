@@ -79,4 +79,4 @@ Fan sites (mickeyblog, disneytouristblog, chipandco) also report:
 [CONFIRM each one on the official page before use.]
 
 ## Dec 31 – Jan 7 plan (approved by Emilio 2026-12-22)
-- 12/31 "My 2026 Magic Wrapped" carousel (needs Emilio's real 2026 numbers) · 1/1 "It's tiiime to plan your 2027 trip" carousel · 1/2 WDW trip-for-2 cost carousel (moved from 1/7; taxes CONFIRM) · 1/3 RnRC single photo · 1/4 Buzz score bestie · 1/5 Grand Californian dinner reel (VO) · 1/6 "Btw it's not normal to spend 40 hours planning" · 1/7 Emilio picks: Swipe to defrost or VIP merch room reel.
+- 12/31 "My 2026 Magic Wrapped" carousel (needs Emilio's real 2026 numbers) · 1/1 "It's tiiime to plan your 2027 trip" carousel · 1/2 WDW trip-for-2 cost carousel (moved from 1/7; taxes CONFIRM) · 1/3 RnRC single photo · 1/4 Buzz score bestie · 1/5 Grand Californian dinner reel (VO) · 1/6 "Btw it's not normal to spend 40 hours planning" · 1/7 "Swipe to defrost" (Emilio picked 12/22). VIP merch room reel stays in the backlog.

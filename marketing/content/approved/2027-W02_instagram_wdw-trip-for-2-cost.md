@@ -10,12 +10,12 @@ cta: DM dates or free-quote link in bio
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=wdw-cost-breakdown
 visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..7.jpg
 notes: >
-  APPROVED by Emilio 12/12/2026 ("yes! perfect!"). Still open: [CONFIRM: taxes included in $5,416.96?]
+  APPROVED by Emilio 12/12/2026 ("yes! perfect!"). Taxes: $5,416.96 INCLUDES taxes (Emilio 12/22).
   Numbers from Emilio's own sample quote in his agent portal (screenshot 12/12/2026):
   Disney's Lakeshore Lodge, Resort Studio - No Balcony, Sep 12-18 2027 (6 nights), 2 adults,
   4-Day Park Hopper; subtotal $5,416.96 USD, "Standard Price"; modify/cancel without penalty
   by Aug 13, 2027. Commission NOT shown anywhere.
-  [CONFIRM: does $5,416.96 include taxes?]
+  (Resolved 12/22) $5,416.96 includes taxes, per Emilio.
   Deposit/payments checked 12/12 on disneyworld.disney.go.com/terms-conditions-package-2027/:
   $200 deposit per reservation (booked 31+ days out, due within 3 days of booking);
   payment in full due 30 days before arrival; Disney does not auto-charge the balance.
