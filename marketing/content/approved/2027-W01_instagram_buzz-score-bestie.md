@@ -4,12 +4,12 @@ channel: instagram (carousel) + tiktok (photo mode)
 goal: engagement → lead
 persona: Disney families / friend groups (see brand brief)
 offer: free quote
-status: designed
+status: approved
 publish_on: 2027-01-04
 cta: Comment QUOTE and I'll DM you / tag the friend who always wins
 utm: n/a (comment keyword)
 visuals: marketing/content/carousels/2027-W01_buzz-score-bestie/slide-1..4.jpg (4 slides, 4:5, teal mat). Source photo marketing/photos/mk-buzz-lightyear-score-photopass-emilio.jpg (©Disney/Pixar credit kept). New inspo style: brand/inspo/2026-12-13_thecreative-social-carousel-formula/
-notes: Idea approved by Emilio 12/13. Scores are real (PhotoPass 9/13/26: Emilio 101,800 Planetary Pilot, bestie @magic_triips 445,500 Space Ace, OK to post). [CONFIRM: her actual tips, which must come from HER, not generic internet tips. The ride was updated (new handheld blasters/ranks), so old tips may be wrong.] Suggest posting as an Instagram Collab with @magic_triips.
+notes: DESIGN APPROVED by Emilio 12/22 (v1, no tips). Idea approved by Emilio 12/13. Scores are real (PhotoPass 9/13/26: Emilio 101,800 Planetary Pilot, bestie @magic_triips 445,500 Space Ace, OK to post). [CONFIRM: her actual tips, which must come from HER, not generic internet tips. The ride was updated (new handheld blasters/ranks), so old tips may be wrong.] Suggest posting as an Instagram Collab with @magic_triips.
 ---
 
 ## Slides (v1 built 12/22, no tips needed: uses the real numbers on the PhotoPass card)
