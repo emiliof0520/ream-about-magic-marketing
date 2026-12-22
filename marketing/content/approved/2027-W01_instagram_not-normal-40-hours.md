@@ -4,12 +4,12 @@ channel: instagram
 goal: lead
 persona: First-Timer Family
 offer: vacation package (free planning)
-status: designed
+status: approved
 publish_on: 2027-01-06
 cta: Comment QUOTE for a free quote
 utm: none (Instagram comment CTA)
 visuals: marketing/content/carousels/2027-W01_not-normal-40-hours/slide-1..4.jpg (4 slides, 4:5). Cover = Emilio's own photo photos/mk-castle-working-laptop-emilio.jpg.
-notes: Trend format "btw, it's not normal…" from Emilio's 12/9 inspo; plan approved 12/22. "40 hours", "27 tabs", "3 alarms" etc. are clearly jokes, not stats. "Planning is free with a vacation package" per brand rule (tickets-only has the $150 fee, not mentioned). No dining-window or Lightning Lane rule claims.
+notes: APPROVED by Emilio 12/22. Trend format "btw, it's not normal…" from Emilio's 12/9 inspo; plan approved 12/22. "40 hours", "27 tabs", "3 alarms" etc. are clearly jokes, not stats. "Planning is free with a vacation package" per brand rule (tickets-only has the $150 fee, not mentioned). No dining-window or Lightning Lane rule claims.
 ---
 
 ## Slides
