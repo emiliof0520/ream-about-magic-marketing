@@ -93,3 +93,4 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - **RULE (Emilio 12/22): carousels max 4–5 slides.** People stop swiping after 3–4, so long ones (8–9 slides) aren't worth it. Split big topics into Part 1/Part 2. Brief §11b.
 - 12/23 Universal tips carousel (8 slides, already scheduled by Emilio) = last long carousel. Check its per-slide drop-off in insights to confirm the 4–5 slide rule.
 - 12/22 client PDFs/proposals: use the post fonts (Inter Tight 900 titles + Gaegu kickers), not Caveat Brush. No photos of Emilio in client proposals (he's not comfortable with it); use park/scenery photos.
+- PDFs: no CSS box-shadow / semi-transparent fills. Chrome-made PDFs show them as grey boxes in desktop viewers (Emilio 12/22). Use solid borders + opaque colors.
