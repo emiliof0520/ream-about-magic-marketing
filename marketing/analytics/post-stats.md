@@ -35,3 +35,14 @@
 - 97% non-followers · ages 25–34 43.6%, 35–44 23.3%, 18–24 21.3%
 - About 5× his typical reel (typical line is ~180 views). The big jump came late on 12/16, then flattened on 12/17.
 - Retention: about 45% still watching at roughly 3s and about 15% at 10s. Most people leave in the first 3 seconds.
+
+### Instagram account dashboard, 30 days (Nov 22 – Dec 21), shared by Emilio 12/22
+- Views 5,866 (+309% vs prior 30d) · viewers 2,351 (+549%) · follower views 2,774 (+160%)
+- Followers 700 (+0.6%) · net +4 · follows +9 · peak ~1.2K views/day around Dec 15–17 (Paris night show reel + paid story ad)
+- Views by type: Reels 1.9K (mostly non-followers) · Posts 1.7K (mostly followers) · Stories 1.1K (almost all followers) · Live 0
+- Interactions by type: Reels 123 · Posts 98 · Stories 25
+- Profile visits 37 · bio link taps 0 · business address taps 0
+- Audience: women 75.7% / men 24.3% · ages 25–34 31.0%, 35–44 35.1%, 45–54 18.0%, 18–24 5.8%, 55–64 7.5%, 65+ 2.5%
+- Top countries: United States 31.3% · Argentina 23.7% · Mexico 21.6% · Venezuela 17.7% · Honduras 1.4%
+- Most active (CST): Sun, Tue, Wed 6–9 PM; daily peak 6 PM, with 9 AM–6 PM also high
+- Recent posts (as of 12/22 7 AM): "5 things I found at Disneyland…" carousel 162 views / 12 likes / 4 reposts (best post) · DLP turns 35 carousel 60 views / 4 likes / 2 reposts · cookies carousel 41 views / 3 likes / 1 repost (first 23h) · stories 8–21 views each

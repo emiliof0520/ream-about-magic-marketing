@@ -80,3 +80,11 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - LEARN: The ad reached mostly women 25–44 (85% women), the First-Timer Family persona. Write ad creatives and replies for moms planning family trips.
 - LEARN: Lead quality varies: last-minute budget trips (Dec 26–30, under $2k) and trips 2 years out. Qualify fast (dates, party, budget) in the first reply.
 - TEST next: Universal-only story, same settings, start 12/26. Compare cost per conversation + real quote requests.
+
+## 2026-12-22 · Instagram 30-day dashboard
+- **KEEP:** reels and the paid story ad brought the growth (views +309%, viewers +549%). Reels are the only format reaching non-followers; carousels and stories mostly reach people who already follow.
+- **KEEP:** posting 7 PM. Followers are most active 6–9 PM (Sun/Tue/Wed best). The dashboard shows CST; if Emilio is on Eastern time, 7 PM ET = 6 PM CST, still inside the peak.
+- **FIX:** only 31% of followers are in the US; ~63% are in Argentina, Mexico and Venezuela. Our buyer is American families (brief §1), so posts that only reach followers mostly reach people outside the target. Growth with US families must come from reels (non-followers) and US-targeted ads. [ASK Emilio: are those followers from his personal account / earlier follow-backs? Can he book clients from Latin America through Easy Mouse Trips? Brief says English-only for now.]
+- **FIX:** 0 bio link taps from 37 profile visits. Keep "Comment QUOTE" as the CTA everywhere; don't rely on the link in bio.
+- **TEST:** at least 2 reels a week in January (Newport Bay, Chez Rémy, Grand Californian are waiting on VO). Carousels stay for saves and followers.
+- Best post this month: "5 things I found at Disneyland…" (162 views, 12 likes, 4 reposts): a list/tips format with Emilio on the cover.
