@@ -4,7 +4,7 @@ channel: blog
 goal: awareness
 persona: First-Timer Family
 offer: none
-status: approved
+status: published
 publish_on: 2026-12-23
 cta: Free quote form; save the list
 utm: ?utm_source=blog&utm_medium=organic&utm_campaign=2026w52-park-bag&utm_content=blog-park-bag-cta
