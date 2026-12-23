@@ -4,12 +4,13 @@ channel: instagram
 goal: lead
 persona: Disney couple / first-time WDW planner
 offer: none (standard price, real quote)
-status: designed
+status: approved
 publish_on: 2027-01-02
 cta: Comment QUOTE → free quote
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=wdw-cost-breakdown
 visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..5.jpg (v2, redesigned 12/23 to 5 slides, cutting-mat style; v2.html. Old 7-slide v1 in v1-old/)
 notes: >
+  v2 (5 slides) APPROVED by Emilio 12/23 ("Approve Jan 2 carousel"). Re-check price before posting.
   APPROVED by Emilio 12/12/2026 ("yes! perfect!"). Taxes: $5,416.96 INCLUDES taxes (Emilio 12/22).
   Numbers from Emilio's own sample quote in his agent portal (screenshot 12/12/2026):
   Disney's Lakeshore Lodge, Resort Studio - No Balcony, Sep 12-18 2027 (6 nights), 2 adults,
