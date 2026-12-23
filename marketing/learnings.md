@@ -94,3 +94,5 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - 12/23 Universal tips carousel (8 slides, already scheduled by Emilio) = last long carousel. Check its per-slide drop-off in insights to confirm the 4–5 slide rule.
 - 12/22 client PDFs/proposals: use the post fonts (Inter Tight 900 titles + Gaegu kickers), not Caveat Brush. No photos of Emilio in client proposals (he's not comfortable with it); use park/scenery photos.
 - PDFs: no CSS box-shadow / semi-transparent fills. Chrome-made PDFs show them as grey boxes in desktop viewers (Emilio 12/22). Use solid borders + opaque colors.
+
+- 2026-12-23: **First paid-ad booking.** Lead L-20261217-05 (Facebook paid ad, "Ad Inquiry") had his WDW reservation transferred to Emilio: Coronado Springs, 7 nights, $4,716.42. DLP + cruise options still pending. Keep: paid ads can bring real bookings, including transfers of existing Disney reservations. Track which ad it was.
