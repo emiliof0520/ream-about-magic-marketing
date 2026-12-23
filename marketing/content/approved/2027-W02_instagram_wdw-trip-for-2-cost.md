@@ -4,11 +4,11 @@ channel: instagram
 goal: lead
 persona: Disney couple / first-time WDW planner
 offer: none (standard price, real quote)
-status: approved
+status: designed
 publish_on: 2027-01-02
-cta: DM dates or free-quote link in bio
+cta: Comment QUOTE → free quote
 utm: ?utm_source=instagram&utm_medium=social&utm_campaign=wdw-cost-breakdown
-visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..7.jpg
+visuals: marketing/content/carousels/2027-W02_wdw-trip-for-2-cost/slide-1..5.jpg (v2, redesigned 12/23 to 5 slides, cutting-mat style; v2.html. Old 7-slide v1 in v1-old/)
 notes: >
   APPROVED by Emilio 12/12/2026 ("yes! perfect!"). Taxes: $5,416.96 INCLUDES taxes (Emilio 12/22).
   Numbers from Emilio's own sample quote in his agent portal (screenshot 12/12/2026):
@@ -42,7 +42,7 @@ And you don't need it all at once:
 
 Book in January and it's about $745 a month until August. 🙌
 
-Want me to price YOUR dates? Send me a DM or grab a free quote at the link in bio 💌 Planning is free on packages.
+Want me to price YOUR dates? Comment QUOTE and I'll send you a free quote 💌 Planning is free on packages.
 
 *Total for 2 adults, priced Dec 12, 2026 for these exact dates and room. Flights and food not included. Prices are per person, subject to availability, and not final until your booking is confirmed.*
 
