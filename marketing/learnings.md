@@ -96,3 +96,5 @@ Numbers: 2.1K views (−4%), 1.5K viewers of which 1.4K new, 128 likes (+12%), 5
 - PDFs: no CSS box-shadow / semi-transparent fills. Chrome-made PDFs show them as grey boxes in desktop viewers (Emilio 12/22). Use solid borders + opaque colors.
 
 - 2026-12-23: **First paid-ad booking.** Lead L-20261217-05 (Facebook paid ad, "Ad Inquiry") had his WDW reservation transferred to Emilio: Coronado Springs, 7 nights, $4,716.42. DLP + cruise options still pending. Keep: paid ads can bring real bookings, including transfers of existing Disney reservations. Track which ad it was.
+
+- 2026-12-23: **Past boosted-post history (~28 ads, ~$645): 422 message conversations at ~$1.29 each, 1 booking.** The ads got messages cheaply. Most were Spanish and targeted "people similar to your followers" (mostly outside the US), so they reached people who mostly cannot book. Keep: messages goal, US-only custom audience, English. Kill: profile-visit goal, lookalike-of-followers audience. Track bookings per ad in pipeline.csv. Details: analytics/2026-12-23_past-ads-history.md
