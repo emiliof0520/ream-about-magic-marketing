@@ -28,3 +28,4 @@
 | 2026-12-21 | 2026-W52_tiktok_fireworks-go-the-distance | TikTok (kinetic lyrics, cover v2), 6 PM | posted by Emilio | published | Emilio |
 | 2026-12-21 | Jack-Jack's Num Num Cookies carousel | Instagram carousel (6 slides), 7 PM | posted by Emilio | published | Emilio |
 | 2026-12-22 | 2026-W53_blog_epic-universe-first-timer-guide | Wix Blog (Magic Journal) | Wix draft id fe9f004c-c621-4d11-ac9b-f7d6a6c12cc2; goes live at https://www.dreamaboutmagicvacations.com/post.html?slug=epic-universe-first-timer-guide on Mon 2026-12-28 (manual publish after owner OK; cover = re-rendered header marketing/content/posts/2026-W53_blog-epic-header/blog-header-1600x900.jpg, Wix media ae51ac_f64c8396080446bb86107970b8a5ea05~mv2.jpg; 5 inline photos with captions) | draft | Emilio |
+| 2026-12-22 | 2026-W51_tiktok_bay-lake-tower-3br-villa-tour | Instagram reel | posted by Emilio ~7 PM | published | Emilio |

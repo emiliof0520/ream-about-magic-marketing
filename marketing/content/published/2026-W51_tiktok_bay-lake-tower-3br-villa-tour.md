@@ -4,7 +4,7 @@ channel: tiktok | instagram
 goal: lead
 persona: big families / multigenerational groups (see brand brief)
 offer: free quote
-status: approved
+status: published
 publish_on: 2026-12-19
 cta: Comment QUOTE → Emilio DMs them for dates → free quote; follow for more room tours
 utm: ?utm_source=tiktok&utm_medium=reel&utm_campaign=2026-W51_blt-villa-tour
