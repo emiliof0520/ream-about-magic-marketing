@@ -11,3 +11,8 @@ Save for fall 2027: Oogie Boogie Bash D022 (trick-or-treat), Halloween entrance 
 
 ## Recurring: "Start planning next Halloween now" (Emilio 12/11)
 Post Oogie Boogie Bash footage (D022 trick-or-treat, D043–D055 Haunted Mansion Holiday, Halloween entrance R039) here and there through the year with "you can start planning next Halloween now". Never state 2027 party dates, prices or ticket on-sale dates until Disney announces them (cite the official page). First one: Jan or Feb; then roughly monthly, more often once dates are announced.
+
+## Idea from Emilio (12/23): Disney Cruise online check-in, step by step
+- Spotted on another agent's account: an 8-slide how-to carousel with real check-in screenshots. About 3 days old: 94 likes, **141 shares**. People send it to the friends they're sailing with.
+- Our version: our own design and our own blurred screenshots. Max 5 slides. Ends with Comment QUOTE.
+- Check the online check-in window and the 6 sections on disneycruise.disney.go.com before posting.
