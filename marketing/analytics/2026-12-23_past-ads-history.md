@@ -12,7 +12,7 @@ Screenshots overlap, so the ads were deduped by thumbnail + results + spend. Tot
 - Almost all of the past messaging ads were in **Spanish**, with audience "People similar to your followers". Followers are ~69% outside the US (AR/MX/VE, IG dashboard 12/22), so the ads were most likely sent to people Emilio can't (or shouldn't) book. This matches his "international agency" concern.
 - Best by volume: castle + "servicios GRATIS" (77 msgs/$77), "En tu siguiente viaje a WDW" (66/$77), "Certificado de Disney & Universal" (57/$60), castle "Y te puedo ayudar" (57/$40).
 - Profile-visit ads gave cheap visits (~$0.05 each) but no conversations, and bio-link taps are 0, so visits don't turn into leads.
-- Newest ad ("trip planner", English, audience "Disney & Universal", interest-based): 5 msgs for $34.77. Higher cost per message, but a better-fit audience. **CONFIRMED (Emilio 12/23): this is the ad that brought Ismael ($4,716.42 booking).** Cost per booking: $34.77. Fewer messages, but the right people.
+- Newest ad ("trip planner", English, audience "Disney & Universal", interest-based): 5 msgs for $34.77. Higher cost per message, but a better-fit audience. **CONFIRMED (Emilio 12/23): this is the ad that brought Ismael. He cancelled the WDW booking on 12/25.** Cost per booking: $34.77. Fewer messages, but the right people.
 
 ## Rules going forward
 1. Goal = messages. Never profile visits.
