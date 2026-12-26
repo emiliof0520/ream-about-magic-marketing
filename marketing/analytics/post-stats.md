@@ -46,3 +46,11 @@
 - Top countries: United States 31.3% · Argentina 23.7% · Mexico 21.6% · Venezuela 17.7% · Honduras 1.4%
 - Most active (CST): Sun, Tue, Wed 6–9 PM; daily peak 6 PM, with 9 AM–6 PM also high
 - Recent posts (as of 12/22 7 AM): "5 things I found at Disneyland…" carousel 162 views / 12 likes / 4 reposts (best post) · DLP turns 35 carousel 60 views / 4 likes / 2 reposts · cookies carousel 41 views / 3 likes / 1 repost (first 23h) · stories 8–21 views each
+
+## Paid ad test #2 (Universal-only story)
+- Planned start: 2026-12-26 (Emilio reminded by push 10 AM ET). [CONFIRM: actual start date once Emilio boosts it]
+- Creative: content/stories/ad-story/ad-story-universal.jpg
+- Setup: Send message goal, $7/day, 5 days (~$35), **US only**, Disney & Universal audience + Harry Potter & Super Nintendo World interests, enhancements off, English.
+- Benchmark: test #1 "trip planner" = $34.77, 5 msgs, 1 booking (later cancelled 12/25).
+- Measure: messages, cost per message, **US leads logged in pipeline with source = ad test #2**, bookings.
+- Results check: ~2027-01-01.
